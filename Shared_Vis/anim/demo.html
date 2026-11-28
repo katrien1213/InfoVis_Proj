@@ -1,0 +1,30 @@
+<!doctype html>
+<!-- Slider controller demo (MOCK data). Serve from the project root: python -m http.server 8000, then open
+     http://localhost:8000/Shared_Vis/anim/demo.html  (add #print for the static small multiples,
+     ?snap=1 for a stepped slider that snaps to whole steps). -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slider controller demo (MOCK)</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+  <main class="page"><h1>Slider controller demo (MOCK)</h1><div class="chart" id="demo"></div></main>
+  <div id="tooltip" class="chart-tooltip" hidden></div>
+  <script type="module">
+    import * as theme from "../theme.js";
+    import * as tooltip from "../tooltip.js";
+    import * as bus from "../bus.js";
+    import { loadJSON, loadCSV } from "../data.js";
+    import { render } from "./demo.js";
+    const d3 = await import("https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm");
+    // Paths in data files are relative to the project root, as on the main site.
+    const root = new URL("../../", location.href).href;
+    const ctx = { d3, theme, tooltip, bus, loadJSON: p => loadJSON(root + p), loadCSV: p => loadCSV(root + p, d3),
+      options: { static: location.hash === "#print", allowBetween: !new URLSearchParams(location.search).has("snap") } };
+    await render(document.querySelector("#demo"), ctx);
+    document.body.dataset.ready = "true";
+  </script>
+</body>
+</html>

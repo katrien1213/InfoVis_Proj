@@ -1,0 +1,11 @@
+.venv/
+Data/raw/
+Data/interim/
+__pycache__/
+node_modules/
+snapshots/
+videos/
+.DS_Store
+video/out/frames*/
+video/out/preview_*.mp4
+video/out/*.log

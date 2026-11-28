@@ -1,0 +1,885 @@
+{
+ "_comment": "One entry per script shot (videoscript_EN.md). start/end in seconds on the master timeline. in = transition INTO the shot: X crossfade, A same figure evolves, B new chart (previous -> corner thumbnail), C chapter cut (dark card), cut plain dark cut. bgManaged = the scene sets the background itself. source = site module reused (file, options, slider hook) or 'new'. subAnchors = seconds after shot start when each subtitle group begins (after the motion). status: built | placeholder.",
+ "fps": 30,
+ "shots": [
+  {
+   "id": 1,
+   "label": "shot01",
+   "section": "Cold open",
+   "start": 0,
+   "end": 5,
+   "type": "schematic",
+   "bg": "dark",
+   "title": "Court draws itself",
+   "figure": null,
+   "data": [],
+   "logic": "new: court lines from Shared_Vis/court.js COURT dimensions",
+   "subAnchors": [],
+   "status": "built",
+   "numbers": [],
+   "in": null,
+   "source": "new"
+  },
+  {
+   "id": 2,
+   "label": "shot02",
+   "section": "Cold open",
+   "start": 5,
+   "end": 15,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "Scoreboard 193 – 192",
+   "figure": "Prologue 0.1",
+   "data": [
+    "Data/processed/intro/intro_winprob.json"
+   ],
+   "logic": "Intro_Vis/intro_panels.js makeScoreboard (won_so_far per point)",
+   "subAnchors": [
+    4.5
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "193"
+    },
+    {
+     "text": "192"
+    },
+    {
+     "text": "385"
+    }
+   ],
+   "in": "X",
+   "bgManaged": true,
+   "source": {
+    "file": "./Intro_Vis/Intro_ScoreTimeline.js",
+    "options": {
+     "panel": "scoreboard"
+    },
+    "hook": "setIntroK (.intro-slider)",
+    "figure": "0.1"
+   }
+  },
+  {
+   "id": 3,
+   "label": "shot03",
+   "section": "Cold open",
+   "start": 15,
+   "end": 30,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "Win-probability curve",
+   "figure": "Prologue 0.2",
+   "data": [
+    "Data/processed/intro/intro_winprob.json"
+   ],
+   "logic": "Intro_Vis/intro_panels.js makeCurve (prob.match, championship_points)",
+   "subAnchors": [
+    4.75,
+    12.35
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "99.1%"
+    },
+    {
+     "text": "0.0%"
+    }
+   ],
+   "in": "B",
+   "source": {
+    "file": "./Intro_Vis/Intro_ScoreTimeline.js",
+    "options": {
+     "panel": "curve"
+    },
+    "hook": "setIntroK (.intro-slider)",
+    "figure": "0.2"
+   }
+  },
+  {
+   "id": 4,
+   "label": "shot04",
+   "section": "Cold open",
+   "start": 30,
+   "end": 40,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "Points that mattered",
+   "figure": "Prologue 0.3",
+   "data": [
+    "Data/processed/intro/intro_winprob.json"
+   ],
+   "logic": "Intro_Vis/intro_panels.js makeBubbles (lev_match, d3-force layout, top-10 count)",
+   "subAnchors": [
+    4.1
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "385"
+    }
+   ],
+   "in": "A",
+   "source": {
+    "file": "./Intro_Vis/Intro_ScoreTimeline.js",
+    "options": {
+     "panel": "bubbles"
+    },
+    "hook": "setIntroK + site layouts (equal / sized) interpolated per circle",
+    "figure": "0.3"
+   }
+  },
+  {
+   "id": 5,
+   "label": "shot05",
+   "section": "Cold open",
+   "start": 40,
+   "end": 45,
+   "type": "text",
+   "bg": "dark",
+   "title": "The score tells you who won",
+   "figure": null,
+   "data": [],
+   "logic": "text card",
+   "subAnchors": [],
+   "status": "built",
+   "numbers": [],
+   "in": "cut",
+   "source": "new"
+  },
+  {
+   "id": 6,
+   "label": "shot06",
+   "section": "The question",
+   "start": 45,
+   "end": 55,
+   "type": "schematic",
+   "bg": "light",
+   "title": "Server picks, returner guesses",
+   "figure": null,
+   "data": [],
+   "logic": "new: schematic top-view court (Shared_Vis/court.js dimensions)",
+   "subAnchors": [
+    2.6
+   ],
+   "status": "built",
+   "numbers": [],
+   "in": "cut",
+   "source": "new"
+  },
+  {
+   "id": 7,
+   "label": "shot07",
+   "section": "The question",
+   "start": 55,
+   "end": 63,
+   "type": "title",
+   "bg": "light",
+   "title": "Chessboard rises from the court",
+   "figure": "5.1 (first frame)",
+   "data": [
+    "Data/processed/ch5/conclusion_ledger.json"
+   ],
+   "logic": "Chapter5_Vis/Chap5.1_TiltedBoard.js (flat board geometry, Shared_Vis/palette.js board)",
+   "subAnchors": [],
+   "status": "built",
+   "numbers": [],
+   "in": "A",
+   "source": {
+    "file": "./Chapter5_Vis/Chap5.1_TiltedBoard.js",
+    "hook": "flat board (v = 0), gauges hidden",
+    "figure": "5.1"
+   }
+  },
+  {
+   "id": 8,
+   "label": "shot08",
+   "section": "The question",
+   "start": 63,
+   "end": 70,
+   "type": "chart",
+   "bg": "light",
+   "title": "Two data sources",
+   "figure": null,
+   "data": [
+    "Data/processed/shared/matches_he.csv",
+    "Data/processed/shared/matches_mcp.csv"
+   ],
+   "logic": "new: two data cards + counters",
+   "subAnchors": [
+    2.4
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "792"
+    },
+    {
+     "text": "635"
+    },
+    {
+     "text": "192,718"
+    },
+    {
+     "text": "116,577"
+    },
+    {
+     "text": "1,427"
+    },
+    {
+     "text": "309,295"
+    }
+   ],
+   "in": "B",
+   "source": "new"
+  },
+  {
+   "id": 9,
+   "label": "shot09",
+   "section": "Chapter 1",
+   "start": 70,
+   "end": 80,
+   "type": "title",
+   "bg": "light",
+   "title": "Chapter 1 card + Walker & Wooders quote",
+   "figure": null,
+   "data": [
+    "Data/processed/ch2/he_minimax_units.json"
+   ],
+   "logic": "new: chapter card (style §0c) then quote card (style §0a)",
+   "subAnchors": [
+    3.6
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "3,000"
+    },
+    {
+     "text": "10"
+    }
+   ],
+   "in": "C",
+   "bgManaged": true,
+   "source": {
+    "file": "./Chapter2_Vis/Chap2.1d_ServeMinimax.js",
+    "hook": "static; isolated bus",
+    "figure": "1.1"
+   }
+  },
+  {
+   "id": 10,
+   "label": "shot10",
+   "section": "Chapter 1",
+   "start": 80,
+   "end": 92,
+   "type": "schematic",
+   "bg": "light",
+   "title": "T / Wide buttons reach equilibrium",
+   "figure": null,
+   "data": [],
+   "logic": "new: two-button schematic",
+   "subAnchors": [
+    3.2
+   ],
+   "status": "built",
+   "numbers": [],
+   "in": "B",
+   "source": "new (schematic)"
+  },
+  {
+   "id": 11,
+   "label": "shot11",
+   "section": "Chapter 1",
+   "start": 92,
+   "end": 97,
+   "type": "chart",
+   "bg": "light",
+   "title": "3,000 vs 120,609 serves",
+   "figure": null,
+   "data": [
+    "CourtIsAChessBoard_Conclusion"
+   ],
+   "logic": "new: two counters",
+   "subAnchors": [
+    1.1
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "3,000"
+    },
+    {
+     "text": "120,609"
+    },
+    {
+     "text": "40"
+    }
+   ],
+   "in": "B",
+   "source": "new"
+  },
+  {
+   "id": 12,
+   "label": "shot12",
+   "section": "Chapter 1",
+   "start": 97,
+   "end": 110,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "1.1(a) shrinkage",
+   "figure": "1.1(a)",
+   "data": [
+    "Data/processed/ch2/minimax_shrink_states.json"
+   ],
+   "logic": "Chapter2_Vis/Chap1.1a_ShrinkAnim.js",
+   "subAnchors": [
+    2.4
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "6.2"
+    },
+    {
+     "text": "1.0"
+    },
+    {
+     "text": "824"
+    },
+    {
+     "text": "214"
+    }
+   ],
+   "in": "B",
+   "source": {
+    "file": "./Chapter2_Vis/Chap1.1a_ShrinkAnim.js",
+    "hook": "__anim['1.1a-shrink']",
+    "figure": "1.1(a)"
+   }
+  },
+  {
+   "id": 13,
+   "label": "shot13",
+   "section": "Chapter 1",
+   "start": 110,
+   "end": 120,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "1.1(b) real vs shuffled",
+   "figure": "1.1(b)",
+   "data": [
+    "Data/processed/ch2/minimax_shuffle_states.json"
+   ],
+   "logic": "Chapter2_Vis/Chap1.1b_ShuffleAnim.js",
+   "subAnchors": [
+    2.05
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "8.3"
+    }
+   ],
+   "in": "B",
+   "source": {
+    "file": "./Chapter2_Vis/Chap1.1b_ShuffleAnim.js",
+    "hook": "__anim['1.1b-shuffle']",
+    "figure": "1.1(b)"
+   }
+  },
+  {
+   "id": 14,
+   "label": "shot14",
+   "section": "Chapter 1",
+   "start": 120,
+   "end": 125,
+   "type": "text",
+   "bg": "light",
+   "title": "T and Wide pay the same",
+   "figure": null,
+   "data": [
+    "CourtIsAChessBoard_Conclusion"
+   ],
+   "logic": "text card",
+   "subAnchors": [],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "0.548"
+    },
+    {
+     "text": "0.674"
+    },
+    {
+     "text": "0.802"
+    },
+    {
+     "text": "0.027"
+    }
+   ],
+   "pending": "Shot 14 wording: M women p = 0.027 (PLAN §3.3)",
+   "in": "B",
+   "source": "new (dot plot)"
+  },
+  {
+   "id": 15,
+   "label": "shot15",
+   "section": "Chapter 1",
+   "start": 125,
+   "end": 140,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "1.1(c) runs test",
+   "figure": "1.1(c)",
+   "data": [
+    "Data/processed/ch2/runs_example_sequences.json",
+    "Data/processed/ch2/he_minimax_runs.json",
+    "Data/processed/ch2/mcp_minimax_runs.json"
+   ],
+   "logic": "Chapter2_Vis/Chap1.1c_RunsAnim.js",
+   "subAnchors": [
+    6.55
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "7.0%"
+    },
+    {
+     "text": "8.4%"
+    },
+    {
+     "text": "8.1%"
+    },
+    {
+     "text": "2.3%"
+    },
+    {
+     "text": "2.0%"
+    },
+    {
+     "text": "1.9%"
+    }
+   ],
+   "in": "B",
+   "source": {
+    "file": "./Chapter2_Vis/Chap1.1c_RunsAnim.js",
+    "hook": "__anim['1.1c-runs']",
+    "figure": "1.1(c)"
+   }
+  },
+  {
+   "id": 16,
+   "label": "shot16",
+   "section": "Chapter 1",
+   "start": 140,
+   "end": 155,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "1.2(a) repeat vs switch",
+   "figure": "1.2(a)",
+   "data": [
+    "Data/processed/ch2/mcp_repeat_switch.json",
+    "Data/processed/ch2/he_repeat_switch.json"
+   ],
+   "logic": "Chapter2_Vis/Chap2.1e_RepeatSwitch.js",
+   "subAnchors": [
+    3.0
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "+0.3"
+    },
+    {
+     "text": "−0.3"
+    },
+    {
+     "text": "+0.9"
+    }
+   ],
+   "in": "B",
+   "source": {
+    "file": "./Chapter2_Vis/Chap2.1e_RepeatSwitch.js",
+    "hook": "static",
+    "figure": "1.2"
+   }
+  },
+  {
+   "id": 17,
+   "label": "shot17",
+   "section": "Chapter 1",
+   "start": 155,
+   "end": 160,
+   "type": "title",
+   "bg": "dark",
+   "title": "Chapter 1 takeaway card",
+   "figure": null,
+   "data": [
+    "Data/processed/ch2/he_minimax_runs.json",
+    "Data/processed/ch2/mcp_minimax_runs.json",
+    "Data/processed/ch2/mcp_repeat_switch.json"
+   ],
+   "logic": "text card",
+   "subAnchors": [],
+   "status": "built",
+   "numbers": [],
+   "in": "cut",
+   "source": "new"
+  },
+  {
+   "id": 18,
+   "label": "shot18",
+   "section": "Chapter 2",
+   "start": 160,
+   "end": 180,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "Chapter 2 card + 2.1 angle slider",
+   "figure": "2.1",
+   "data": [
+    "Data/processed/ch1/angle_states.json",
+    "Data/processed/ch1/he_angle_bins.json"
+   ],
+   "logic": "Chapter1_Vis/Chap2.1_AngleAnim.js",
+   "subAnchors": [
+    6.0
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "2.3 m"
+    },
+    {
+     "text": "4.8 m"
+    },
+    {
+     "text": "1.7 m"
+    }
+   ],
+   "in": "C",
+   "bgManaged": true
+  },
+  {
+   "id": 19,
+   "label": "shot19",
+   "section": "Chapter 2",
+   "start": 180,
+   "end": 192,
+   "type": "chart",
+   "bg": "light",
+   "title": "2.2 net puzzle",
+   "figure": "2.2",
+   "data": [
+    "Data/processed/ch1/volley_win_rate.json",
+    "Data/processed/ch1/net_rate_by_tier.json",
+    "Data/processed/ch1/net_selection.json"
+   ],
+   "logic": "Chapter1_Vis/Chap1.2_NetPuzzle.js",
+   "subAnchors": [
+    3.2
+   ],
+   "status": "built",
+   "numbers": [],
+   "in": "B"
+  },
+  {
+   "id": 20,
+   "label": "shot20",
+   "section": "Chapter 2",
+   "start": 192,
+   "end": 202,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "2.3 raw vs controlled",
+   "figure": "2.3",
+   "data": [
+    "Data/processed/ch2/diversity_states.json"
+   ],
+   "logic": "Chapter2_Vis/Chap2.3_DiversityAnim.js",
+   "subAnchors": [
+    2.2
+   ],
+   "status": "built",
+   "numbers": [],
+   "in": "B",
+   "endsDark": true,
+   "darkAt": 6.2
+  },
+  {
+   "id": 21,
+   "label": "shot21",
+   "section": "Chapter 3",
+   "start": 202,
+   "end": 218,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "Chapter 3 card + 3.1 rally slider",
+   "figure": "3.1",
+   "data": [
+    "Data/processed/ch2/rally_win_by_role.json"
+   ],
+   "logic": "Chapter2_Vis/Chap3.1_RallyAnim.js",
+   "subAnchors": [
+    5.6
+   ],
+   "status": "built",
+   "numbers": [],
+   "in": "C",
+   "bgManaged": true
+  },
+  {
+   "id": 22,
+   "label": "shot22",
+   "section": "Chapter 3",
+   "start": 218,
+   "end": 233,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "3.3 rank slider",
+   "figure": "3.3",
+   "data": [
+    "Data/processed/ch3/skill_tactics_tier_states.json"
+   ],
+   "logic": "Chapter3_Vis/Chap3.3_TierAnim.js",
+   "subAnchors": [
+    3.4
+   ],
+   "status": "built",
+   "numbers": [],
+   "in": "B"
+  },
+  {
+   "id": 23,
+   "label": "shot23",
+   "section": "Chapter 3",
+   "start": 233,
+   "end": 239,
+   "type": "chart",
+   "bg": "light",
+   "title": "3.4 upset dot plot",
+   "figure": "3.4",
+   "data": [
+    "Data/processed/ch3/upset_dotplot.json"
+   ],
+   "logic": "Chapter3_Vis/Chap3.2a_UpsetDotplot.js",
+   "subAnchors": [
+    1.6
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "90"
+    },
+    {
+     "text": "−2.6"
+    },
+    {
+     "text": "0.15"
+    }
+   ],
+   "in": "B"
+  },
+  {
+   "id": 24,
+   "label": "shot24",
+   "section": "Chapter 4",
+   "start": 239,
+   "end": 248,
+   "type": "schematic",
+   "bg": "dark",
+   "title": "Chapter 4 card + 30–40 scoreboard",
+   "figure": null,
+   "data": [
+    "Data/processed/ch4/he_bp_returner.json"
+   ],
+   "logic": "new: scoreboard close-up",
+   "subAnchors": [
+    3.3
+   ],
+   "status": "built",
+   "numbers": [],
+   "in": "C",
+   "bgManaged": true
+  },
+  {
+   "id": 25,
+   "label": "shot25",
+   "section": "Chapter 4",
+   "start": 248,
+   "end": 264,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "4.2 Simpson's paradox",
+   "figure": "4.2",
+   "data": [
+    "Data/processed/ch4/he_serve_speed_simpson.json"
+   ],
+   "logic": "Chapter4_Vis/Chap4.2_SimpsonAnim.js",
+   "subAnchors": [
+    2.4,
+    8.4
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "174"
+    },
+    {
+     "text": "171"
+    },
+    {
+     "text": "410"
+    },
+    {
+     "text": "+0.7 km/h"
+    }
+   ],
+   "in": "cut"
+  },
+  {
+   "id": 26,
+   "label": "shot26",
+   "section": "Chapter 4",
+   "start": 264,
+   "end": 272,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "4.1 naive to same match",
+   "figure": "4.1",
+   "data": [
+    "Data/processed/ch4/mcp_bp_decomp.json"
+   ],
+   "logic": "Chapter4_Vis/Chap4.1_DecompAnim.js",
+   "subAnchors": [
+    3.4
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "−3.5"
+    },
+    {
+     "text": "−1.0"
+    }
+   ],
+   "in": "B"
+  },
+  {
+   "id": 27,
+   "label": "shot27",
+   "section": "Chapter 4",
+   "start": 272,
+   "end": 286,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "4.3 returner steps back",
+   "figure": "4.3",
+   "data": [
+    "Data/processed/ch4/he_bp_returner.json"
+   ],
+   "logic": "Chapter4_Vis/Chap4.3_ReturnerAnim.js",
+   "subAnchors": [
+    5.0
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "+14 cm"
+    },
+    {
+     "text": "13 cm"
+    },
+    {
+     "text": "−1.0"
+    },
+    {
+     "text": "−1.8"
+    }
+   ],
+   "in": "B"
+  },
+  {
+   "id": 28,
+   "label": "shot28",
+   "section": "Finale",
+   "start": 286,
+   "end": 299,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "5.2 ledger",
+   "figure": "5.2",
+   "data": [
+    "Data/processed/ch5/conclusion_ledger.json"
+   ],
+   "logic": "Chapter5_Vis/Chap5.2_LedgerForest.js",
+   "subAnchors": [
+    5.8
+   ],
+   "status": "built",
+   "numbers": [],
+   "in": "C",
+   "bgManaged": true
+  },
+  {
+   "id": 29,
+   "label": "shot29",
+   "section": "Finale",
+   "start": 299,
+   "end": 311,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "5.1 tilting chessboard",
+   "figure": "5.1",
+   "data": [
+    "Data/processed/ch5/conclusion_ledger.json"
+   ],
+   "logic": "Chapter5_Vis/Chap5.1_TiltedBoard.js",
+   "subAnchors": [
+    1.2
+   ],
+   "status": "built",
+   "numbers": [],
+   "in": "B"
+  },
+  {
+   "id": 30,
+   "label": "shot30",
+   "section": "Finale",
+   "start": 311,
+   "end": 324,
+   "type": "chart-animated",
+   "bg": "light",
+   "title": "Back to the final",
+   "figure": "5.3",
+   "data": [
+    "Data/processed/intro/intro_winprob.json"
+   ],
+   "logic": "Chapter5_Vis/Chap5.3_BackToFinal.js + shot03 curve",
+   "subAnchors": [
+    1.4
+   ],
+   "status": "built",
+   "numbers": [
+    {
+     "text": "193"
+    },
+    {
+     "text": "192"
+    }
+   ],
+   "pending": "project URL",
+   "in": "B",
+   "endsDark": true,
+   "darkAt": 10.4
+  }
+ ]
+}

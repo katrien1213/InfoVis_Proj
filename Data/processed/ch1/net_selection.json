@@ -1,0 +1,205 @@
+{
+ "summary": "In charted matches, players came to the net off a short ball 48% of the time, against 15% for their other groundstrokes (matches that code depth), and off a slice, lob or drop 36% of the time against 10%: net points mostly start from balls that already favour the player who comes in.",
+ "meta": {
+  "sample": "M",
+  "description": "MCP-charted Grand Slams and Tour Finals",
+  "period": "2024–2025",
+  "matches": 635,
+  "matches_coding_rally_depth": 609,
+  "groups": {
+   "approach": "approach shots (MCP +)",
+   "baseline": "other groundstrokes (drives, not approaches)"
+  },
+  "measures": {
+   "prev_short": "the opponent's previous ball was short (MCP depth 7)",
+   "prev_defensive": "the opponent's previous ball was a slice, lob or drop shot",
+   "shot_index": "shot number in the rally (1 = return)"
+  },
+  "proxy_note": "MCP does not code who is in control; these are proxies from the opponent's previous ball",
+  "ci_method": "cluster bootstrap 95% (whole matches resampled with replacement, B = 1000, seed 42; percentile interval of the pooled rate)",
+  "diff": "approach − baseline, same bootstrap replicates",
+  "generated_by": "src/ch1_net_selection.py"
+ },
+ "rows": [
+  {
+   "gender": "all",
+   "measure": "prev_short",
+   "n_matches": 609,
+   "diff": 0.3375,
+   "diff_ci_low": 0.324,
+   "diff_ci_high": 0.3513,
+   "approach": {
+    "n": 9212,
+    "value": 0.4834,
+    "ci_low": 0.4703,
+    "ci_high": 0.4965
+   },
+   "baseline": {
+    "n": 120738,
+    "value": 0.1459,
+    "ci_low": 0.1421,
+    "ci_high": 0.15
+   }
+  },
+  {
+   "gender": "all",
+   "measure": "prev_defensive",
+   "n_matches": 635,
+   "diff": 0.2601,
+   "diff_ci_low": 0.2493,
+   "diff_ci_high": 0.2721,
+   "approach": {
+    "n": 14641,
+    "value": 0.3571,
+    "ci_low": 0.3441,
+    "ci_high": 0.371
+   },
+   "baseline": {
+    "n": 256280,
+    "value": 0.097,
+    "ci_low": 0.0925,
+    "ci_high": 0.1016
+   }
+  },
+  {
+   "gender": "all",
+   "measure": "shot_index",
+   "n_matches": 635,
+   "diff": -0.919,
+   "diff_ci_low": -1.0067,
+   "diff_ci_high": -0.8385,
+   "approach": {
+    "n": 14641,
+    "value": 4.2456,
+    "ci_low": 4.1714,
+    "ci_high": 4.3212
+   },
+   "baseline": {
+    "n": 256280,
+    "value": 5.1646,
+    "ci_low": 5.0805,
+    "ci_high": 5.2565
+   }
+  },
+  {
+   "gender": "M",
+   "measure": "prev_short",
+   "n_matches": 329,
+   "diff": 0.3193,
+   "diff_ci_low": 0.3041,
+   "diff_ci_high": 0.3337,
+   "approach": {
+    "n": 6910,
+    "value": 0.4725,
+    "ci_low": 0.4578,
+    "ci_high": 0.4863
+   },
+   "baseline": {
+    "n": 71954,
+    "value": 0.1532,
+    "ci_low": 0.1475,
+    "ci_high": 0.1596
+   }
+  },
+  {
+   "gender": "M",
+   "measure": "prev_defensive",
+   "n_matches": 350,
+   "diff": 0.242,
+   "diff_ci_low": 0.229,
+   "diff_ci_high": 0.2561,
+   "approach": {
+    "n": 11169,
+    "value": 0.3413,
+    "ci_low": 0.3262,
+    "ci_high": 0.3573
+   },
+   "baseline": {
+    "n": 169684,
+    "value": 0.0993,
+    "ci_low": 0.0938,
+    "ci_high": 0.1052
+   }
+  },
+  {
+   "gender": "M",
+   "measure": "shot_index",
+   "n_matches": 350,
+   "diff": -1.145,
+   "diff_ci_low": -1.2419,
+   "diff_ci_high": -1.0464,
+   "approach": {
+    "n": 11169,
+    "value": 4.2193,
+    "ci_low": 4.132,
+    "ci_high": 4.3094
+   },
+   "baseline": {
+    "n": 169684,
+    "value": 5.3643,
+    "ci_low": 5.2616,
+    "ci_high": 5.4663
+   }
+  },
+  {
+   "gender": "W",
+   "measure": "prev_short",
+   "n_matches": 280,
+   "diff": 0.381,
+   "diff_ci_low": 0.3579,
+   "diff_ci_high": 0.4076,
+   "approach": {
+    "n": 2302,
+    "value": 0.5161,
+    "ci_low": 0.4927,
+    "ci_high": 0.5437
+   },
+   "baseline": {
+    "n": 48784,
+    "value": 0.1351,
+    "ci_low": 0.1304,
+    "ci_high": 0.1404
+   }
+  },
+  {
+   "gender": "W",
+   "measure": "prev_defensive",
+   "n_matches": 285,
+   "diff": 0.3155,
+   "diff_ci_low": 0.2958,
+   "diff_ci_high": 0.3394,
+   "approach": {
+    "n": 3472,
+    "value": 0.4078,
+    "ci_low": 0.3854,
+    "ci_high": 0.4328
+   },
+   "baseline": {
+    "n": 86596,
+    "value": 0.0924,
+    "ci_low": 0.0863,
+    "ci_high": 0.0994
+   }
+  },
+  {
+   "gender": "W",
+   "measure": "shot_index",
+   "n_matches": 285,
+   "diff": -0.443,
+   "diff_ci_low": -0.5783,
+   "diff_ci_high": -0.3162,
+   "approach": {
+    "n": 3472,
+    "value": 4.3304,
+    "ci_low": 4.2024,
+    "ci_high": 4.4611
+   },
+   "baseline": {
+    "n": 86596,
+    "value": 4.7733,
+    "ci_low": 4.6599,
+    "ci_high": 4.9021
+   }
+  }
+ ]
+}

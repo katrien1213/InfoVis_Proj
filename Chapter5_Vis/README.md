@@ -1,0 +1,1 @@
+Chapter 5 summary views: Chap5.1_TiltedBoard.js, Chap5.2_LedgerForest.js, Chap5.3_BackToFinal.js, all reading Data/processed/ch5/conclusion_ledger.json (src/ch5_ledger.py). 5.3 reuses the Introduction timeline (Intro_Vis/intro_timeline.js) and curve (Intro_Vis/intro_panels.js).

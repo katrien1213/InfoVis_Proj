@@ -1,0 +1,19 @@
+{
+  "is_mock": true,
+  "summary": "MOCK — not a result. In this made-up data the server's share of points won falls as rallies get longer.",
+  "sample": "M",
+  "matches": 635,
+  "period": "2024-01-01 to 2025-12-31",
+  "metric": "Share of points won by the server",
+  "ci_method": "Wilson 95%",
+  "rows": [
+    { "rally_bin": "1–3",  "gender": "M", "tier": "Grand Slam", "surface": "mixed", "value": 0.712, "ci_low": 0.698, "ci_high": 0.726, "n": 4000, "masked": false },
+    { "rally_bin": "1–3",  "gender": "W", "tier": "Grand Slam", "surface": "mixed", "value": 0.641, "ci_low": 0.624, "ci_high": 0.658, "n": 3000, "masked": false },
+    { "rally_bin": "4–6",  "gender": "M", "tier": "Grand Slam", "surface": "mixed", "value": 0.553, "ci_low": 0.531, "ci_high": 0.575, "n": 2000, "masked": false },
+    { "rally_bin": "4–6",  "gender": "W", "tier": "Grand Slam", "surface": "mixed", "value": 0.524, "ci_low": 0.499, "ci_high": 0.549, "n": 1500, "masked": false },
+    { "rally_bin": "7–9",  "gender": "M", "tier": "Grand Slam", "surface": "mixed", "value": 0.508, "ci_low": 0.474, "ci_high": 0.542, "n": 800,  "masked": false },
+    { "rally_bin": "7–9",  "gender": "W", "tier": "Grand Slam", "surface": "mixed", "value": 0.497, "ci_low": 0.458, "ci_high": 0.536, "n": 600,  "masked": false },
+    { "rally_bin": "10+",  "gender": "M", "tier": "Grand Slam", "surface": "mixed", "value": 0.486, "ci_low": 0.441, "ci_high": 0.531, "n": 450,  "masked": false },
+    { "rally_bin": "10+",  "gender": "W", "tier": "Grand Slam", "surface": "mixed", "value": 0.556, "ci_low": 0.337, "ci_high": 0.754, "n": 18,   "masked": true }
+  ]
+}

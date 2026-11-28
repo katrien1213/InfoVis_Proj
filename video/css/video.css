@@ -1,0 +1,169 @@
+/* Video page layout. Loaded after the site's style.css, so site charts keep their own look; everything here is
+   either video-only (stage, cards, overlays, subtitles) or a scoped override inside #stage that hides interactive
+   controls. Sizes come from config/style.json via custom properties set in js/timeline.js.
+   No CSS transitions or animations: every change is made by the GSAP master timeline. */
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: #0A0A0A; min-height: 0; display: block; }
+body { -webkit-font-smoothing: antialiased; font-synthesis: none; }
+
+#frame { width: 1920px; height: 1080px; overflow: hidden; }
+#stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; transform-origin: 0 0;
+  font-family: var(--serif); color: var(--ink); background: var(--dark); }
+#bg { position: absolute; inset: 0; background: var(--dark); }
+#shots { position: absolute; inset: 0; }
+
+/* Kill every site transition inside the stage (hover fades etc.): time belongs to GSAP only. */
+#stage *, #stage *::before, #stage *::after { transition: none !important; animation: none !important; }
+
+/* Shots are transparent; the shared #bg layer carries paper/dark so a later shot never hides an earlier
+   shot's thumbnail. */
+.shot { position: absolute; inset: 0; opacity: 0; visibility: hidden; color: var(--ink); }
+.shot.on-dark { color: var(--on-dark); }
+.shot svg.layer { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; overflow: visible; pointer-events: none; }
+
+/* Text atoms (absolute, stage px). */
+.t { position: absolute; white-space: nowrap; line-height: 1.1; margin: 0; }
+.serif { font-family: var(--serif); }
+.num { font-variant-numeric: tabular-nums lining-nums; font-feature-settings: "tnum" 1, "lnum" 1; }
+.light { font-weight: 300; }
+.semi { font-weight: 600; }
+.italic { font-style: italic; }
+.caps { text-transform: uppercase; letter-spacing: var(--caps-tracking); }
+.center { transform: translateX(-50%); text-align: center; }
+.right { transform: translateX(-100%); text-align: right; }
+.muted { color: var(--ink-3); }
+.on-dark .muted { color: var(--on-dark-muted); }
+
+/* Template A header. */
+.shot-title { font-size: var(--fs-title); font-weight: 600; letter-spacing: -0.005em; }
+.shot-sub { font-size: var(--fs-sub); color: var(--ink-3); }
+.source-tag { font-size: var(--fs-source); color: var(--ink-3); }
+
+/* Editorial atoms: kicker, figure tag, annotation rail, section tracker. */
+.kicker { color: var(--ink-2); letter-spacing: var(--caps-tracking); }
+.fig-tag { color: var(--ink-3); font-weight: 600; letter-spacing: var(--caps-tracking); }
+.note { position: absolute; padding-top: 10px; border-top: 1px solid var(--rule); font-family: var(--serif); color: var(--ink); }
+.note-n { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; margin-right: 10px;
+  border-radius: 50%; background: var(--ink); color: var(--surface); font-size: 15px; font-weight: 600; vertical-align: 2px;
+  font-variant-numeric: lining-nums; }
+.note-h { font-size: var(--fs-note-h); font-weight: 600; line-height: 1.3; }
+.note-b { margin-top: 4px; font-size: var(--fs-note-b); line-height: 1.38; color: var(--ink-2); font-variant-numeric: lining-nums tabular-nums; }
+.note-b b { color: var(--ink); font-weight: 600; }
+#tracker { position: absolute; right: 64px; display: flex; gap: 18px; z-index: 15; font-family: var(--serif); font-size: 15px;
+  font-weight: 600; letter-spacing: var(--caps-tracking); text-transform: uppercase; pointer-events: none; }
+#tracker span { color: var(--ink-3); padding-bottom: 3px; border-bottom: 2px solid transparent; }
+#tracker span.on { color: var(--ink); border-bottom-color: var(--ink); }
+/* Shot 7 shows the board at ~1.1×: its axis words (Server / Returner / Weaker / Stronger) need 15 px to read. */
+.board-flat svg text { font-size: 15px; }
+.board-flat svg > g:nth-of-type(3), .board-flat .board-caption, .board-flat .board-readout, .board-flat .board-note,
+.board-flat .board-slider, .board-flat .figure-legend { display: none !important; }
+
+/* Data cards (Shot 8): no boxes, no shadows; a 2 px rule on top, hairlines inside. */
+.card, .card-total { font-family: var(--serif); color: var(--ink); }
+.card-rule { height: 2px; background: var(--ink); margin-bottom: 12px; }
+.card-kicker { font-size: 15px; font-weight: 600; color: var(--ink-2); letter-spacing: var(--caps-tracking); }
+.card-name { font-size: 36px; font-weight: 600; margin-top: 2px; }
+.card-what { font-size: 20px; color: var(--ink-2); margin-top: 4px; }
+.card-nums { display: flex; gap: 64px; margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--rule); }
+.card-big { font-size: 72px; line-height: 1; }
+.card-lab { font-size: 18px; color: var(--ink-3); margin-top: 6px; }
+.card-waffle { margin-top: 22px; line-height: 0; }
+.card-rec { font-size: 18px; color: var(--ink-2); margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--rule); line-height: 1.4; }
+.card-total { position: absolute; left: 0; right: 0; padding-top: 12px; border-top: 2px solid var(--ink); font-size: 24px; }
+.card-total b { font-weight: 600; }
+.card-total .muted { font-size: 20px; }
+
+/* Quote panel (Shot 9, template B). */
+.quote-panel { position: absolute; left: 0; top: 0; bottom: 0; background: var(--dark); color: var(--on-dark); }
+.quote-panel .q-rule { position: absolute; left: 96px; width: 3px; background: var(--server); }
+.quote-line { font-size: var(--fs-quote); line-height: 1.45; font-weight: 400; }
+
+/* Callout labels sit on a paper knockout so they stay legible over dense marks (not a box: no border, no radius). */
+.knock { background: var(--surface); padding: 0 4px; margin-left: -4px; }
+
+/* Role tag (Shot 27) and number comparison (Shot 26). */
+.role-tag { position: absolute; font-size: 16px; letter-spacing: var(--caps-tracking); padding-bottom: 3px; border-bottom: 2px solid; font-family: var(--serif); }
+.compare { position: absolute; font-family: var(--serif); white-space: nowrap; }
+.compare .num { font-variant-numeric: tabular-nums lining-nums; font-size: 88px; line-height: 1; font-weight: 400; }
+.cmp-old { position: relative; display: inline-block; color: var(--ink-3); }
+.cmp-old .strike { position: absolute; left: -4px; right: -4px; top: 52%; height: 3px; background: var(--ink-2); transform-origin: 0 50%; }
+.cmp-arrow { display: inline-block; width: 70px; height: 1px; margin: 0 22px; vertical-align: 30px; background: var(--cmp-arrow); position: relative; transform-origin: 0 50%; }
+.cmp-arrow::after { content: ""; position: absolute; right: -1px; top: -4px; border-left: 8px solid var(--cmp-arrow); border-top: 4.5px solid transparent; border-bottom: 4.5px solid transparent; }
+.cmp-new { display: inline-block; font-weight: 600 !important; }
+.cmp-label { font-size: 18px; margin-top: 10px; color: var(--ink); }
+
+/* Scoreboard plate (Shot 24). */
+.plate { position: absolute; font-family: var(--serif); color: var(--on-dark); }
+.plate-row { display: flex; justify-content: space-between; align-items: baseline; padding: 14px 8px; border-bottom: 1px solid rgba(253,253,251,0.25); }
+.plate-row:first-child { border-top: 1px solid rgba(253,253,251,0.25); }
+.plate-role { font-size: 36px; font-weight: 600; letter-spacing: var(--caps-tracking); text-transform: uppercase; }
+.plate-pts { font-size: 120px; line-height: 1; font-weight: 400; display: inline-block; transform-origin: 70% 60%; }
+
+/* Shot 30: final score under the curve. */
+.final-score { position: absolute; font-family: var(--serif); font-size: 88px; line-height: 1; font-weight: 400; white-space: nowrap; }
+.final-score .dash { color: var(--ink-3); }
+
+/* Inline word swap (TYPE A titles): the changing word sits in a clipped slot; old and new words slide. */
+.swap { position: relative; display: inline-block; overflow: hidden; vertical-align: bottom; }
+.swap > span { display: inline-block; white-space: nowrap; }
+.swap > span + span { position: absolute; left: 0; top: 0; }
+.swap { white-space: nowrap; }
+
+/* Highlight: same-colour bar behind a number, scaled with it. */
+.hl { position: absolute; transform-origin: 50% 60%; }
+.hl .bar { position: absolute; left: -6px; right: -6px; top: 8%; bottom: 4%; opacity: 0; }
+.hl .t { position: relative; }
+
+/* Site chart frames: a positioned box (moved by GSAP: thumbnails, TYPE B) holding the site module at its render
+   width, CSS-scaled to the display width. */
+.chart-frame { position: absolute; transform-origin: 0 0; }
+.chart-frame > .chart-scale { transform-origin: 0 0; }
+.chart-frame .chart { background: transparent; }
+
+/* --- Site controls hidden inside the stage (the timeline drives the charts instead). --- */
+#stage .anim-controls, #stage .anim-caption, #stage .filter-row, #stage .chart-controls, #stage .intro-toggles,
+#stage .intro-controls, #stage .intro-jumps, #stage .chart-explore, #stage .chart-takeaway, #stage .data-note,
+#stage .intro-root .figure-legend, #stage .board-slider, #stage .layer-slider, #stage .final-info, #stage .chart-subnote, #stage .panel-heading, #stage .intro-final, #stage .intro-status, #stage .board-controls, #stage .ledger-controls,
+#stage input[type=range] { display: none !important; }
+
+/* Site legends stay (they explain the marks); they sit above the plot as on the site. */
+#stage .figure-legend { margin-bottom: 6px; }
+
+/* --- Prologue panels: bigger readouts inside the video (scoped overrides; the site CSS is untouched). --- */
+#stage .intro-big { gap: 56px; }
+#stage .intro-big-name { font-size: 18px; }
+#stage .intro-big-num { font-size: 44px; }
+#stage .intro-aside { padding-top: 8px; }
+#stage .intro-aside-big { font-size: 46px; line-height: 1.05; font-variant-numeric: tabular-nums lining-nums; }
+#stage .intro-aside-note { display: none; }
+#stage .intro-aside-row { font-size: 14px; }
+#stage .intro-aside-k { font-size: 12.5px; }
+
+/* Subtitles: bottom 120 px only; white on a 65 % black bar. */
+#subtitles { position: absolute; left: 0; right: 0; bottom: 0; height: 120px; pointer-events: none; z-index: 20; }
+.cue { position: absolute; left: 50%; bottom: var(--sub-bottom); transform: translateX(-50%); opacity: 0; visibility: hidden;
+  max-width: 1500px; padding: var(--sub-pad-y) var(--sub-pad-x); border-radius: var(--sub-radius);
+  background: var(--sub-bar); color: var(--sub-text); font-family: var(--serif); font-weight: var(--sub-weight);
+  font-size: var(--sub-size); line-height: var(--sub-lh); text-align: center; white-space: nowrap;
+  font-variant-numeric: lining-nums; }
+body.nosubs #subtitles { display: none; }
+
+/* Safe-area overlay (dev toggle). */
+#safe-overlay { position: absolute; inset: 0; pointer-events: none; z-index: 50; }
+#safe-overlay .safe-box { position: absolute; left: 64px; top: 64px; right: 64px; bottom: 120px; outline: 2px dashed #ff2d78; }
+#safe-overlay .sub-zone { position: absolute; left: 0; right: 0; bottom: 0; height: 120px; background: rgba(0, 160, 255, 0.12);
+  outline: 2px dashed #00a0ff; }
+
+/* Dev preview */
+body.dev { background: #1b1b1b; color: #ddd; font: 13px/1.4 system-ui, sans-serif; }
+body.dev #frame { margin: 12px auto 0; transform-origin: 0 0; }
+#dev { max-width: 1400px; margin: 0 auto; padding: 10px 16px 40px; }
+#dev .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 6px 0; }
+#dev input[type=range] { flex: 1; min-width: 300px; }
+#dev button { background: #333; color: #eee; border: 1px solid #555; border-radius: 3px; padding: 3px 9px; cursor: pointer; font: inherit; }
+#dev button.on { background: #2a78d6; border-color: #2a78d6; }
+#dev .tc { font-variant-numeric: tabular-nums; min-width: 150px; }
+#dev .labels button { padding: 2px 6px; font-size: 12px; }
+#dev .labels button.placeholder { color: #888; }
+#error { position: fixed; left: 0; right: 0; top: 0; padding: 12px; background: #a3271c; color: #fff; font: 14px system-ui; white-space: pre-wrap; z-index: 99; }

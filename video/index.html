@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>The Court Is a Chessboard — video</title>
+  <!-- Video page: a 1920×1080 stage driven by one paused GSAP timeline. The site's chart modules are imported and
+       drawn here directly (js/charts.js); site files are loaded read-only.
+       ?dev = preview controls · ?render = recording mode · &nosubs = no burned-in subtitles. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="css/video.css">
+  <script src="lib/gsap.min.js"></script>
+</head>
+<body>
+  <div id="frame">
+    <div id="stage">
+      <div id="bg"></div>
+      <div id="shots"></div>
+      <div id="subtitles" aria-live="polite"></div>
+      <div id="safe-overlay" hidden>
+        <div class="safe-box"></div>
+        <div class="sub-zone"></div>
+      </div>
+    </div>
+  </div>
+  <div class="chart-tooltip" id="tooltip" role="status" hidden></div>
+  <div id="dev" hidden></div>
+  <div id="error" hidden></div>
+  <script type="module" src="js/timeline.js"></script>
+</body>
+</html>

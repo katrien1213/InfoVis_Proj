@@ -1,0 +1,1202 @@
+{
+ "is_mock": false,
+ "summary": "In charted Grand Slam and Tour Finals matches, 58% of points end within three shots and 9% last ten shots or more.",
+ "meta": {
+  "sample": "M",
+  "description": "MCP-charted Grand Slams and Tour Finals",
+  "period": "2024–2025",
+  "matches": 635,
+  "points": 116209,
+  "rally_definition": "MCP's convention: shots including the serve, excluding the error shot; double faults fall in 1–3, as in MCP's Rally table",
+  "ci_method": "bootstrap 95%, resampling matches (B = 1000, seed 42)",
+  "excluded_points": 368,
+  "generated_by": "src/ch2_rally_hist.py"
+ },
+ "bins": [
+  "1–3",
+  "4–6",
+  "7–9",
+  "10+"
+ ],
+ "share": [
+  {
+   "gender": "all",
+   "surface": "all",
+   "bin": "1–3",
+   "count": 67312,
+   "share": 0.5792,
+   "ci_low": 0.5721,
+   "ci_high": 0.5865,
+   "n_points": 116209,
+   "n_matches": 635,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "all",
+   "bin": "4–6",
+   "count": 26732,
+   "share": 0.23,
+   "ci_low": 0.2271,
+   "ci_high": 0.2334,
+   "n_points": 116209,
+   "n_matches": 635,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "all",
+   "bin": "7–9",
+   "count": 12201,
+   "share": 0.105,
+   "ci_low": 0.1022,
+   "ci_high": 0.1076,
+   "n_points": 116209,
+   "n_matches": 635,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "all",
+   "bin": "10+",
+   "count": 9964,
+   "share": 0.0857,
+   "ci_low": 0.0819,
+   "ci_high": 0.0896,
+   "n_points": 116209,
+   "n_matches": 635,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "Hard",
+   "bin": "1–3",
+   "count": 37115,
+   "share": 0.5833,
+   "ci_low": 0.5749,
+   "ci_high": 0.592,
+   "n_points": 63630,
+   "n_matches": 356,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "Hard",
+   "bin": "4–6",
+   "count": 14114,
+   "share": 0.2218,
+   "ci_low": 0.2177,
+   "ci_high": 0.2259,
+   "n_points": 63630,
+   "n_matches": 356,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "Hard",
+   "bin": "7–9",
+   "count": 6615,
+   "share": 0.104,
+   "ci_low": 0.1006,
+   "ci_high": 0.1073,
+   "n_points": 63630,
+   "n_matches": 356,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "Hard",
+   "bin": "10+",
+   "count": 5786,
+   "share": 0.0909,
+   "ci_low": 0.086,
+   "ci_high": 0.0965,
+   "n_points": 63630,
+   "n_matches": 356,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "Clay",
+   "bin": "1–3",
+   "count": 15781,
+   "share": 0.5351,
+   "ci_low": 0.5224,
+   "ci_high": 0.5477,
+   "n_points": 29493,
+   "n_matches": 153,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "Clay",
+   "bin": "4–6",
+   "count": 7408,
+   "share": 0.2512,
+   "ci_low": 0.2451,
+   "ci_high": 0.2566,
+   "n_points": 29493,
+   "n_matches": 153,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "Clay",
+   "bin": "7–9",
+   "count": 3539,
+   "share": 0.12,
+   "ci_low": 0.1144,
+   "ci_high": 0.1258,
+   "n_points": 29493,
+   "n_matches": 153,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "Clay",
+   "bin": "10+",
+   "count": 2765,
+   "share": 0.0938,
+   "ci_low": 0.0867,
+   "ci_high": 0.1009,
+   "n_points": 29493,
+   "n_matches": 153,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "Grass",
+   "bin": "1–3",
+   "count": 14416,
+   "share": 0.6244,
+   "ci_low": 0.609,
+   "ci_high": 0.6386,
+   "n_points": 23086,
+   "n_matches": 126,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "Grass",
+   "bin": "4–6",
+   "count": 5210,
+   "share": 0.2257,
+   "ci_low": 0.2178,
+   "ci_high": 0.2335,
+   "n_points": 23086,
+   "n_matches": 126,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "Grass",
+   "bin": "7–9",
+   "count": 2047,
+   "share": 0.0887,
+   "ci_low": 0.0838,
+   "ci_high": 0.0938,
+   "n_points": 23086,
+   "n_matches": 126,
+   "masked": false
+  },
+  {
+   "gender": "all",
+   "surface": "Grass",
+   "bin": "10+",
+   "count": 1413,
+   "share": 0.0612,
+   "ci_low": 0.0547,
+   "ci_high": 0.0681,
+   "n_points": 23086,
+   "n_matches": 126,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "all",
+   "bin": "1–3",
+   "count": 45205,
+   "share": 0.5836,
+   "ci_low": 0.5752,
+   "ci_high": 0.5922,
+   "n_points": 77456,
+   "n_matches": 350,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "all",
+   "bin": "4–6",
+   "count": 17199,
+   "share": 0.222,
+   "ci_low": 0.218,
+   "ci_high": 0.2262,
+   "n_points": 77456,
+   "n_matches": 350,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "all",
+   "bin": "7–9",
+   "count": 8035,
+   "share": 0.1037,
+   "ci_low": 0.1003,
+   "ci_high": 0.107,
+   "n_points": 77456,
+   "n_matches": 350,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "all",
+   "bin": "10+",
+   "count": 7017,
+   "share": 0.0906,
+   "ci_low": 0.086,
+   "ci_high": 0.0953,
+   "n_points": 77456,
+   "n_matches": 350,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "Hard",
+   "bin": "1–3",
+   "count": 24452,
+   "share": 0.5865,
+   "ci_low": 0.5753,
+   "ci_high": 0.5965,
+   "n_points": 41692,
+   "n_matches": 196,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "Hard",
+   "bin": "4–6",
+   "count": 8884,
+   "share": 0.2131,
+   "ci_low": 0.2085,
+   "ci_high": 0.2175,
+   "n_points": 41692,
+   "n_matches": 196,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "Hard",
+   "bin": "7–9",
+   "count": 4289,
+   "share": 0.1029,
+   "ci_low": 0.099,
+   "ci_high": 0.1071,
+   "n_points": 41692,
+   "n_matches": 196,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "Hard",
+   "bin": "10+",
+   "count": 4067,
+   "share": 0.0975,
+   "ci_low": 0.0909,
+   "ci_high": 0.1048,
+   "n_points": 41692,
+   "n_matches": 196,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "Clay",
+   "bin": "1–3",
+   "count": 11384,
+   "share": 0.543,
+   "ci_low": 0.528,
+   "ci_high": 0.5563,
+   "n_points": 20964,
+   "n_matches": 92,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "Clay",
+   "bin": "4–6",
+   "count": 5098,
+   "share": 0.2432,
+   "ci_low": 0.2356,
+   "ci_high": 0.2503,
+   "n_points": 20964,
+   "n_matches": 92,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "Clay",
+   "bin": "7–9",
+   "count": 2479,
+   "share": 0.1183,
+   "ci_low": 0.1116,
+   "ci_high": 0.1244,
+   "n_points": 20964,
+   "n_matches": 92,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "Clay",
+   "bin": "10+",
+   "count": 2003,
+   "share": 0.0955,
+   "ci_low": 0.0885,
+   "ci_high": 0.1044,
+   "n_points": 20964,
+   "n_matches": 92,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "Grass",
+   "bin": "1–3",
+   "count": 9369,
+   "share": 0.633,
+   "ci_low": 0.6136,
+   "ci_high": 0.6509,
+   "n_points": 14800,
+   "n_matches": 62,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "Grass",
+   "bin": "4–6",
+   "count": 3217,
+   "share": 0.2174,
+   "ci_low": 0.2071,
+   "ci_high": 0.2274,
+   "n_points": 14800,
+   "n_matches": 62,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "Grass",
+   "bin": "7–9",
+   "count": 1267,
+   "share": 0.0856,
+   "ci_low": 0.0791,
+   "ci_high": 0.0934,
+   "n_points": 14800,
+   "n_matches": 62,
+   "masked": false
+  },
+  {
+   "gender": "M",
+   "surface": "Grass",
+   "bin": "10+",
+   "count": 947,
+   "share": 0.064,
+   "ci_low": 0.0561,
+   "ci_high": 0.073,
+   "n_points": 14800,
+   "n_matches": 62,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "all",
+   "bin": "1–3",
+   "count": 22107,
+   "share": 0.5705,
+   "ci_low": 0.5593,
+   "ci_high": 0.5818,
+   "n_points": 38753,
+   "n_matches": 285,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "all",
+   "bin": "4–6",
+   "count": 9533,
+   "share": 0.246,
+   "ci_low": 0.2408,
+   "ci_high": 0.2506,
+   "n_points": 38753,
+   "n_matches": 285,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "all",
+   "bin": "7–9",
+   "count": 4166,
+   "share": 0.1075,
+   "ci_low": 0.1027,
+   "ci_high": 0.1123,
+   "n_points": 38753,
+   "n_matches": 285,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "all",
+   "bin": "10+",
+   "count": 2947,
+   "share": 0.076,
+   "ci_low": 0.0699,
+   "ci_high": 0.0826,
+   "n_points": 38753,
+   "n_matches": 285,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "Hard",
+   "bin": "1–3",
+   "count": 12663,
+   "share": 0.5772,
+   "ci_low": 0.5632,
+   "ci_high": 0.5911,
+   "n_points": 21938,
+   "n_matches": 160,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "Hard",
+   "bin": "4–6",
+   "count": 5230,
+   "share": 0.2384,
+   "ci_low": 0.2327,
+   "ci_high": 0.2444,
+   "n_points": 21938,
+   "n_matches": 160,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "Hard",
+   "bin": "7–9",
+   "count": 2326,
+   "share": 0.106,
+   "ci_low": 0.0999,
+   "ci_high": 0.1121,
+   "n_points": 21938,
+   "n_matches": 160,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "Hard",
+   "bin": "10+",
+   "count": 1719,
+   "share": 0.0784,
+   "ci_low": 0.0704,
+   "ci_high": 0.0871,
+   "n_points": 21938,
+   "n_matches": 160,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "Clay",
+   "bin": "1–3",
+   "count": 4397,
+   "share": 0.5155,
+   "ci_low": 0.4919,
+   "ci_high": 0.5404,
+   "n_points": 8529,
+   "n_matches": 61,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "Clay",
+   "bin": "4–6",
+   "count": 2310,
+   "share": 0.2708,
+   "ci_low": 0.2613,
+   "ci_high": 0.2798,
+   "n_points": 8529,
+   "n_matches": 61,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "Clay",
+   "bin": "7–9",
+   "count": 1060,
+   "share": 0.1243,
+   "ci_low": 0.1132,
+   "ci_high": 0.1359,
+   "n_points": 8529,
+   "n_matches": 61,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "Clay",
+   "bin": "10+",
+   "count": 762,
+   "share": 0.0893,
+   "ci_low": 0.0775,
+   "ci_high": 0.1016,
+   "n_points": 8529,
+   "n_matches": 61,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "Grass",
+   "bin": "1–3",
+   "count": 5047,
+   "share": 0.6091,
+   "ci_low": 0.5865,
+   "ci_high": 0.6299,
+   "n_points": 8286,
+   "n_matches": 64,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "Grass",
+   "bin": "4–6",
+   "count": 1993,
+   "share": 0.2405,
+   "ci_low": 0.2304,
+   "ci_high": 0.2508,
+   "n_points": 8286,
+   "n_matches": 64,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "Grass",
+   "bin": "7–9",
+   "count": 780,
+   "share": 0.0941,
+   "ci_low": 0.0863,
+   "ci_high": 0.1029,
+   "n_points": 8286,
+   "n_matches": 64,
+   "masked": false
+  },
+  {
+   "gender": "W",
+   "surface": "Grass",
+   "bin": "10+",
+   "count": 466,
+   "share": 0.0562,
+   "ci_low": 0.0471,
+   "ci_high": 0.0672,
+   "n_points": 8286,
+   "n_matches": 64,
+   "masked": false
+  }
+ ],
+ "cases": [
+  {
+   "match_id": "20250608-M-Roland_Garros-F-Jannik_Sinner-Carlos_Alcaraz",
+   "label": "2025 Roland Garros F · Sinner v Alcaraz",
+   "role": "rivalry_final",
+   "gender": "M",
+   "surface": "Clay",
+   "n_points": 382,
+   "bins": [
+    {
+     "bin": "1–3",
+     "count": 192,
+     "share": 0.5026
+    },
+    {
+     "bin": "4–6",
+     "count": 102,
+     "share": 0.267
+    },
+    {
+     "bin": "7–9",
+     "count": 53,
+     "share": 0.1387
+    },
+    {
+     "bin": "10+",
+     "count": 35,
+     "share": 0.0916
+    }
+   ]
+  },
+  {
+   "match_id": "20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner",
+   "label": "2025 Wimbledon F · Alcaraz v Sinner",
+   "role": "rivalry_final",
+   "gender": "M",
+   "surface": "Grass",
+   "n_points": 238,
+   "bins": [
+    {
+     "bin": "1–3",
+     "count": 150,
+     "share": 0.6303
+    },
+    {
+     "bin": "4–6",
+     "count": 48,
+     "share": 0.2017
+    },
+    {
+     "bin": "7–9",
+     "count": 27,
+     "share": 0.1134
+    },
+    {
+     "bin": "10+",
+     "count": 13,
+     "share": 0.0546
+    }
+   ]
+  },
+  {
+   "match_id": "20250907-M-US_Open-F-Jannik_Sinner-Carlos_Alcaraz",
+   "label": "2025 US Open F · Sinner v Alcaraz",
+   "role": "rivalry_final",
+   "gender": "M",
+   "surface": "Hard",
+   "n_points": 201,
+   "bins": [
+    {
+     "bin": "1–3",
+     "count": 118,
+     "share": 0.5871
+    },
+    {
+     "bin": "4–6",
+     "count": 52,
+     "share": 0.2587
+    },
+    {
+     "bin": "7–9",
+     "count": 13,
+     "share": 0.0647
+    },
+    {
+     "bin": "10+",
+     "count": 18,
+     "share": 0.0896
+    }
+   ]
+  },
+  {
+   "match_id": "20251116-M-Tour_Finals-F-Carlos_Alcaraz-Jannik_Sinner",
+   "label": "2025 Tour Finals F · Alcaraz v Sinner",
+   "role": "rivalry_final",
+   "gender": "M",
+   "surface": "Hard",
+   "n_points": 150,
+   "bins": [
+    {
+     "bin": "1–3",
+     "count": 93,
+     "share": 0.62
+    },
+    {
+     "bin": "4–6",
+     "count": 32,
+     "share": 0.2133
+    },
+    {
+     "bin": "7–9",
+     "count": 13,
+     "share": 0.0867
+    },
+    {
+     "bin": "10+",
+     "count": 12,
+     "share": 0.08
+    }
+   ]
+  },
+  {
+   "match_id": "20240128-M-Australian_Open-F-Jannik_Sinner-Daniil_Medvedev",
+   "label": "2024 Australian Open F · Sinner v Medvedev",
+   "role": "slam_final",
+   "gender": "M",
+   "surface": "Hard",
+   "n_points": 282,
+   "bins": [
+    {
+     "bin": "1–3",
+     "count": 137,
+     "share": 0.4858
+    },
+    {
+     "bin": "4–6",
+     "count": 58,
+     "share": 0.2057
+    },
+    {
+     "bin": "7–9",
+     "count": 38,
+     "share": 0.1348
+    },
+    {
+     "bin": "10+",
+     "count": 49,
+     "share": 0.1738
+    }
+   ]
+  },
+  {
+   "match_id": "20250906-W-US_Open-F-Aryna_Sabalenka-Amanda_Anisimova",
+   "label": "2025 US Open F · Sabalenka v Anisimova",
+   "role": "slam_final",
+   "gender": "W",
+   "surface": "Hard",
+   "n_points": 135,
+   "bins": [
+    {
+     "bin": "1–3",
+     "count": 94,
+     "share": 0.6963
+    },
+    {
+     "bin": "4–6",
+     "count": 30,
+     "share": 0.2222
+    },
+    {
+     "bin": "7–9",
+     "count": 8,
+     "share": 0.0593
+    },
+    {
+     "bin": "10+",
+     "count": 3,
+     "share": 0.0222
+    }
+   ]
+  },
+  {
+   "match_id": "20250712-W-Wimbledon-F-Amanda_Anisimova-Iga_Swiatek",
+   "label": "2025 Wimbledon F · Anisimova v Swiatek",
+   "role": "slam_final",
+   "gender": "W",
+   "surface": "Grass",
+   "n_points": 79,
+   "bins": [
+    {
+     "bin": "1–3",
+     "count": 51,
+     "share": 0.6456
+    },
+    {
+     "bin": "4–6",
+     "count": 18,
+     "share": 0.2278
+    },
+    {
+     "bin": "7–9",
+     "count": 4,
+     "share": 0.0506
+    },
+    {
+     "bin": "10+",
+     "count": 6,
+     "share": 0.0759
+    }
+   ]
+  },
+  {
+   "match_id": "20240713-W-Wimbledon-F-Jasmine_Paolini-Barbora_Krejcikova",
+   "label": "2024 Wimbledon F · Paolini v Krejcikova",
+   "role": "underdog",
+   "gender": "W",
+   "surface": "Grass",
+   "n_points": 158,
+   "bins": [
+    {
+     "bin": "1–3",
+     "count": 93,
+     "share": 0.5886
+    },
+    {
+     "bin": "4–6",
+     "count": 37,
+     "share": 0.2342
+    },
+    {
+     "bin": "7–9",
+     "count": 18,
+     "share": 0.1139
+    },
+    {
+     "bin": "10+",
+     "count": 10,
+     "share": 0.0633
+    }
+   ]
+  },
+  {
+   "match_id": "20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva",
+   "label": "2025 Roland Garros QF · Boisson v Andreeva",
+   "role": "underdog",
+   "gender": "W",
+   "surface": "Clay",
+   "n_points": 178,
+   "bins": [
+    {
+     "bin": "1–3",
+     "count": 88,
+     "share": 0.4944
+    },
+    {
+     "bin": "4–6",
+     "count": 50,
+     "share": 0.2809
+    },
+    {
+     "bin": "7–9",
+     "count": 20,
+     "share": 0.1124
+    },
+    {
+     "bin": "10+",
+     "count": 20,
+     "share": 0.1124
+    }
+   ]
+  },
+  {
+   "match_id": "20250602-M-Roland_Garros-R16-Alexander_Bublik-Jack_Draper",
+   "label": "2025 Roland Garros R16 · Bublik v Draper",
+   "role": "underdog",
+   "gender": "M",
+   "surface": "Clay",
+   "n_points": 235,
+   "bins": [
+    {
+     "bin": "1–3",
+     "count": 138,
+     "share": 0.5872
+    },
+    {
+     "bin": "4–6",
+     "count": 61,
+     "share": 0.2596
+    },
+    {
+     "bin": "7–9",
+     "count": 26,
+     "share": 0.1106
+    },
+    {
+     "bin": "10+",
+     "count": 10,
+     "share": 0.0426
+    }
+   ]
+  }
+ ],
+ "crosscheck_he": {
+  "meta": {
+   "sample": "H",
+   "description": "Hawk-Eye, Australian Open and Roland Garros",
+   "period": "2019–2021",
+   "matches": 792,
+   "points": 140856,
+   "excluded_points": 584,
+   "rally_definition": "Hawk-Eye rally_length (incl. serve; double fault = 0, ace = 1)"
+  },
+  "share": [
+   {
+    "gender": "all",
+    "surface": "Hard",
+    "bin": "1–3",
+    "count": 56125,
+    "share": 0.626,
+    "ci_low": 0.6129,
+    "ci_high": 0.6401,
+    "n_points": 89660,
+    "n_matches": 503,
+    "masked": false
+   },
+   {
+    "gender": "all",
+    "surface": "Hard",
+    "bin": "4–6",
+    "count": 18384,
+    "share": 0.205,
+    "ci_low": 0.199,
+    "ci_high": 0.2109,
+    "n_points": 89660,
+    "n_matches": 503,
+    "masked": false
+   },
+   {
+    "gender": "all",
+    "surface": "Hard",
+    "bin": "7–9",
+    "count": 8092,
+    "share": 0.0903,
+    "ci_low": 0.0858,
+    "ci_high": 0.0947,
+    "n_points": 89660,
+    "n_matches": 503,
+    "masked": false
+   },
+   {
+    "gender": "all",
+    "surface": "Hard",
+    "bin": "10+",
+    "count": 7059,
+    "share": 0.0787,
+    "ci_low": 0.0738,
+    "ci_high": 0.0835,
+    "n_points": 89660,
+    "n_matches": 503,
+    "masked": false
+   },
+   {
+    "gender": "all",
+    "surface": "Clay",
+    "bin": "1–3",
+    "count": 26973,
+    "share": 0.5269,
+    "ci_low": 0.5163,
+    "ci_high": 0.5368,
+    "n_points": 51196,
+    "n_matches": 289,
+    "masked": false
+   },
+   {
+    "gender": "all",
+    "surface": "Clay",
+    "bin": "4–6",
+    "count": 12782,
+    "share": 0.2497,
+    "ci_low": 0.2456,
+    "ci_high": 0.254,
+    "n_points": 51196,
+    "n_matches": 289,
+    "masked": false
+   },
+   {
+    "gender": "all",
+    "surface": "Clay",
+    "bin": "7–9",
+    "count": 6232,
+    "share": 0.1217,
+    "ci_low": 0.1179,
+    "ci_high": 0.1259,
+    "n_points": 51196,
+    "n_matches": 289,
+    "masked": false
+   },
+   {
+    "gender": "all",
+    "surface": "Clay",
+    "bin": "10+",
+    "count": 5209,
+    "share": 0.1017,
+    "ci_low": 0.0954,
+    "ci_high": 0.1089,
+    "n_points": 51196,
+    "n_matches": 289,
+    "masked": false
+   },
+   {
+    "gender": "M",
+    "surface": "Hard",
+    "bin": "1–3",
+    "count": 34873,
+    "share": 0.6401,
+    "ci_low": 0.6231,
+    "ci_high": 0.6597,
+    "n_points": 54482,
+    "n_matches": 250,
+    "masked": false
+   },
+   {
+    "gender": "M",
+    "surface": "Hard",
+    "bin": "4–6",
+    "count": 10548,
+    "share": 0.1936,
+    "ci_low": 0.1856,
+    "ci_high": 0.201,
+    "n_points": 54482,
+    "n_matches": 250,
+    "masked": false
+   },
+   {
+    "gender": "M",
+    "surface": "Hard",
+    "bin": "7–9",
+    "count": 4641,
+    "share": 0.0852,
+    "ci_low": 0.0793,
+    "ci_high": 0.0902,
+    "n_points": 54482,
+    "n_matches": 250,
+    "masked": false
+   },
+   {
+    "gender": "M",
+    "surface": "Hard",
+    "bin": "10+",
+    "count": 4420,
+    "share": 0.0811,
+    "ci_low": 0.0737,
+    "ci_high": 0.0875,
+    "n_points": 54482,
+    "n_matches": 250,
+    "masked": false
+   },
+   {
+    "gender": "M",
+    "surface": "Clay",
+    "bin": "1–3",
+    "count": 16617,
+    "share": 0.5358,
+    "ci_low": 0.5209,
+    "ci_high": 0.5504,
+    "n_points": 31011,
+    "n_matches": 145,
+    "masked": false
+   },
+   {
+    "gender": "M",
+    "surface": "Clay",
+    "bin": "4–6",
+    "count": 7460,
+    "share": 0.2406,
+    "ci_low": 0.2348,
+    "ci_high": 0.246,
+    "n_points": 31011,
+    "n_matches": 145,
+    "masked": false
+   },
+   {
+    "gender": "M",
+    "surface": "Clay",
+    "bin": "7–9",
+    "count": 3600,
+    "share": 0.1161,
+    "ci_low": 0.1108,
+    "ci_high": 0.1213,
+    "n_points": 31011,
+    "n_matches": 145,
+    "masked": false
+   },
+   {
+    "gender": "M",
+    "surface": "Clay",
+    "bin": "10+",
+    "count": 3334,
+    "share": 0.1075,
+    "ci_low": 0.0987,
+    "ci_high": 0.1171,
+    "n_points": 31011,
+    "n_matches": 145,
+    "masked": false
+   },
+   {
+    "gender": "W",
+    "surface": "Hard",
+    "bin": "1–3",
+    "count": 21252,
+    "share": 0.6041,
+    "ci_low": 0.5849,
+    "ci_high": 0.6236,
+    "n_points": 35178,
+    "n_matches": 253,
+    "masked": false
+   },
+   {
+    "gender": "W",
+    "surface": "Hard",
+    "bin": "4–6",
+    "count": 7836,
+    "share": 0.2228,
+    "ci_low": 0.2149,
+    "ci_high": 0.2304,
+    "n_points": 35178,
+    "n_matches": 253,
+    "masked": false
+   },
+   {
+    "gender": "W",
+    "surface": "Hard",
+    "bin": "7–9",
+    "count": 3451,
+    "share": 0.0981,
+    "ci_low": 0.091,
+    "ci_high": 0.1047,
+    "n_points": 35178,
+    "n_matches": 253,
+    "masked": false
+   },
+   {
+    "gender": "W",
+    "surface": "Hard",
+    "bin": "10+",
+    "count": 2639,
+    "share": 0.075,
+    "ci_low": 0.0677,
+    "ci_high": 0.0825,
+    "n_points": 35178,
+    "n_matches": 253,
+    "masked": false
+   },
+   {
+    "gender": "W",
+    "surface": "Clay",
+    "bin": "1–3",
+    "count": 10356,
+    "share": 0.5131,
+    "ci_low": 0.4986,
+    "ci_high": 0.5288,
+    "n_points": 20185,
+    "n_matches": 144,
+    "masked": false
+   },
+   {
+    "gender": "W",
+    "surface": "Clay",
+    "bin": "4–6",
+    "count": 5322,
+    "share": 0.2637,
+    "ci_low": 0.2575,
+    "ci_high": 0.2699,
+    "n_points": 20185,
+    "n_matches": 144,
+    "masked": false
+   },
+   {
+    "gender": "W",
+    "surface": "Clay",
+    "bin": "7–9",
+    "count": 2632,
+    "share": 0.1304,
+    "ci_low": 0.1248,
+    "ci_high": 0.1364,
+    "n_points": 20185,
+    "n_matches": 144,
+    "masked": false
+   },
+   {
+    "gender": "W",
+    "surface": "Clay",
+    "bin": "10+",
+    "count": 1875,
+    "share": 0.0929,
+    "ci_low": 0.0835,
+    "ci_high": 0.102,
+    "n_points": 20185,
+    "n_matches": 144,
+    "masked": false
+   }
+  ]
+ }
+}

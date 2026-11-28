@@ -1,0 +1,9 @@
+/* Local font files go here (no network fonts in the video).
+   Pending: Source Serif 4 (site serif), Inter, JetBrains Mono — all SIL OFL. Once the .woff2 files are in
+   video/assets/fonts/, add one @font-face per family/weight (300 and 600 only), e.g.
+
+   @font-face { font-family: "Source Serif 4"; font-weight: 300 600; font-style: normal;
+                src: url("../assets/fonts/SourceSerif4-Variable.woff2") format("woff2"); }
+
+   Until then the stacks in config/style.json fall back to Iowan Old Style (serif) and system-ui = SF Pro (sans,
+   true 300/600 weights, tabular figures). */

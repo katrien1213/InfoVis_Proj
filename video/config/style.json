@@ -1,0 +1,235 @@
+{
+  "_comment": "Single source of visual values for the video (v2, editorial documentary). Data colours (role, player) are NOT duplicated here: timeline.js merges them from Shared_Vis/palette.js, and paper/ink tokens come from the site's style.css custom properties, so the video and the site cannot drift apart.",
+  "stage": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "deviceScaleFactor": 2
+  },
+  "safe": {
+    "margin": 64,
+    "subtitleZone": 120,
+    "_comment": "Content box = x 64..1856, y 64..960. Only subtitles may enter y > 960. Header band y 64..150, chart area y 170..940, source tag baseline y 948.",
+    "content": {
+      "x0": 64,
+      "x1": 1856,
+      "y0": 64,
+      "y1": 960
+    },
+    "header": {
+      "y0": 64,
+      "y1": 150
+    },
+    "chart": {
+      "y0": 176,
+      "y1": 940
+    },
+    "sourceTagY": 948
+  },
+  "colors": {
+    "dark": "#0A0A0A",
+    "onDark": "#fdfdfb",
+    "onDarkMuted": "rgba(253,253,251,0.6)",
+    "arrow": "#999999",
+    "subtitleText": "#ffffff",
+    "subtitleBar": "rgba(0,0,0,0.65)",
+    "_paper": "bg / ink / ink2 / ink3 / rule are read from the site's style.css (--surface, --ink, --ink-2, --ink-3, --rule)"
+  },
+  "fonts": {
+    "_comment": "The site's stack (style.css --font): Source Serif 4 from Google Fonts, loaded with 300/400/600 and italic. Numbers use tabular figures.",
+    "serif": "\"Source Serif 4\", \"Source Serif Pro\", Georgia, serif",
+    "weights": {
+      "light": 300,
+      "regular": 400,
+      "semibold": 600
+    },
+    "capsTracking": "0.08em"
+  },
+  "type": {
+    "_comment": "CSS px at 1080p.",
+    "chapterNumber": 80,
+    "chapterTitle": 64,
+    "chapterSubtitle": 36,
+    "shotTitle": 36,
+    "shotSub": 20,
+    "label": 22,
+    "labelMin": 20,
+    "labelMax": 24,
+    "tick": 17,
+    "readout": 88,
+    "readoutMin": 80,
+    "readoutMax": 100,
+    "subtitle": 30,
+    "quote": 24,
+    "sourceTag": 16,
+    "roleTag": 16,
+    "explain": 18,
+    "kicker": 15
+  },
+  "charts": {
+    "_comment": "Site charts render at renderWidth (their own layout) and are CSS-scaled to displayWidth, so site text (10-15 px) lands at 16-24 px. Per-shot values live in shots.json; these are defaults.",
+    "renderWidth": 1000,
+    "displayWidthMin": 1400,
+    "displayHeightMin": 600
+  },
+  "subtitles": {
+    "maxCharsPerLine": 46,
+    "maxLines": 2,
+    "minDuration": 2.5,
+    "secondsPerChar": 0.045,
+    "gap": 0.15,
+    "fade": 0.15,
+    "bottom": 22,
+    "padX": 12,
+    "padY": 8,
+    "radius": 4,
+    "lineHeight": 1.25,
+    "weight": 400
+  },
+  "thumbs": {
+    "_comment": "TYPE B: the previous chart shrinks into the top-left corner; the new shot's title then starts to the right of the thumbnails. At most two.",
+    "width": 230,
+    "height": 82,
+    "gap": 16,
+    "left": 64,
+    "top": 64,
+    "opacity": 0.4,
+    "max": 2
+  },
+  "motion": {
+    "_comment": "Everything is driven by the paused GSAP master timeline. No setTimeout/setInterval/own rAF timing, no D3 transitions, no CSS animation/transition. Every tween is fromTo with immediateRender:false so seeking in any order is deterministic. Site charts are moved by proxies whose onUpdate calls the site's own hooks.",
+    "title": {
+      "duration": 0.3,
+      "ease": "power2.out"
+    },
+    "chartIn": {
+      "duration": 0.5,
+      "ease": "power2.out"
+    },
+    "data": {
+      "duration": 2.0,
+      "min": 1.5,
+      "max": 2.5,
+      "ease": "power2.inOut"
+    },
+    "callout": {
+      "duration": 0.35,
+      "stagger": 0.12,
+      "ease": "power2.out"
+    },
+    "pulse": {
+      "scale": 1.05,
+      "duration": 0.3,
+      "barOpacity": 0.12
+    },
+    "focus": {
+      "dim": 0.3,
+      "blur": 2,
+      "duration": 0.4
+    },
+    "typeA": {
+      "duration": 1.8,
+      "ease": "power2.inOut",
+      "labelFade": 0.3
+    },
+    "typeB": {
+      "duration": 0.6,
+      "ease": "power3.inOut",
+      "pushX": -120,
+      "pushScale": 0.85,
+      "pushOpacity": 0.15,
+      "enterX": 100
+    },
+    "typeC": {
+      "fade": 0.4,
+      "numberIn": 0.5,
+      "titleDelay": 0.3,
+      "titleRise": 16,
+      "hold": 1.5
+    },
+    "cut": {
+      "fadeOut": 0.4,
+      "darkHold": 0.15,
+      "fadeIn": 0.4
+    },
+    "roleSwitch": {
+      "dim": 0.2,
+      "dimDuration": 0.5,
+      "grow": 1.0
+    },
+    "quote": {
+      "lineStagger": 0.12,
+      "line": 0.5
+    },
+    "compare": {
+      "counter": 0.8,
+      "arrowWidth": 1,
+      "arrowColor": "#999999"
+    },
+    "forbidden": [
+      "setTimeout",
+      "setInterval",
+      "requestAnimationFrame timing",
+      "d3 transition",
+      "CSS animation",
+      "CSS transition"
+    ]
+  },
+  "qa": {
+    "_comment": "qa.mjs thresholds. minTextPx = smallest effective text height on the stage (site charts are CSS-scaled, so computed font-size is not what the viewer sees). maxOverlayTexts = video-only text atoms per frame (site chart ticks not counted). Raised from 8 to 12 for the denser editorial layout (Stage B brief: higher information density).",
+    "minTextPx": 15,
+    "maxOverlayTexts": 12
+  },
+  "header": {
+    "_comment": "Editorial header: kicker (small caps) / title / subline, y of each text box top.",
+    "kickerY": 64,
+    "titleY": 86,
+    "subY": 132
+  },
+  "rail": {
+    "_comment": "Annotation rail: numbered margin notes (NYT VI / Pudding).",
+    "x": 1452,
+    "w": 404,
+    "gap": 16,
+    "head": 20,
+    "body": 18
+  },
+  "layout": {
+    "_comment": "Template A with rail: chart x 64..1420, rail x 1452..1856.",
+    "chartRight": 1420
+  },
+  "tracker": {
+    "_comment": "Section tracker, top-right of the header band on paper shots.",
+    "sections": [
+      [
+        "Cold open",
+        "Prologue"
+      ],
+      [
+        "The question",
+        "Question"
+      ],
+      [
+        "Chapter 1",
+        "1"
+      ],
+      [
+        "Chapter 2",
+        "2"
+      ],
+      [
+        "Chapter 3",
+        "3"
+      ],
+      [
+        "Chapter 4",
+        "4"
+      ],
+      [
+        "Finale",
+        "Finale"
+      ]
+    ],
+    "y": 64
+  }
+}

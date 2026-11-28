@@ -1,0 +1,7 @@
+{
+  "_comment": "Subtitle text that differs from videoscript_EN.md. Rule (videomaster prompt): a number without a data source is shown as ⏳ until the author decides. Keyed by the script line (exact text). Remove an entry once the script is updated.",
+  "We searched 1,419 matches — about 260,000 points.": {
+    "text": "We searched ⏳ matches — about ⏳ points.",
+    "why": "Data tables: 792 Hawk-Eye + 635 MCP = 1,427 matches, 192,718 + 116,577 = 309,295 points (matches_he.csv he_pbp_points, matches_mcp.csv n_points). The script's 1,419 / ~260,000 mix the Chapter 1 analysis subset (784 matches, ~141,000 points) with MCP. PLAN §3.1."
+  }
+}

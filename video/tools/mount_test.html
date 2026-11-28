@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Mount test</title>
+  <!-- Dev check: mounts one site module exactly as the video does (render width → CSS scale) on a 1920×1080 stage.
+       ?file=./Chapter2_Vis/Chap1.1a_ShrinkAnim.js&rw=1000&dw=1600&anim=1.1a-shrink&pos=0.5 -->
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../css/video.css">
+  <script src="../lib/gsap.min.js"></script>
+</head>
+<body>
+  <div id="frame"><div id="stage" style="background:#fdfdfb"><div id="shots" style="position:absolute;inset:0"></div></div></div>
+  <script type="module">
+    const q0 = new URLSearchParams(location.search);
+    import { forceReducedMotion, boostCanvasResolution, mountChart, setAnimPos } from "../js/charts.js";
+    forceReducedMotion();
+    if (!q0.has("nodpr")) boostCanvasResolution();
+    const q = new URLSearchParams(location.search);
+    try {
+      const m = await mountChart(document.getElementById("shots"), { file: q.get("file"), x: 64, y: 64,
+        renderWidth: +(q.get("rw") ?? 1000), displayWidth: +(q.get("dw") ?? 1600) });
+      window.gsap.set(m.frame, { autoAlpha: 1 });
+      if (q.get("anim")) setAnimPos(q.get("anim"), +(q.get("pos") ?? 0));
+      await document.fonts.ready;
+      const c = m.chart.querySelector("canvas");
+      window.__INFO__ = { canvasBacking: c ? [c.width, c.height] : null, height: m.height, canvases: m.chart.querySelectorAll("canvas").length, anims: Object.keys(window.__anim ?? {}) };
+    } catch (e) { window.__INFO__ = { error: String(e.stack ?? e) }; }
+  </script>
+</body>
+</html>

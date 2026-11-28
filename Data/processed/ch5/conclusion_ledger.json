@@ -1,0 +1,1567 @@
+{
+ "summary": "Tactical choices showed no edge (+0.3 pp for serve direction, -2.2 pp for wide angles, r = -0.00 for variety); the serve tilts the board (+11.8 pp for the server), skill tilts it (+6.2 pp, top 10 vs outside the top 100), and on break points the server gives back 1.5 pp within the same match.",
+ "meta": {
+  "generated_by": "src/ch5_ledger.py",
+  "levels": {
+   "naive": "pooled",
+   "same_match": "same player, same match",
+   "same_score": "same score (30-40 / AD-out vs 30-30 / deuce)"
+  },
+  "samples": {
+   "M": "MCP-charted Grand Slams and Tour Finals, 2024–2025",
+   "H": "Hawk-Eye, AO and RG singles, 2019–2021"
+  },
+  "checks": [],
+  "summary_check": [
+   {
+    "id": "choice_1_1a",
+    "level": "naive",
+    "value": -0.83,
+    "status": "mentioned"
+   },
+   {
+    "id": "choice_1_1b",
+    "level": "naive",
+    "value": -2.25,
+    "status": "mentioned"
+   },
+   {
+    "id": "choice_2_1d",
+    "level": "naive",
+    "value": 0.312,
+    "status": "not mentioned"
+   },
+   {
+    "id": "choice_2_1e_m",
+    "level": "naive",
+    "value": 0.42,
+    "status": "not mentioned"
+   },
+   {
+    "id": "choice_2_1e_m",
+    "level": "same_match",
+    "value": 0.298,
+    "status": "mentioned"
+   },
+   {
+    "id": "choice_2_1e_h",
+    "level": "naive",
+    "value": -0.14,
+    "status": "not mentioned"
+   },
+   {
+    "id": "choice_2_1e_h",
+    "level": "same_match",
+    "value": -0.327,
+    "status": "mentioned"
+   },
+   {
+    "id": "choice_4_2",
+    "level": "naive",
+    "value": 2.08,
+    "status": "not mentioned"
+   },
+   {
+    "id": "choice_4_2",
+    "level": "same_match",
+    "value": 2.17,
+    "status": "not mentioned"
+   },
+   {
+    "id": "choice_2_2c",
+    "level": "naive",
+    "value": -0.001,
+    "status": "mentioned"
+   },
+   {
+    "id": "structure_2_1b",
+    "level": "naive",
+    "value": 11.85,
+    "status": "not mentioned"
+   },
+   {
+    "id": "structure_2_1b_11",
+    "level": "naive",
+    "value": 6.34,
+    "status": "not mentioned"
+   },
+   {
+    "id": "skill_3_1a",
+    "level": "naive",
+    "value": 6.19,
+    "status": "not mentioned"
+   },
+   {
+    "id": "note_3_1a_rho_m",
+    "level": "naive",
+    "value": -0.458,
+    "status": "mentioned"
+   },
+   {
+    "id": "note_3_1a_rho_w",
+    "level": "naive",
+    "value": -0.403,
+    "status": "mentioned"
+   },
+   {
+    "id": "pressure_4_2b",
+    "level": "naive",
+    "value": -3.453,
+    "status": "mentioned"
+   },
+   {
+    "id": "pressure_4_2b",
+    "level": "same_match",
+    "value": -0.985,
+    "status": "mentioned"
+   },
+   {
+    "id": "pressure_4_2b",
+    "level": "same_score",
+    "value": -2.697,
+    "status": "mentioned"
+   },
+   {
+    "id": "pressure_4_2c",
+    "level": "naive",
+    "value": 0.547,
+    "status": "not mentioned"
+   },
+   {
+    "id": "pressure_4_2c",
+    "level": "same_match",
+    "value": 0.071,
+    "status": "mentioned"
+   },
+   {
+    "id": "note_4_2c_speed",
+    "level": "naive",
+    "value": -3.0,
+    "status": "mentioned"
+   },
+   {
+    "id": "note_4_2c_speed",
+    "level": "same_match",
+    "value": 0.746,
+    "status": "mentioned"
+   },
+   {
+    "id": "pressure_4_2d",
+    "level": "naive",
+    "value": -3.51,
+    "status": "not mentioned"
+   },
+   {
+    "id": "pressure_4_2d",
+    "level": "same_match",
+    "value": -1.483,
+    "status": "not mentioned"
+   },
+   {
+    "id": "pressure_4_2d",
+    "level": "same_score",
+    "value": 4.523,
+    "status": "mentioned"
+   },
+   {
+    "id": "note_4_2d_depth",
+    "level": "naive",
+    "value": 12.982,
+    "status": "mentioned"
+   },
+   {
+    "id": "note_4_2d_depth",
+    "level": "same_match",
+    "value": 14.062,
+    "status": "mentioned"
+   },
+   {
+    "id": "note_4_2d_depth",
+    "level": "same_score",
+    "value": 19.527,
+    "status": "mentioned"
+   }
+  ]
+ },
+ "facets": {
+  "group": [
+   "choice",
+   "pressure",
+   "skill",
+   "structure"
+  ],
+  "sample": [
+   "H",
+   "M"
+  ],
+  "unit": [
+   "cm",
+   "km/h",
+   "pp",
+   "r",
+   "rho"
+  ]
+ },
+ "rows": [
+  {
+   "id": "choice_1_1a",
+   "group": "choice",
+   "label": "Same zone twice in a row: hitter's points won",
+   "unit": "pp",
+   "source_fig": "1.1a",
+   "source_file": "Data/processed/ch1/he_repeat_placement.json",
+   "source_field": "overall[definition=zone, gender=all, surface=all, kind=repeat].rate − […, kind=other].rate (CI: Newcombe from ci_low/high)",
+   "sample": "H",
+   "estimates": {
+    "naive": {
+     "value": -0.83,
+     "ci_low": -1.378,
+     "ci_high": -0.288
+    },
+    "same_match": {
+     "value": -0.83,
+     "ci_low": -1.378,
+     "ci_high": -0.288
+    },
+    "same_score": {
+     "value": -0.83,
+     "ci_low": -1.378,
+     "ci_high": -0.288
+    }
+   },
+   "no_correction": true,
+   "biased_by_construction": false,
+   "n": 266527,
+   "n_label": "shot pairs",
+   "source_values": {
+    "repeat": 0.5082,
+    "other": 0.5165
+   },
+   "fig_anchor": "#fig-1.1a",
+   "axis": "main"
+  },
+  {
+   "id": "choice_1_1b",
+   "group": "choice",
+   "label": "Widest vs straightest rally shots: hitter's points won",
+   "unit": "pp",
+   "source_fig": "1.1b",
+   "source_file": "Data/processed/ch1/he_angle_bins.json",
+   "source_field": "rows[gender=all, surface=all, bin_index=4].won_rate − rows[…, bin_index=0].won_rate (CI: Newcombe from won_ci_low/high)",
+   "sample": "H",
+   "estimates": {
+    "naive": {
+     "value": -2.25,
+     "ci_low": -2.674,
+     "ci_high": -1.839
+    },
+    "same_match": {
+     "value": -2.25,
+     "ci_low": -2.674,
+     "ci_high": -1.839
+    },
+    "same_score": {
+     "value": -2.25,
+     "ci_low": -2.674,
+     "ci_high": -1.839
+    }
+   },
+   "no_correction": true,
+   "biased_by_construction": false,
+   "n": 202613,
+   "n_label": "rally shots",
+   "source_values": {
+    "wide": 0.4655,
+    "straight": 0.488,
+    "wide_bin": "≥ 15.4°",
+    "straight_bin": "0.0–3.4°"
+   },
+   "fig_anchor": "#fig-1.1b",
+   "axis": "main"
+  },
+  {
+   "id": "choice_2_1d",
+   "group": "choice",
+   "label": "Serve direction: T vs Wide win-rate gap beyond chance",
+   "unit": "pp",
+   "source_fig": "2.1d",
+   "source_file": "Data/processed/ch2/mcp_minimax_units.json",
+   "source_field": "groups[subset=all, serve_no=1, gender=all].gap_mean − gap_mean_null",
+   "sample": "M",
+   "estimates": {
+    "naive": {
+     "value": 0.312,
+     "ci_low": null,
+     "ci_high": null
+    },
+    "same_match": {
+     "value": 0.312,
+     "ci_low": null,
+     "ci_high": null
+    },
+    "same_score": {
+     "value": 0.312,
+     "ci_low": null,
+     "ci_high": null
+    }
+   },
+   "no_correction": true,
+   "biased_by_construction": false,
+   "n": 529,
+   "n_label": "server × court units",
+   "source_values": {
+    "gap_mean": 0.08592,
+    "gap_mean_null": 0.0828
+   },
+   "note": "no CI in the source: the test is the share of units with p < 0.05 (see 2.1d)",
+   "fig_anchor": "#fig-2.1d",
+   "axis": "main"
+  },
+  {
+   "id": "choice_2_1e_m",
+   "group": "choice",
+   "label": "Repeat vs switch the first-serve direction (charted)",
+   "unit": "pp",
+   "source_fig": "2.1e",
+   "source_file": "Data/processed/ch2/mcp_repeat_switch.json",
+   "source_field": {
+    "naive": "groups[gender=all, subset=all].effect.win_repeat_pooled − win_switch_pooled",
+    "same_match": "groups[gender=all, subset=all].effect.diff, ci"
+   },
+   "sample": "M",
+   "estimates": {
+    "naive": {
+     "value": 0.42,
+     "ci_low": null,
+     "ci_high": null
+    },
+    "same_match": {
+     "value": 0.298,
+     "ci_low": -0.261,
+     "ci_high": 0.915
+    },
+    "same_score": {
+     "value": 0.298,
+     "ci_low": -0.261,
+     "ci_high": 0.915,
+     "carried": true
+    }
+   },
+   "no_correction": false,
+   "biased_by_construction": false,
+   "n": 98797,
+   "n_label": "serve pairs",
+   "level_note": "same player, same match = per server × match × court side; no score control",
+   "source_values": {
+    "repeat": 0.6299,
+    "switch": 0.6257,
+    "diff": 0.002977
+   },
+   "fig_anchor": "#fig-2.1e",
+   "axis": "main"
+  },
+  {
+   "id": "choice_2_1e_h",
+   "group": "choice",
+   "label": "Repeat vs switch the first-serve direction (Hawk-Eye)",
+   "unit": "pp",
+   "source_fig": "2.1e",
+   "source_file": "Data/processed/ch2/he_repeat_switch.json",
+   "source_field": {
+    "naive": "groups[gender=all, subset=all].effect.win_repeat_pooled − win_switch_pooled",
+    "same_match": "groups[gender=all, subset=all].effect.diff, ci"
+   },
+   "sample": "H",
+   "estimates": {
+    "naive": {
+     "value": -0.14,
+     "ci_low": null,
+     "ci_high": null
+    },
+    "same_match": {
+     "value": -0.327,
+     "ci_low": -0.903,
+     "ci_high": 0.257
+    },
+    "same_score": {
+     "value": -0.327,
+     "ci_low": -0.903,
+     "ci_high": 0.257,
+     "carried": true
+    }
+   },
+   "no_correction": false,
+   "biased_by_construction": false,
+   "n": 101740,
+   "n_label": "serve pairs",
+   "level_note": "same player, same match = per server × match × court side; no score control",
+   "source_values": {
+    "repeat": 0.6333,
+    "switch": 0.6347,
+    "diff": -0.003272
+   },
+   "fig_anchor": "#fig-2.1e",
+   "axis": "main"
+  },
+  {
+   "id": "choice_4_2",
+   "group": "choice",
+   "label": "Riskiest vs safest players: high-pressure points won",
+   "unit": "pp",
+   "source_fig": "4.2",
+   "source_file": "Data/processed/ch4/clutch_heatmap.json",
+   "source_field": {
+    "naive": "risk_contrast.hp_win.diff, ci",
+    "same_match": "risk_contrast.diff.diff, ci (vs own role-adjusted baseline)"
+   },
+   "sample": "M",
+   "estimates": {
+    "naive": {
+     "value": 2.08,
+     "ci_low": -1.07,
+     "ci_high": 5.27
+    },
+    "same_match": {
+     "value": 2.17,
+     "ci_low": -1.08,
+     "ci_high": 5.3
+    },
+    "same_score": {
+     "value": 2.17,
+     "ci_low": -1.08,
+     "ci_high": 5.3,
+     "carried": true
+    }
+   },
+   "no_correction": false,
+   "biased_by_construction": false,
+   "n": 106,
+   "n_label": "players",
+   "level_note": "second level = each player against their own regular-point baseline (same player, across matches); no score control",
+   "source_values": {
+    "hp_win": 0.0208,
+    "diff": 0.0217
+   },
+   "fig_anchor": "#fig-4.2",
+   "axis": "main"
+  },
+  {
+   "id": "choice_2_2c",
+   "group": "choice",
+   "label": "Tactical diversity vs share of points won (ranks controlled)",
+   "unit": "r",
+   "source_fig": "2.2c",
+   "source_file": "Data/processed/ch2/diversity_vs_winrate_summary.json",
+   "source_field": "stats[view=rank_controlled, gender=all, surface=all].r, r_ci_low, r_ci_high",
+   "sample": "M",
+   "estimates": {
+    "naive": {
+     "value": -0.001,
+     "ci_low": -0.048,
+     "ci_high": 0.043
+    },
+    "same_match": {
+     "value": -0.001,
+     "ci_low": -0.048,
+     "ci_high": 0.043
+    },
+    "same_score": {
+     "value": -0.001,
+     "ci_low": -0.048,
+     "ci_high": 0.043
+    }
+   },
+   "no_correction": true,
+   "biased_by_construction": false,
+   "n": 1196,
+   "n_label": "player-matches",
+   "source_values": {
+    "r": -0.0013
+   },
+   "fig_anchor": "#fig-2.2c",
+   "axis": "note",
+   "note_for": null
+  },
+  {
+   "id": "structure_2_1b",
+   "group": "structure",
+   "label": "The serve: server's points won above 50%",
+   "unit": "pp",
+   "source_fig": "2.1b",
+   "source_file": "Data/processed/ch2/rally_win_by_role.json",
+   "source_field": "Σ cells[gender=all, surface=all].server_won / Σ n − 0.5 (Wilson CI)",
+   "sample": "M",
+   "estimates": {
+    "naive": {
+     "value": 11.85,
+     "ci_low": 11.57,
+     "ci_high": 12.129
+    },
+    "same_match": {
+     "value": 11.85,
+     "ci_low": 11.57,
+     "ci_high": 12.129
+    },
+    "same_score": {
+     "value": 11.85,
+     "ci_low": 11.57,
+     "ci_high": 12.129
+    }
+   },
+   "no_correction": true,
+   "biased_by_construction": false,
+   "n": 116050,
+   "n_label": "points",
+   "source_values": {
+    "server_won": 71777,
+    "points": 116050,
+    "bins": [
+     "1–3",
+     "4–6",
+     "7–9",
+     "10+"
+    ]
+   },
+   "fig_anchor": "#fig-2.1b",
+   "axis": "main"
+  },
+  {
+   "id": "structure_2_1b_11",
+   "group": "structure",
+   "label": "Rallies of 11+ shots: server's points won above 50%",
+   "unit": "pp",
+   "source_fig": "2.1b",
+   "source_file": "Data/processed/ch2/rally_win_by_role.json",
+   "source_field": "balanced[gender=all, surface=all, bin=11+].server_rate, server_ci_low/high − 0.5",
+   "sample": "M",
+   "estimates": {
+    "naive": {
+     "value": 6.34,
+     "ci_low": 5.2,
+     "ci_high": 7.49
+    },
+    "same_match": {
+     "value": 6.34,
+     "ci_low": 5.2,
+     "ci_high": 7.49
+    },
+    "same_score": {
+     "value": 6.34,
+     "ci_low": 5.2,
+     "ci_high": 7.49
+    }
+   },
+   "no_correction": true,
+   "biased_by_construction": false,
+   "n": 7689,
+   "n_label": "points",
+   "source_values": {
+    "server_rate": 0.5634
+   },
+   "fig_anchor": "#fig-2.1b",
+   "axis": "main"
+  },
+  {
+   "id": "skill_3_1a",
+   "group": "skill",
+   "label": "Skill: Top 10 vs outside the top 100, share of points won",
+   "unit": "pp",
+   "source_fig": "3.1a",
+   "source_file": "Data/processed/ch3/radar.json",
+   "source_field": "points_won_gap[gender=all].diff_pp, ci_low_pp, ci_high_pp",
+   "sample": "M",
+   "estimates": {
+    "naive": {
+     "value": 6.19,
+     "ci_low": 4.87,
+     "ci_high": 7.39
+    },
+    "same_match": {
+     "value": 6.19,
+     "ci_low": 4.87,
+     "ci_high": 7.39
+    },
+    "same_score": {
+     "value": 6.19,
+     "ci_low": 4.87,
+     "ci_high": 7.39
+    }
+   },
+   "no_correction": true,
+   "biased_by_construction": false,
+   "n": 604,
+   "n_label": "player-matches",
+   "source_values": {
+    "top10": 0.5333,
+    "outside100": 0.4714
+   },
+   "fig_anchor": "#fig-3.1a",
+   "axis": "main"
+  },
+  {
+   "id": "note_3_1a_rho_m",
+   "group": "skill",
+   "label": "Composite index vs log rank (men)",
+   "unit": "rho",
+   "source_fig": "3.1a",
+   "source_file": "Data/processed/ch3/radar.json",
+   "source_field": "rank_index_correlation[gender=M].rho, rho_ci_low/high",
+   "sample": "M",
+   "estimates": {
+    "naive": {
+     "value": -0.458,
+     "ci_low": -0.512,
+     "ci_high": -0.398
+    },
+    "same_match": {
+     "value": -0.458,
+     "ci_low": -0.512,
+     "ci_high": -0.398
+    },
+    "same_score": {
+     "value": -0.458,
+     "ci_low": -0.512,
+     "ci_high": -0.398
+    }
+   },
+   "no_correction": true,
+   "biased_by_construction": false,
+   "n": 679,
+   "n_label": "player-matches",
+   "fig_anchor": "#fig-3.1a",
+   "axis": "note",
+   "note_for": "skill_3_1a"
+  },
+  {
+   "id": "note_3_1a_rho_w",
+   "group": "skill",
+   "label": "Composite index vs log rank (women)",
+   "unit": "rho",
+   "source_fig": "3.1a",
+   "source_file": "Data/processed/ch3/radar.json",
+   "source_field": "rank_index_correlation[gender=W].rho, rho_ci_low/high",
+   "sample": "M",
+   "estimates": {
+    "naive": {
+     "value": -0.403,
+     "ci_low": -0.475,
+     "ci_high": -0.337
+    },
+    "same_match": {
+     "value": -0.403,
+     "ci_low": -0.475,
+     "ci_high": -0.337
+    },
+    "same_score": {
+     "value": -0.403,
+     "ci_low": -0.475,
+     "ci_high": -0.337
+    }
+   },
+   "no_correction": true,
+   "biased_by_construction": false,
+   "n": 528,
+   "n_label": "player-matches",
+   "fig_anchor": "#fig-3.1a",
+   "axis": "note",
+   "note_for": "skill_3_1a"
+  },
+  {
+   "id": "pressure_4_2b",
+   "group": "pressure",
+   "label": "Break points: server's points won (charted)",
+   "unit": "pp",
+   "source_fig": "4.2b",
+   "source_file": "Data/processed/ch4/mcp_bp_decomp.json",
+   "source_field": {
+    "naive": "levels_summary[metric=won].pooled.diff, diff_ci",
+    "same_match": "levels_summary[metric=won].paired.diff, diff_ci",
+    "same_score": "levels_summary[metric=won].score.diff, diff_ci"
+   },
+   "sample": "M",
+   "estimates": {
+    "naive": {
+     "value": -3.453,
+     "ci_low": -4.392,
+     "ci_high": -2.591
+    },
+    "same_match": {
+     "value": -0.985,
+     "ci_low": -2.067,
+     "ci_high": -0.013
+    },
+    "same_score": {
+     "value": -2.697,
+     "ci_low": -3.99,
+     "ci_high": -1.362
+    }
+   },
+   "no_correction": false,
+   "biased_by_construction": false,
+   "n": 116209,
+   "n_label": "service points",
+   "level_note": "same score = 30-40 / 40-AD against 30-30 / deuce",
+   "fig_anchor": "#fig-4.2b",
+   "axis": "main"
+  },
+  {
+   "id": "pressure_4_2c",
+   "group": "pressure",
+   "label": "Break points: first serves in (Hawk-Eye)",
+   "unit": "pp",
+   "source_fig": "4.2c",
+   "source_file": "Data/processed/ch4/he_serve_speed_pressure.json",
+   "source_field": {
+    "naive": "first_in[gender=all].he_rate_bp − he_rate_reg",
+    "same_match": "first_in[gender=all].he_paired_diff, he_ci"
+   },
+   "sample": "H",
+   "estimates": {
+    "naive": {
+     "value": 0.547,
+     "ci_low": null,
+     "ci_high": null
+    },
+    "same_match": {
+     "value": 0.071,
+     "ci_low": -1.004,
+     "ci_high": 1.059
+    },
+    "same_score": {
+     "value": 0.071,
+     "ci_low": -1.004,
+     "ci_high": 1.059,
+     "carried": true
+    }
+   },
+   "no_correction": false,
+   "biased_by_construction": false,
+   "n": 451,
+   "n_label": "players",
+   "level_note": "second level = same player (across their matches); no score control",
+   "fig_anchor": "#fig-4.2c",
+   "axis": "main"
+  },
+  {
+   "id": "note_4_2c_speed",
+   "group": "pressure",
+   "label": "Break points: first-serve speed",
+   "unit": "km/h",
+   "source_fig": "4.2c",
+   "source_file": "Data/processed/ch4/he_serve_speed_pressure.json",
+   "source_field": {
+    "naive": "paired[serve_no=1, set=all, gender=all].pooled_median_bp − pooled_median_reg",
+    "same_match": "paired[serve_no=1, set=all, gender=all].mean_diff, ci"
+   },
+   "sample": "H",
+   "estimates": {
+    "naive": {
+     "value": -3.0,
+     "ci_low": null,
+     "ci_high": null
+    },
+    "same_match": {
+     "value": 0.746,
+     "ci_low": 0.292,
+     "ci_high": 1.217
+    },
+    "same_score": {
+     "value": 0.746,
+     "ci_low": 0.292,
+     "ci_high": 1.217,
+     "carried": true
+    }
+   },
+   "no_correction": false,
+   "biased_by_construction": false,
+   "n": 410,
+   "n_label": "players",
+   "fig_anchor": "#fig-4.2c",
+   "axis": "note",
+   "note_for": "pressure_4_2c"
+  },
+  {
+   "id": "pressure_4_2d",
+   "group": "pressure",
+   "label": "Break points: server's points won vs other points",
+   "unit": "pp",
+   "source_fig": "4.2d",
+   "source_file": "Data/processed/ch4/he_bp_returner.json",
+   "source_field": {
+    "naive": "results[perspective=server, metric=won, gender=all, comparison=bp, mode=naive].diff, ci",
+    "same_match": "results[perspective=server, metric=won, gender=all, comparison=bp, mode=paired].diff, ci",
+    "same_score": "results[perspective=server, metric=won, gender=all, comparison=score, mode=paired].diff, ci"
+   },
+   "sample": "H",
+   "estimates": {
+    "naive": {
+     "value": -3.51,
+     "ci_low": -4.398,
+     "ci_high": -2.582,
+     "biased": false,
+     "n": 13445
+    },
+    "same_match": {
+     "value": -1.483,
+     "ci_low": -2.457,
+     "ci_high": -0.567,
+     "biased": false,
+     "n": 1210
+    },
+    "same_score": {
+     "value": 4.523,
+     "ci_low": 3.109,
+     "ci_high": 5.869,
+     "biased": true,
+     "n": 887
+    }
+   },
+   "no_correction": false,
+   "biased_by_construction": true,
+   "n": 1210,
+   "n_label": "server × match units (same match)",
+   "note": "same-score control is biased by construction (see 4.2d meta.score_paired_caveat); not drawn",
+   "fig_anchor": "#fig-4.2d",
+   "axis": "main"
+  },
+  {
+   "id": "note_4_2d_depth",
+   "group": "pressure",
+   "label": "Break points: returner's contact further behind the baseline",
+   "unit": "cm",
+   "source_fig": "4.2d",
+   "source_file": "Data/processed/ch4/he_bp_returner.json",
+   "source_field": {
+    "naive": "results[perspective=returner, metric=contact_depth, gender=all, comparison=bp, mode=naive].diff × 100",
+    "same_match": "results[perspective=returner, metric=contact_depth, gender=all, comparison=bp, mode=paired].diff × 100",
+    "same_score": "results[perspective=returner, metric=contact_depth, gender=all, comparison=score, mode=paired].diff × 100"
+   },
+   "sample": "H",
+   "estimates": {
+    "naive": {
+     "value": 12.982,
+     "ci_low": 8.437,
+     "ci_high": 17.5
+    },
+    "same_match": {
+     "value": 14.062,
+     "ci_low": 10.686,
+     "ci_high": 17.304
+    },
+    "same_score": {
+     "value": 19.527,
+     "ci_low": 13.011,
+     "ci_high": 26.166
+    }
+   },
+   "no_correction": false,
+   "biased_by_construction": false,
+   "n": 858,
+   "n_label": "returner × match units (same match)",
+   "fig_anchor": "#fig-4.2d",
+   "axis": "note",
+   "note_for": "pressure_4_2d"
+  }
+ ],
+ "board": {
+  "deg_per_pp": 1.2,
+  "axes": {
+   "serve": "front–back: + slopes down toward the server (2.1b), break points tilt it back (4.2d, same match)",
+   "skill": "left–right: + slopes down toward the stronger player (3.1a)"
+  },
+  "steps": [
+   {
+    "key": "choices",
+    "tick": "Choices",
+    "serve_pp": 0.0,
+    "skill_pp": 0.0,
+    "rows": [
+     "choice_2_1d",
+     "choice_1_1b",
+     "choice_2_2c"
+    ],
+    "serve_deg": 0.0,
+    "skill_deg": 0.0
+   },
+   {
+    "key": "serve",
+    "tick": "+ The serve",
+    "serve_pp": 11.85,
+    "skill_pp": 0.0,
+    "rows": [
+     "structure_2_1b"
+    ],
+    "serve_deg": 14.22,
+    "skill_deg": 0.0
+   },
+   {
+    "key": "skill",
+    "tick": "+ Skill",
+    "serve_pp": 11.85,
+    "skill_pp": 6.19,
+    "rows": [
+     "skill_3_1a"
+    ],
+    "serve_deg": 14.22,
+    "skill_deg": 7.428
+   },
+   {
+    "key": "break_points",
+    "tick": "+ Break points",
+    "serve_pp": 10.367,
+    "skill_pp": 6.19,
+    "rows": [
+     "pressure_4_2d"
+    ],
+    "serve_deg": 12.44,
+    "skill_deg": 7.428
+   }
+  ]
+ },
+ "final": {
+  "source_file": "Data/processed/intro/intro_winprob.json",
+  "match_id": "20250608-M-Roland_Garros-F-Jannik_Sinner-Carlos_Alcaraz",
+  "break_point_rule": "returner at 40 or AD outside tiebreaks (as 4.1b); points_before is server first",
+  "break_points": [
+   {
+    "n": 6,
+    "server": "Jannik Sinner",
+    "saved": true,
+    "set": 1,
+    "games_before": {
+     "Jannik Sinner": 0,
+     "Carlos Alcaraz": 0
+    },
+    "points_before": "30-40"
+   },
+   {
+    "n": 12,
+    "server": "Jannik Sinner",
+    "saved": true,
+    "set": 1,
+    "games_before": {
+     "Jannik Sinner": 0,
+     "Carlos Alcaraz": 0
+    },
+    "points_before": "40-AD"
+   },
+   {
+    "n": 14,
+    "server": "Jannik Sinner",
+    "saved": true,
+    "set": 1,
+    "games_before": {
+     "Jannik Sinner": 0,
+     "Carlos Alcaraz": 0
+    },
+    "points_before": "40-AD"
+   },
+   {
+    "n": 22,
+    "server": "Carlos Alcaraz",
+    "saved": true,
+    "set": 1,
+    "games_before": {
+     "Jannik Sinner": 1,
+     "Carlos Alcaraz": 0
+    },
+    "points_before": "30-40"
+   },
+   {
+    "n": 29,
+    "server": "Jannik Sinner",
+    "saved": true,
+    "set": 1,
+    "games_before": {
+     "Jannik Sinner": 1,
+     "Carlos Alcaraz": 1
+    },
+    "points_before": "15-40"
+   },
+   {
+    "n": 30,
+    "server": "Jannik Sinner",
+    "saved": true,
+    "set": 1,
+    "games_before": {
+     "Jannik Sinner": 1,
+     "Carlos Alcaraz": 1
+    },
+    "points_before": "30-40"
+   },
+   {
+    "n": 44,
+    "server": "Jannik Sinner",
+    "saved": true,
+    "set": 1,
+    "games_before": {
+     "Jannik Sinner": 2,
+     "Carlos Alcaraz": 2
+    },
+    "points_before": "30-40"
+   },
+   {
+    "n": 46,
+    "server": "Jannik Sinner",
+    "saved": false,
+    "set": 1,
+    "games_before": {
+     "Jannik Sinner": 2,
+     "Carlos Alcaraz": 2
+    },
+    "points_before": "40-AD"
+   },
+   {
+    "n": 52,
+    "server": "Carlos Alcaraz",
+    "saved": false,
+    "set": 1,
+    "games_before": {
+     "Jannik Sinner": 2,
+     "Carlos Alcaraz": 3
+    },
+    "points_before": "30-40"
+   },
+   {
+    "n": 62,
+    "server": "Carlos Alcaraz",
+    "saved": true,
+    "set": 1,
+    "games_before": {
+     "Jannik Sinner": 4,
+     "Carlos Alcaraz": 3
+    },
+    "points_before": "30-40"
+   },
+   {
+    "n": 75,
+    "server": "Carlos Alcaraz",
+    "saved": false,
+    "set": 1,
+    "games_before": {
+     "Jannik Sinner": 5,
+     "Carlos Alcaraz": 4
+    },
+    "points_before": "30-40"
+   },
+   {
+    "n": 88,
+    "server": "Carlos Alcaraz",
+    "saved": false,
+    "set": 2,
+    "games_before": {
+     "Jannik Sinner": 1,
+     "Carlos Alcaraz": 0
+    },
+    "points_before": "15-40"
+   },
+   {
+    "n": 130,
+    "server": "Jannik Sinner",
+    "saved": false,
+    "set": 2,
+    "games_before": {
+     "Jannik Sinner": 5,
+     "Carlos Alcaraz": 3
+    },
+    "points_before": "30-40"
+   },
+   {
+    "n": 160,
+    "server": "Carlos Alcaraz",
+    "saved": false,
+    "set": 3,
+    "games_before": {
+     "Jannik Sinner": 0,
+     "Carlos Alcaraz": 0
+    },
+    "points_before": "15-40"
+   },
+   {
+    "n": 168,
+    "server": "Jannik Sinner",
+    "saved": false,
+    "set": 3,
+    "games_before": {
+     "Jannik Sinner": 1,
+     "Carlos Alcaraz": 0
+    },
+    "points_before": "40-AD"
+   },
+   {
+    "n": 183,
+    "server": "Jannik Sinner",
+    "saved": false,
+    "set": 3,
+    "games_before": {
+     "Jannik Sinner": 1,
+     "Carlos Alcaraz": 2
+    },
+    "points_before": "40-AD"
+   },
+   {
+    "n": 211,
+    "server": "Carlos Alcaraz",
+    "saved": false,
+    "set": 3,
+    "games_before": {
+     "Jannik Sinner": 3,
+     "Carlos Alcaraz": 5
+    },
+    "points_before": "30-40"
+   },
+   {
+    "n": 215,
+    "server": "Jannik Sinner",
+    "saved": false,
+    "set": 3,
+    "games_before": {
+     "Jannik Sinner": 4,
+     "Carlos Alcaraz": 5
+    },
+    "points_before": "0-40"
+   },
+   {
+    "n": 233,
+    "server": "Carlos Alcaraz",
+    "saved": true,
+    "set": 4,
+    "games_before": {
+     "Jannik Sinner": 1,
+     "Carlos Alcaraz": 1
+    },
+    "points_before": "30-40"
+   },
+   {
+    "n": 255,
+    "server": "Carlos Alcaraz",
+    "saved": false,
+    "set": 4,
+    "games_before": {
+     "Jannik Sinner": 3,
+     "Carlos Alcaraz": 3
+    },
+    "points_before": "0-40"
+   },
+   {
+    "n": 264,
+    "server": "Carlos Alcaraz",
+    "saved": true,
+    "set": 4,
+    "games_before": {
+     "Jannik Sinner": 5,
+     "Carlos Alcaraz": 3
+    },
+    "points_before": "0-40"
+   },
+   {
+    "n": 265,
+    "server": "Carlos Alcaraz",
+    "saved": true,
+    "set": 4,
+    "games_before": {
+     "Jannik Sinner": 5,
+     "Carlos Alcaraz": 3
+    },
+    "points_before": "15-40"
+   },
+   {
+    "n": 266,
+    "server": "Carlos Alcaraz",
+    "saved": true,
+    "set": 4,
+    "games_before": {
+     "Jannik Sinner": 5,
+     "Carlos Alcaraz": 3
+    },
+    "points_before": "30-40"
+   },
+   {
+    "n": 273,
+    "server": "Jannik Sinner",
+    "saved": false,
+    "set": 4,
+    "games_before": {
+     "Jannik Sinner": 5,
+     "Carlos Alcaraz": 4
+    },
+    "points_before": "15-40"
+   },
+   {
+    "n": 298,
+    "server": "Jannik Sinner",
+    "saved": true,
+    "set": 5,
+    "games_before": {
+     "Jannik Sinner": 0,
+     "Carlos Alcaraz": 0
+    },
+    "points_before": "15-40"
+   },
+   {
+    "n": 299,
+    "server": "Jannik Sinner",
+    "saved": false,
+    "set": 5,
+    "games_before": {
+     "Jannik Sinner": 0,
+     "Carlos Alcaraz": 0
+    },
+    "points_before": "30-40"
+   },
+   {
+    "n": 317,
+    "server": "Carlos Alcaraz",
+    "saved": true,
+    "set": 5,
+    "games_before": {
+     "Jannik Sinner": 1,
+     "Carlos Alcaraz": 2
+    },
+    "points_before": "40-AD"
+   },
+   {
+    "n": 321,
+    "server": "Carlos Alcaraz",
+    "saved": true,
+    "set": 5,
+    "games_before": {
+     "Jannik Sinner": 1,
+     "Carlos Alcaraz": 2
+    },
+    "points_before": "40-AD"
+   },
+   {
+    "n": 355,
+    "server": "Carlos Alcaraz",
+    "saved": false,
+    "set": 5,
+    "games_before": {
+     "Jannik Sinner": 4,
+     "Carlos Alcaraz": 5
+    },
+    "points_before": "15-40"
+   }
+  ],
+  "by_server": {
+   "Jannik Sinner": {
+    "served": 14,
+    "saved": 7,
+    "server_won_rate": 0.5
+   },
+   "Carlos Alcaraz": {
+    "served": 15,
+    "saved": 8,
+    "server_won_rate": 0.5333
+   }
+  },
+  "top10": [
+   {
+    "rank": 1,
+    "n": 362,
+    "set": 5,
+    "server": "Jannik Sinner",
+    "winner": "Jannik Sinner",
+    "rally": 13,
+    "method": "winner",
+    "method_label": "winner",
+    "lev": 0.2298,
+    "games_before": {
+     "Jannik Sinner": 5,
+     "Carlos Alcaraz": 5
+    },
+    "points_before": "40-40",
+    "tiebreak": false
+   },
+   {
+    "rank": 2,
+    "n": 364,
+    "set": 5,
+    "server": "Jannik Sinner",
+    "winner": "Jannik Sinner",
+    "rally": 3,
+    "method": "forced_error",
+    "method_label": "forced error",
+    "lev": 0.2298,
+    "games_before": {
+     "Jannik Sinner": 5,
+     "Carlos Alcaraz": 5
+    },
+    "points_before": "40-40",
+    "tiebreak": false
+   },
+   {
+    "rank": 3,
+    "n": 354,
+    "set": 5,
+    "server": "Carlos Alcaraz",
+    "winner": "Jannik Sinner",
+    "rally": 6,
+    "method": "winner",
+    "method_label": "winner",
+    "lev": 0.2261,
+    "games_before": {
+     "Jannik Sinner": 4,
+     "Carlos Alcaraz": 5
+    },
+    "points_before": "15-30",
+    "tiebreak": false
+   },
+   {
+    "rank": 4,
+    "n": 370,
+    "set": 5,
+    "server": "Carlos Alcaraz",
+    "winner": "Carlos Alcaraz",
+    "rally": 5,
+    "method": "winner",
+    "method_label": "winner",
+    "lev": 0.2259,
+    "games_before": {
+     "Jannik Sinner": 6,
+     "Carlos Alcaraz": 5
+    },
+    "points_before": "30-30",
+    "tiebreak": false
+   },
+   {
+    "rank": 5,
+    "n": 372,
+    "set": 5,
+    "server": "Carlos Alcaraz",
+    "winner": "Carlos Alcaraz",
+    "rally": 5,
+    "method": "forced_error",
+    "method_label": "forced error",
+    "lev": 0.2259,
+    "games_before": {
+     "Jannik Sinner": 6,
+     "Carlos Alcaraz": 5
+    },
+    "points_before": "40-40",
+    "tiebreak": false
+   },
+   {
+    "rank": 6,
+    "n": 369,
+    "set": 5,
+    "server": "Carlos Alcaraz",
+    "winner": "Carlos Alcaraz",
+    "rally": null,
+    "method": "not_coded",
+    "method_label": "not coded",
+    "lev": 0.2184,
+    "games_before": {
+     "Jannik Sinner": 6,
+     "Carlos Alcaraz": 5
+    },
+    "points_before": "15-30",
+    "tiebreak": false
+   },
+   {
+    "rank": 7,
+    "n": 317,
+    "set": 5,
+    "server": "Carlos Alcaraz",
+    "winner": "Carlos Alcaraz",
+    "rally": 3,
+    "method": "winner",
+    "method_label": "winner",
+    "lev": 0.2167,
+    "games_before": {
+     "Jannik Sinner": 1,
+     "Carlos Alcaraz": 2
+    },
+    "points_before": "40-AD",
+    "tiebreak": false
+   },
+   {
+    "rank": 8,
+    "n": 321,
+    "set": 5,
+    "server": "Carlos Alcaraz",
+    "winner": "Carlos Alcaraz",
+    "rally": 5,
+    "method": "forced_error",
+    "method_label": "forced error",
+    "lev": 0.2167,
+    "games_before": {
+     "Jannik Sinner": 1,
+     "Carlos Alcaraz": 2
+    },
+    "points_before": "40-AD",
+    "tiebreak": false
+   },
+   {
+    "rank": 9,
+    "n": 355,
+    "set": 5,
+    "server": "Carlos Alcaraz",
+    "winner": "Jannik Sinner",
+    "rally": 2,
+    "method": "unforced_error",
+    "method_label": "unforced error",
+    "lev": 0.2143,
+    "games_before": {
+     "Jannik Sinner": 4,
+     "Carlos Alcaraz": 5
+    },
+    "points_before": "15-40",
+    "tiebreak": false
+   },
+   {
+    "rank": 10,
+    "n": 299,
+    "set": 5,
+    "server": "Jannik Sinner",
+    "winner": "Carlos Alcaraz",
+    "rally": 22,
+    "method": "forced_error",
+    "method_label": "forced error",
+    "lev": 0.1969,
+    "games_before": {
+     "Jannik Sinner": 0,
+     "Carlos Alcaraz": 0
+    },
+    "points_before": "30-40",
+    "tiebreak": false
+   }
+  ],
+  "top10_within3": 3,
+  "top10_coded": 9,
+  "summary_sentence": "3 of the 10 biggest points ended within 3 shots (1 not coded); all 10 came in set 5."
+ },
+ "principles": [
+  {
+   "principle": "The serve is the biggest edge on the board: build it and protect it.",
+   "evidence": [
+    "structure_2_1b",
+    "structure_2_1b_11"
+   ],
+   "figures": [
+    "2.1b"
+   ],
+   "anchors": [
+    "#fig-2.1b"
+   ],
+   "claim": "positive",
+   "confidence": "High",
+   "reason": "2 of 2 evidence intervals exclude 0 in the stated direction"
+  },
+  {
+   "principle": "Win with skill, not tricks: better players simply win more points.",
+   "evidence": [
+    "skill_3_1a"
+   ],
+   "figures": [
+    "3.1a"
+   ],
+   "anchors": [
+    "#fig-3.1a"
+   ],
+   "claim": "positive",
+   "confidence": "Medium",
+   "reason": "1 of 1 evidence intervals exclude 0 in the stated direction; capped: descriptive: top-10 players and players outside the top 100 face different opponents"
+  },
+  {
+   "principle": "Don't hunt for a magic placement: repeating a zone or going wider gives no edge.",
+   "evidence": [
+    "choice_1_1a",
+    "choice_1_1b"
+   ],
+   "figures": [
+    "1.1a",
+    "1.1b"
+   ],
+   "anchors": [
+    "#fig-1.1a",
+    "#fig-1.1b"
+   ],
+   "claim": "null",
+   "confidence": "Low",
+   "reason": "1 of 2 intervals inside ±2 pp; 1 of 2 estimates inside"
+  },
+  {
+   "principle": "Mix the serve freely: being predictable does not cost the server.",
+   "evidence": [
+    "choice_2_1d",
+    "choice_2_1e_m",
+    "choice_2_1e_h"
+   ],
+   "figures": [
+    "2.1d",
+    "2.1e"
+   ],
+   "anchors": [
+    "#fig-2.1d",
+    "#fig-2.1e"
+   ],
+   "claim": "null",
+   "confidence": "Medium",
+   "reason": "2 of 3 intervals inside ±2 pp; 3 of 3 estimates inside"
+  },
+  {
+   "principle": "Variety is not a weapon by itself.",
+   "evidence": [
+    "choice_2_2c"
+   ],
+   "figures": [
+    "2.2c"
+   ],
+   "anchors": [
+    "#fig-2.2c"
+   ],
+   "claim": "null",
+   "confidence": "High",
+   "reason": "1 of 1 intervals inside ±0.1 r; 1 of 1 estimates inside"
+  },
+  {
+   "principle": "Under pressure, neither playing safe nor taking risks is clearly rewarded.",
+   "evidence": [
+    "choice_4_2"
+   ],
+   "figures": [
+    "4.2"
+   ],
+   "anchors": [
+    "#fig-4.2"
+   ],
+   "claim": "null",
+   "confidence": "Low",
+   "reason": "0 of 1 intervals inside ±2 pp; 0 of 1 estimates inside"
+  },
+  {
+   "principle": "On break points the server loses only a little; most of the raw gap is who is serving.",
+   "evidence": [
+    "pressure_4_2b",
+    "pressure_4_2d"
+   ],
+   "figures": [
+    "4.2b",
+    "4.2d"
+   ],
+   "anchors": [
+    "#fig-4.2b",
+    "#fig-4.2d"
+   ],
+   "claim": "negative",
+   "confidence": "High",
+   "reason": "2 of 2 evidence intervals exclude 0 in the stated direction"
+  },
+  {
+   "principle": "Serve as usual on break points: first serves go in as often.",
+   "evidence": [
+    "pressure_4_2c"
+   ],
+   "figures": [
+    "4.2c"
+   ],
+   "anchors": [
+    "#fig-4.2c"
+   ],
+   "claim": "null",
+   "confidence": "High",
+   "reason": "1 of 1 intervals inside ±2 pp; 1 of 1 estimates inside"
+  }
+ ]
+}

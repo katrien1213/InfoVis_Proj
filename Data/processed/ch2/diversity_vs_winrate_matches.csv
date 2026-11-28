@@ -1,0 +1,630 @@
+match_id,gender,surface,match_label,div_diff_p1,win_diff_p1,more_diverse,less_diverse,div_gap,win_diff_more_diverse,more_diverse_won_match
+20240109-W-Australian_Open-Q1-Anna_Bondar-Su_Wei_Hsieh,W,Hard,2024 Australian Open Q1,0.0548,0.08844,Anna Bondar,Su Wei Hsieh,0.0548,0.08844,
+20240109-W-Australian_Open-Q1-Rebecca_Marino-Ya_Yi_Yang,W,Hard,2024 Australian Open Q1,0.0112,0.16535,Rebecca Marino,Ya Yi Yang,0.0112,0.16535,
+20240110-M-Australian_Open-Q1-John_Millman-Alessandro_Giannessi,M,Hard,2024 Australian Open Q1,-0.1909,0.07826,Alessandro Giannessi,John Millman,0.1909,-0.07826,
+20240111-M-Australian_Open-Q2-John_Millman-Alex_Molcan,M,Hard,2024 Australian Open Q2,-0.0802,-0.11475,Alex Molcan,John Millman,0.0802,0.11475,
+20240111-W-Australian_Open-Q2-Talia_Gibson-Brenda_Fruhvirtova,W,Hard,2024 Australian Open Q2,-0.0316,0.04494,Brenda Fruhvirtova,Talia Gibson,0.0316,-0.04494,
+20240111-W-Australian_Open-Q3-Anna_Bondar-Alina_Korneeva,W,Hard,2024 Australian Open Q3,0.0578,-0.08527,Anna Bondar,Alina Korneeva,0.0578,-0.08527,
+20240112-M-Australian_Open-Q3-Jesper_De_Jong-Camilo_Ugo_Carabelli,M,Hard,2024 Australian Open Q3,0.0224,-0.00418,Jesper De Jong,Camilo Ugo Carabelli,0.0224,-0.00418,
+20240112-W-Australian_Open-Q3-Maya_Joint-Dayana_Yastremska,W,Hard,2024 Australian Open Q3,-0.0631,0.0184,Dayana Yastremska,Maya Joint,0.0631,-0.0184,
+20240114-M-Australian_Open-R128-Botic_Van_De_Zandschulp-Jannik_Sinner,M,Hard,2024 Australian Open R128,0.0289,-0.08718,Botic Van De Zandschulp,Jannik Sinner,0.0289,-0.08718,false
+20240114-M-Australian_Open-R128-Cristian_Garin-Christopher_Oconnell,M,Hard,2024 Australian Open R128,-0.0698,-0.0405,Christopher Oconnell,Cristian Garin,0.0698,0.0405,true
+20240114-M-Australian_Open-R128-Daniel_Elahi_Galan-Jason_Kubler,M,Hard,2024 Australian Open R128,-0.0475,0.00265,Jason Kubler,Daniel Elahi Galan,0.0475,-0.00265,false
+20240114-M-Australian_Open-R128-Dino_Prizmic-Novak_Djokovic,M,Hard,2024 Australian Open R128,0.0003,-0.10484,Dino Prizmic,Novak Djokovic,0.0003,-0.10484,false
+20240114-M-Australian_Open-R128-Jesper_De_Jong-Pedro_Cachin,M,Hard,2024 Australian Open R128,0.0647,0.10599,Jesper De Jong,Pedro Cachin,0.0647,0.10599,true
+20240114-M-Australian_Open-R128-Matteo_Arnaldi-Adam_Walton,M,Hard,2024 Australian Open R128,0.0697,0.06796,Matteo Arnaldi,Adam Walton,0.0697,0.06796,true
+20240114-M-Australian_Open-R128-Thiago_Seyboth_Wild-Andrey_Rublev,M,Hard,2024 Australian Open R128,0.0744,-0.02286,Thiago Seyboth Wild,Andrey Rublev,0.0744,-0.02286,false
+20240114-W-Australian_Open-R128-Alina_Korneeva-Sara_Sorribes_Tormo,W,Hard,2024 Australian Open R128,0.0085,0.09877,Alina Korneeva,Sara Sorribes Tormo,0.0085,0.09877,true
+20240114-W-Australian_Open-R128-Coco_Gauff-Anna_Karolina_Schmiedlova,W,Hard,2024 Australian Open R128,0.0431,0.44,Coco Gauff,Anna Karolina Schmiedlova,0.0431,0.44,true
+20240114-W-Australian_Open-R128-Elina_Avanesyan-Zhuoxuan_Bai,W,Hard,2024 Australian Open R128,0.0557,0.04865,Elina Avanesyan,Zhuoxuan Bai,0.0557,0.04865,true
+20240114-W-Australian_Open-R128-Fiona_Ferro-Mccartney_Kessler,W,Hard,2024 Australian Open R128,0.0456,-0.07895,Fiona Ferro,Mccartney Kessler,0.0456,-0.07895,false
+20240115-M-Australian_Open-R128-Alex_Michelsen-James_Mccabe,M,Hard,2024 Australian Open R128,0.0289,0.09957,Alex Michelsen,James Mccabe,0.0289,0.09957,true
+20240115-M-Australian_Open-R128-Felix_Auger_Aliassime-Dominic_Thiem,M,Hard,2024 Australian Open R128,-0.0003,0.05202,Dominic Thiem,Felix Auger Aliassime,0.0003,-0.05202,false
+20240115-M-Australian_Open-R128-Hubert_Hurkacz-Omar_Jasika,M,Hard,2024 Australian Open R128,0.0006,0.10526,Hubert Hurkacz,Omar Jasika,0.0006,0.10526,true
+20240115-M-Australian_Open-R128-Rinky_Hijikata-Jan_Lennard_Struff,M,Hard,2024 Australian Open R128,-0.0371,-0.02639,Jan Lennard Struff,Rinky Hijikata,0.0371,0.02639,true
+20240115-M-Australian_Open-R128-Stan_Wawrinka-Adrian_Mannarino,M,Hard,2024 Australian Open R128,0.069,-0.07807,Stan Wawrinka,Adrian Mannarino,0.069,-0.07807,false
+20240115-M-Australian_Open-R128-Stefanos_Tsitsipas-Zizou_Bergs,M,Hard,2024 Australian Open R128,0.0025,0.08297,Stefanos Tsitsipas,Zizou Bergs,0.0025,0.08297,true
+20240115-W-Australian_Open-R128-Arantxa_Rus-Anhelina_Kalinina,W,Hard,2024 Australian Open R128,0.0863,0.26606,Arantxa Rus,Anhelina Kalinina,0.0863,0.26606,true
+20240115-W-Australian_Open-R128-Linda_Noskova-Marie_Bouzkova,W,Hard,2024 Australian Open R128,0.015,0.08271,Linda Noskova,Marie Bouzkova,0.015,0.08271,true
+20240116-M-Australian_Open-R128-Andy_Murray-Tomas_Martin_Etcheverry,M,Hard,2024 Australian Open R128,-0.0411,-0.17284,Tomas Martin Etcheverry,Andy Murray,0.0411,0.17284,true
+20240116-M-Australian_Open-R128-Juncheng_Shang-Mackenzie_Mcdonald,M,Hard,2024 Australian Open R128,-0.0264,0.01538,Mackenzie Mcdonald,Juncheng Shang,0.0264,-0.01538,false
+20240116-M-Australian_Open-R128-Roman_Safiullin-Tallon_Griekspoor,M,Hard,2024 Australian Open R128,0.0116,0.03268,Roman Safiullin,Tallon Griekspoor,0.0116,0.03268,false
+20240116-M-Australian_Open-R128-Tommy_Paul-Gregoire_Barrere,M,Hard,2024 Australian Open R128,-0.0029,0.21678,Gregoire Barrere,Tommy Paul,0.0029,-0.21678,false
+20240116-W-Australian_Open-R128-Emma_Raducanu-Shelby_Rogers,W,Hard,2024 Australian Open R128,-0.0843,0.20792,Shelby Rogers,Emma Raducanu,0.0843,-0.20792,false
+20240116-W-Australian_Open-R128-Iga_Swiatek-Sofia_Kenin,W,Hard,2024 Australian Open R128,-0.0361,0.11888,Sofia Kenin,Iga Swiatek,0.0361,-0.11888,false
+20240116-W-Australian_Open-R64-Coco_Gauff-Caroline_Dolehide,W,Hard,2024 Australian Open R64,-0.0357,0.11888,Caroline Dolehide,Coco Gauff,0.0357,-0.11888,false
+20240117-M-Australian_Open-R64-Christopher_Eubanks-Andrey_Rublev,M,Hard,2024 Australian Open R64,-0.0857,-0.14943,Andrey Rublev,Christopher Eubanks,0.0857,0.14943,true
+20240117-M-Australian_Open-R64-Jesper_De_Jong-Jannik_Sinner,M,Hard,2024 Australian Open R64,0.0157,-0.26087,Jesper De Jong,Jannik Sinner,0.0157,-0.26087,false
+20240117-M-Australian_Open-R64-Luca_Van_Assche-Lorenzo_Musetti,M,Hard,2024 Australian Open R64,-0.0772,0.07692,Lorenzo Musetti,Luca Van Assche,0.0772,-0.07692,false
+20240117-M-Australian_Open-R64-Matteo_Arnaldi-Alex_De_Minaur,M,Hard,2024 Australian Open R64,-0.0265,-0.18293,Alex De Minaur,Matteo Arnaldi,0.0265,0.18293,true
+20240117-M-Australian_Open-R64-Novak_Djokovic-Alexei_Popyrin,M,Hard,2024 Australian Open R64,-0.0652,0.07826,Alexei Popyrin,Novak Djokovic,0.0652,-0.07826,false
+20240117-W-Australian_Open-R64-Beatriz_Haddad_Maia-Alina_Korneeva,W,Hard,2024 Australian Open R64,-0.0653,0.27835,Alina Korneeva,Beatriz Haddad Maia,0.0653,-0.27835,false
+20240117-W-Australian_Open-R64-Marta_Kostyuk-Elise_Mertens,W,Hard,2024 Australian Open R64,0.0231,0.06103,Marta Kostyuk,Elise Mertens,0.0231,0.06103,true
+20240117-W-Australian_Open-R64-Ons_Jabeur-Mirra_Andreeva,W,Hard,2024 Australian Open R64,0.0146,-0.34177,Ons Jabeur,Mirra Andreeva,0.0146,-0.34177,false
+20240118-M-Australian_Open-R64-Arthur_Cazaux-Holger_Rune,M,Hard,2024 Australian Open R64,-0.0187,0.04314,Holger Rune,Arthur Cazaux,0.0187,-0.04314,false
+20240118-M-Australian_Open-R64-Casper_Ruud-Max_Purcell,M,Hard,2024 Australian Open R64,-0.0354,0.03284,Max Purcell,Casper Ruud,0.0354,-0.03284,false
+20240118-M-Australian_Open-R64-Emil_Ruusuvuori-Daniil_Medvedev,M,Hard,2024 Australian Open R64,0.0552,-0.03977,Emil Ruusuvuori,Daniil Medvedev,0.0552,-0.03977,false
+20240118-M-Australian_Open-R64-Jakub_Mensik-Hubert_Hurkacz,M,Hard,2024 Australian Open R64,-0.0442,-0.11258,Hubert Hurkacz,Jakub Mensik,0.0442,0.11258,true
+20240118-W-Australian_Open-R64-Clara_Burel-Jessica_Pegula,W,Hard,2024 Australian Open R64,0.001,0.13793,Clara Burel,Jessica Pegula,0.001,0.13793,true
+20240118-W-Australian_Open-R64-Danielle_Collins-Iga_Swiatek,W,Hard,2024 Australian Open R64,-0.0456,-0.01961,Iga Swiatek,Danielle Collins,0.0456,0.01961,true
+20240118-W-Australian_Open-R64-Elena_Rybakina-Anna_Blinkova,W,Hard,2024 Australian Open R64,-0.0369,0.02542,Anna Blinkova,Elena Rybakina,0.0369,-0.02542,true
+20240118-W-Australian_Open-R64-Katie_Boulter-Qinwen_Zheng,W,Hard,2024 Australian Open R64,0.0202,-0.12,Katie Boulter,Qinwen Zheng,0.0202,-0.12,false
+20240119-M-Australian_Open-R32-Ben_Shelton-Adrian_Mannarino,M,Hard,2024 Australian Open R32,0.1034,0.01639,Ben Shelton,Adrian Mannarino,0.1034,0.01639,false
+20240119-M-Australian_Open-R32-Jannik_Sinner-Sebastian_Baez,M,Hard,2024 Australian Open R32,-0.0378,0.22222,Sebastian Baez,Jannik Sinner,0.0378,-0.22222,false
+20240119-M-Australian_Open-R32-Novak_Djokovic-Tomas_Martin_Etcheverry,M,Hard,2024 Australian Open R32,0.0368,0.13043,Novak Djokovic,Tomas Martin Etcheverry,0.0368,0.13043,true
+20240119-M-Australian_Open-R32-Tommy_Paul-Miomir_Kecmanovic,M,Hard,2024 Australian Open R32,0.0178,-0.02141,Tommy Paul,Miomir Kecmanovic,0.0178,-0.02141,false
+20240119-W-Australian_Open-R32-Diane_Parry-Mirra_Andreeva,W,Hard,2024 Australian Open R32,0.0701,-0.03867,Diane Parry,Mirra Andreeva,0.0701,-0.03867,false
+20240119-W-Australian_Open-R32-Jasmine_Paolini-Anna_Blinkova,W,Hard,2024 Australian Open R32,0.0415,0.136,Jasmine Paolini,Anna Blinkova,0.0415,0.136,true
+20240119-W-Australian_Open-R32-Oceane_Dodin-Clara_Burel,W,Hard,2024 Australian Open R32,-0.0335,0.13793,Clara Burel,Oceane Dodin,0.0335,-0.13793,false
+20240119-W-Australian_Open-R32-Yafan_Wang-Qinwen_Zheng,W,Hard,2024 Australian Open R32,0.0338,-0.00503,Yafan Wang,Qinwen Zheng,0.0338,-0.00503,false
+20240120-M-Australian_Open-R16-Novak_Djokovic-Adrian_Mannarino,M,Hard,2024 Australian Open R16,0.1162,0.33858,Novak Djokovic,Adrian Mannarino,0.1162,0.33858,true
+20240120-M-Australian_Open-R32-Casper_Ruud-Cameron_Norrie,M,Hard,2024 Australian Open R32,-0.0209,-0.05976,Cameron Norrie,Casper Ruud,0.0209,0.05976,true
+20240120-M-Australian_Open-R32-Felix_Auger_Aliassime-Daniil_Medvedev,M,Hard,2024 Australian Open R32,0.0944,-0.09639,Felix Auger Aliassime,Daniil Medvedev,0.0944,-0.09639,false
+20240120-M-Australian_Open-R32-Ugo_Humbert-Hubert_Hurkacz,M,Hard,2024 Australian Open R32,-0.0623,-0.05263,Hubert Hurkacz,Ugo Humbert,0.0623,0.05263,true
+20240120-W-Australian_Open-R16-Magdalena_Frech-Coco_Gauff,W,Hard,2024 Australian Open R16,0.0396,-0.25581,Magdalena Frech,Coco Gauff,0.0396,-0.25581,false
+20240120-W-Australian_Open-R16-Marta_Kostyuk-Maria_Timofeeva,W,Hard,2024 Australian Open R16,0.0234,0.2233,Marta Kostyuk,Maria Timofeeva,0.0234,0.2233,true
+20240120-W-Australian_Open-R32-Iga_Swiatek-Linda_Noskova,W,Hard,2024 Australian Open R32,-0.0698,-0.02222,Linda Noskova,Iga Swiatek,0.0698,0.02222,true
+20240120-W-Australian_Open-R32-Sloane_Stephens-Anna_Kalinskaya,W,Hard,2024 Australian Open R32,0.0525,-0.0614,Sloane Stephens,Anna Kalinskaya,0.0525,-0.0614,false
+20240120-W-Australian_Open-R32-Victoria_Azarenka-Jelena_Ostapenko,W,Hard,2024 Australian Open R32,0.1593,0.13559,Victoria Azarenka,Jelena Ostapenko,0.1593,0.13559,true
+20240121-M-Australian_Open-R16-Karen_Khachanov-Jannik_Sinner,M,Hard,2024 Australian Open R16,0.0373,-0.10638,Karen Khachanov,Jannik Sinner,0.0373,-0.10638,false
+20240121-M-Australian_Open-R16-Stefanos_Tsitsipas-Taylor_Fritz,M,Hard,2024 Australian Open R16,0.0749,-0.08434,Stefanos Tsitsipas,Taylor Fritz,0.0749,-0.08434,false
+20240121-W-Australian_Open-R16-Dayana_Yastremska-Victoria_Azarenka,W,Hard,2024 Australian Open R16,0.0138,0.0375,Dayana Yastremska,Victoria Azarenka,0.0138,0.0375,true
+20240122-M-Australian_Open-R16-Arthur_Cazaux-Hubert_Hurkacz,M,Hard,2024 Australian Open R16,-0.0467,-0.10448,Hubert Hurkacz,Arthur Cazaux,0.0467,0.10448,true
+20240122-M-Australian_Open-R16-Cameron_Norrie-Alexander_Zverev,M,Hard,2024 Australian Open R16,0.0452,-0.04075,Cameron Norrie,Alexander Zverev,0.0452,-0.04075,false
+20240122-M-Australian_Open-R16-Miomir_Kecmanovic-Carlos_Alcaraz,M,Hard,2024 Australian Open R16,-0.0312,-0.17647,Carlos Alcaraz,Miomir Kecmanovic,0.0312,0.17647,true
+20240122-W-Australian_Open-R16-Qinwen_Zheng-Oceane_Dodin,W,Hard,2024 Australian Open R16,0.0116,0.21839,Qinwen Zheng,Oceane Dodin,0.0116,0.21839,true
+20240123-M-Australian_Open-QF-Andrey_Rublev-Jannik_Sinner,M,Hard,2024 Australian Open QF,0.0118,-0.05505,Andrey Rublev,Jannik Sinner,0.0118,-0.05505,false
+20240124-M-Australian_Open-QF-Alexander_Zverev-Carlos_Alcaraz,M,Hard,2024 Australian Open QF,-0.0275,0.09649,Carlos Alcaraz,Alexander Zverev,0.0275,-0.09649,false
+20240124-M-Australian_Open-QF-Hubert_Hurkacz-Daniil_Medvedev,M,Hard,2024 Australian Open QF,0.1705,0.02194,Hubert Hurkacz,Daniil Medvedev,0.1705,0.02194,false
+20240124-W-Australian_Open-QF-Anna_Kalinskaya-Qinwen_Zheng,W,Hard,2024 Australian Open QF,-0.0443,-0.12994,Qinwen Zheng,Anna Kalinskaya,0.0443,0.12994,true
+20240124-W-Australian_Open-QF-Dayana_Yastremska-Linda_Noskova,W,Hard,2024 Australian Open QF,-0.0242,0.10345,Linda Noskova,Dayana Yastremska,0.0242,-0.10345,false
+20240125-W-Australian_Open-SF-Dayana_Yastremska-Qinwen_Zheng,W,Hard,2024 Australian Open SF,-0.018,-0.10769,Qinwen Zheng,Dayana Yastremska,0.018,0.10769,true
+20240126-M-Australian_Open-SF-Daniil_Medvedev-Alexander_Zverev,M,Hard,2024 Australian Open SF,-0.0551,-0.01227,Alexander Zverev,Daniil Medvedev,0.0551,0.01227,false
+20240126-M-Australian_Open-SF-Jannik_Sinner-Novak_Djokovic,M,Hard,2024 Australian Open SF,-0.0169,0.13274,Novak Djokovic,Jannik Sinner,0.0169,-0.13274,false
+20240128-M-Australian_Open-F-Jannik_Sinner-Daniil_Medvedev,M,Hard,2024 Australian Open F,0.0852,0.00709,Jannik Sinner,Daniil Medvedev,0.0852,0.00709,true
+20240522-W-Roland_Garros-Q2-Dominika_Salkova-Raluka_Serban,W,Clay,2024 Roland Garros Q2,0.0021,0.02146,Dominika Salkova,Raluka Serban,0.0021,0.02146,
+20240522-W-Roland_Garros-Q2-Olga_Danilovic-Kimberly_Birrell,W,Clay,2024 Roland Garros Q2,-0.0045,0.11565,Kimberly Birrell,Olga Danilovic,0.0045,-0.11565,
+20240524-W-Roland_Garros-Q3-Olivia_Gadecki-Julia_Avdeeva,W,Clay,2024 Roland Garros Q3,-0.0323,0.0,Julia Avdeeva,Olivia Gadecki,0.0323,-0.0,
+20240526-M-Roland_Garros-R128-Andy_Murray-Stan_Wawrinka,M,Clay,2024 Roland Garros R128,-0.0577,-0.08235,Stan Wawrinka,Andy Murray,0.0577,0.08235,true
+20240526-M-Roland_Garros-R128-Carlos_Alcaraz-J_J_Wolf,M,Clay,2024 Roland Garros R128,0.0264,0.30769,Carlos Alcaraz,J J Wolf,0.0264,0.30769,true
+20240526-M-Roland_Garros-R128-Hubert_Hurkacz-Shintaro_Mochizuki,M,Clay,2024 Roland Garros R128,0.0255,0.0979,Hubert Hurkacz,Shintaro Mochizuki,0.0255,0.0979,true
+20240526-M-Roland_Garros-R128-Jesper_De_Jong-Jack_Draper,M,Clay,2024 Roland Garros R128,0.0066,0.0363,Jesper De Jong,Jack Draper,0.0066,0.0363,true
+20240526-M-Roland_Garros-R128-Richard_Gasquet-Borna_Coric,M,Clay,2024 Roland Garros R128,-0.025,0.07826,Borna Coric,Richard Gasquet,0.025,-0.07826,false
+20240526-M-Roland_Garros-R128-Ugo_Humbert-Lorenzo_Sonego,M,Clay,2024 Roland Garros R128,-0.0887,-0.05936,Lorenzo Sonego,Ugo Humbert,0.0887,0.05936,true
+20240527-M-Roland_Garros-R128-Christopher_Eubanks-Jannik_Sinner,M,Clay,2024 Roland Garros R128,0.0445,-0.17241,Christopher Eubanks,Jannik Sinner,0.0445,-0.17241,false
+20240527-M-Roland_Garros-R128-Filip_Misolic-Otto_Virtanen,M,Clay,2024 Roland Garros R128,-0.0021,0.03654,Otto Virtanen,Filip Misolic,0.0021,-0.03654,false
+20240527-M-Roland_Garros-R128-Max_Purcell-Henri_Squire,M,Clay,2024 Roland Garros R128,-0.0056,-0.04575,Henri Squire,Max Purcell,0.0056,0.04575,true
+20240527-M-Roland_Garros-R128-Rafael_Nadal-Alexander_Zverev,M,Clay,2024 Roland Garros R128,0.0045,-0.09804,Rafael Nadal,Alexander Zverev,0.0045,-0.09804,false
+20240527-M-Roland_Garros-R128-Stefanos_Tsitsipas-Marton_Fucsovics,M,Clay,2024 Roland Garros R128,-0.0237,0.10204,Marton Fucsovics,Stefanos Tsitsipas,0.0237,-0.10204,false
+20240527-M-Roland_Garros-R128-Thiago_Seyboth_Wild-Gael_Monfils,M,Clay,2024 Roland Garros R128,-0.0157,-0.05213,Gael Monfils,Thiago Seyboth Wild,0.0157,0.05213,true
+20240527-W-Roland_Garros-R128-Alize_Cornet-Qinwen_Zheng,W,Clay,2024 Roland Garros R128,0.0604,-0.21495,Alize Cornet,Qinwen Zheng,0.0604,-0.21495,false
+20240527-W-Roland_Garros-R128-Clara_Burel-Anna_Kalinskaya,W,Clay,2024 Roland Garros R128,0.0711,-0.04494,Clara Burel,Anna Kalinskaya,0.0711,-0.04494,false
+20240527-W-Roland_Garros-R128-Karolina_Pliskova-Elina_Svitolina,W,Clay,2024 Roland Garros R128,0.0089,-0.06748,Karolina Pliskova,Elina Svitolina,0.0089,-0.06748,false
+20240527-W-Roland_Garros-R128-Leolia_Jeanjean-Iga_Swiatek,W,Clay,2024 Roland Garros R128,0.0361,-0.28395,Leolia Jeanjean,Iga Swiatek,0.0361,-0.28395,false
+20240527-W-Roland_Garros-R128-Sara_Sorribes_Tormo-Bianca_Andreescu,W,Clay,2024 Roland Garros R128,-0.0773,-0.18644,Bianca Andreescu,Sara Sorribes Tormo,0.0773,0.18644,true
+20240528-M-Roland_Garros-R128-Alexander_Bublik-Gregoire_Barrere,M,Clay,2024 Roland Garros R128,0.0416,0.06542,Alexander Bublik,Gregoire Barrere,0.0416,0.06542,true
+20240528-M-Roland_Garros-R128-Arthur_Cazaux-Tomas_Martin_Etcheverry,M,Clay,2024 Roland Garros R128,0.0098,-0.11017,Arthur Cazaux,Tomas Martin Etcheverry,0.0098,-0.11017,false
+20240528-M-Roland_Garros-R128-Giovanni_Mpetshi_Perricard-David_Goffin,M,Clay,2024 Roland Garros R128,0.0558,-0.08667,Giovanni Mpetshi Perricard,David Goffin,0.0558,-0.08667,false
+20240528-M-Roland_Garros-R128-Pierre_Hugues_Herbert-Novak_Djokovic,M,Clay,2024 Roland Garros R128,0.0014,-0.11957,Pierre Hugues Herbert,Novak Djokovic,0.0014,-0.11957,false
+20240528-M-Roland_Garros-R128-Thanasi_Kokkinakis-Alexei_Popyrin,M,Clay,2024 Roland Garros R128,-0.0169,0.07788,Alexei Popyrin,Thanasi Kokkinakis,0.0169,-0.07788,false
+20240528-M-Roland_Garros-R128-Valentin_Vacherot-Alejandro_Davidovich_Fokina,M,Clay,2024 Roland Garros R128,-0.0001,-0.07826,Alejandro Davidovich Fokina,Valentin Vacherot,0.0001,0.07826,true
+20240528-W-Roland_Garros-R128-Arantxa_Rus-Angelique_Kerber,W,Clay,2024 Roland Garros R128,0.0587,0.09836,Arantxa Rus,Angelique Kerber,0.0587,0.09836,true
+20240528-W-Roland_Garros-R128-Magdalena_Frech-Daria_Kasatkina,W,Clay,2024 Roland Garros R128,0.0239,-0.15873,Magdalena Frech,Daria Kasatkina,0.0239,-0.15873,false
+20240528-W-Roland_Garros-R128-Peyton_Stearns-Lucija_Ciric_Bagaric,W,Clay,2024 Roland Garros R128,0.0406,0.04933,Peyton Stearns,Lucija Ciric Bagaric,0.0406,0.04933,true
+20240529-M-Roland_Garros-R64-Andrey_Rublev-Pedro_Martinez,M,Clay,2024 Roland Garros R64,-0.0608,0.16022,Pedro Martinez,Andrey Rublev,0.0608,-0.16022,false
+20240529-M-Roland_Garros-R64-Jesper_De_Jong-Carlos_Alcaraz,M,Clay,2024 Roland Garros R64,0.0262,-0.08475,Jesper De Jong,Carlos Alcaraz,0.0262,-0.08475,false
+20240529-M-Roland_Garros-R64-Richard_Gasquet-Jannik_Sinner,M,Clay,2024 Roland Garros R64,-0.0366,-0.16667,Jannik Sinner,Richard Gasquet,0.0366,0.16667,true
+20240529-W-Roland_Garros-R64-Caroline_Garcia-Sofia_Kenin,W,Clay,2024 Roland Garros R64,0.0227,-0.12977,Caroline Garcia,Sofia Kenin,0.0227,-0.12977,false
+20240529-W-Roland_Garros-R64-Naomi_Osaka-Iga_Swiatek,W,Clay,2024 Roland Garros R64,0.0265,0.02242,Naomi Osaka,Iga Swiatek,0.0265,0.02242,false
+20240530-M-Roland_Garros-R64-Casper_Ruud-Alejandro_Davidovich_Fokina,M,Clay,2024 Roland Garros R64,0.0153,0.00328,Casper Ruud,Alejandro Davidovich Fokina,0.0153,0.00328,true
+20240530-M-Roland_Garros-R64-Flavio_Cobolli-Holger_Rune,M,Clay,2024 Roland Garros R64,-0.0147,-0.00308,Holger Rune,Flavio Cobolli,0.0147,0.00308,true
+20240530-M-Roland_Garros-R64-Novak_Djokovic-Roberto_Carballes_Baena,M,Clay,2024 Roland Garros R64,0.0304,0.21854,Novak Djokovic,Roberto Carballes Baena,0.0304,0.21854,true
+20240530-M-Roland_Garros-R64-Tomas_Machac-Mariano_Navone,M,Clay,2024 Roland Garros R64,0.03,0.07393,Tomas Machac,Mariano Navone,0.03,0.07393,true
+20240530-W-Roland_Garros-R64-Anna_Kalinskaya-Bianca_Andreescu,W,Clay,2024 Roland Garros R64,-0.1378,0.04211,Bianca Andreescu,Anna Kalinskaya,0.1378,-0.04211,true
+20240530-W-Roland_Garros-R64-Danielle_Collins-Olga_Danilovic,W,Clay,2024 Roland Garros R64,-0.0687,-0.01887,Olga Danilovic,Danielle Collins,0.0687,0.01887,true
+20240530-W-Roland_Garros-R64-Diane_Parry-Elina_Svitolina,W,Clay,2024 Roland Garros R64,0.061,-0.06667,Diane Parry,Elina Svitolina,0.061,-0.06667,false
+20240530-W-Roland_Garros-R64-Victoria_Azarenka-Mirra_Andreeva,W,Clay,2024 Roland Garros R64,-0.0257,-0.02591,Mirra Andreeva,Victoria Azarenka,0.0257,0.02591,true
+20240531-M-Roland_Garros-R32-Ben_Shelton-Felix_Auger_Aliassime,M,Clay,2024 Roland Garros R32,0.0763,-0.19481,Ben Shelton,Felix Auger Aliassime,0.0763,-0.19481,false
+20240531-M-Roland_Garros-R32-Hubert_Hurkacz-Denis_Shapovalov,M,Clay,2024 Roland Garros R32,0.0036,0.12712,Hubert Hurkacz,Denis Shapovalov,0.0036,0.12712,true
+20240531-M-Roland_Garros-R32-Matteo_Arnaldi-Andrey_Rublev,M,Clay,2024 Roland Garros R32,0.0228,0.10476,Matteo Arnaldi,Andrey Rublev,0.0228,0.10476,true
+20240531-M-Roland_Garros-R32-Pavel_Kotov-Jannik_Sinner,M,Clay,2024 Roland Garros R32,-0.0005,-0.07692,Jannik Sinner,Pavel Kotov,0.0005,0.07692,true
+20240531-M-Roland_Garros-R32-Sebastian_Korda-Carlos_Alcaraz,M,Clay,2024 Roland Garros R32,0.0081,-0.11215,Sebastian Korda,Carlos Alcaraz,0.0081,-0.11215,false
+20240531-M-Roland_Garros-R32-Stefanos_Tsitsipas-Zhizhen_Zhang,M,Clay,2024 Roland Garros R32,0.0139,0.24088,Stefanos Tsitsipas,Zhizhen Zhang,0.0139,0.24088,true
+20240531-W-Roland_Garros-R32-Clara_Tauson-Sofia_Kenin,W,Clay,2024 Roland Garros R32,0.0565,0.08176,Clara Tauson,Sofia Kenin,0.0565,0.08176,true
+20240531-W-Roland_Garros-R32-Marie_Bouzkova-Iga_Swiatek,W,Clay,2024 Roland Garros R32,0.0047,-0.17757,Marie Bouzkova,Iga Swiatek,0.0047,-0.17757,false
+20240531-W-Roland_Garros-R32-Olga_Danilovic-Donna_Vekic,W,Clay,2024 Roland Garros R32,-0.087,-0.03644,Donna Vekic,Olga Danilovic,0.087,0.03644,false
+20240601-M-Roland_Garros-R32-Novak_Djokovic-Lorenzo_Musetti,M,Clay,2024 Roland Garros R32,-0.0093,0.05634,Lorenzo Musetti,Novak Djokovic,0.0093,-0.05634,false
+20240601-M-Roland_Garros-R32-Tallon_Griekspoor-Alexander_Zverev,M,Clay,2024 Roland Garros R32,0.0191,-0.03846,Tallon Griekspoor,Alexander Zverev,0.0191,-0.03846,false
+20240601-W-Roland_Garros-R32-Elena_Rybakina-Elise_Mertens,W,Clay,2024 Roland Garros R32,-0.0885,0.17172,Elise Mertens,Elena Rybakina,0.0885,-0.17172,false
+20240601-W-Roland_Garros-R32-Jasmine_Paolini-Bianca_Andreescu,W,Clay,2024 Roland Garros R32,-0.0944,0.16176,Bianca Andreescu,Jasmine Paolini,0.0944,-0.16176,false
+20240602-M-Roland_Garros-R16-Carlos_Alcaraz-Felix_Auger_Aliassime,M,Clay,2024 Roland Garros R16,-0.0063,0.16564,Felix Auger Aliassime,Carlos Alcaraz,0.0063,-0.16564,false
+20240602-M-Roland_Garros-R16-Grigor_Dimitrov-Hubert_Hurkacz,M,Clay,2024 Roland Garros R16,-0.0487,0.05983,Hubert Hurkacz,Grigor Dimitrov,0.0487,-0.05983,false
+20240602-M-Roland_Garros-R16-Jannik_Sinner-Corentin_Moutet,M,Clay,2024 Roland Garros R16,-0.0696,0.14433,Corentin Moutet,Jannik Sinner,0.0696,-0.14433,false
+20240602-W-Roland_Garros-R16-Clara_Tauson-Ons_Jabeur,W,Clay,2024 Roland Garros R16,-0.0638,-0.07792,Ons Jabeur,Clara Tauson,0.0638,0.07792,true
+20240602-W-Roland_Garros-R16-Coco_Gauff-Elisabetta_Cocciaretto,W,Clay,2024 Roland Garros R16,0.0487,0.28571,Coco Gauff,Elisabetta Cocciaretto,0.0487,0.28571,true
+20240602-W-Roland_Garros-R16-Iga_Swiatek-Anastasia_Potapova,W,Clay,2024 Roland Garros R16,-0.0287,0.65517,Anastasia Potapova,Iga Swiatek,0.0287,-0.65517,false
+20240602-W-Roland_Garros-R16-Olga_Danilovic-Marketa_Vondrousova,W,Clay,2024 Roland Garros R16,-0.0029,-0.16364,Marketa Vondrousova,Olga Danilovic,0.0029,0.16364,true
+20240603-M-Roland_Garros-R16-Novak_Djokovic-Francisco_Cerundolo,M,Clay,2024 Roland Garros R16,0.0078,0.03951,Novak Djokovic,Francisco Cerundolo,0.0078,0.03951,true
+20240603-W-Roland_Garros-R16-Elina_Svitolina-Elena_Rybakina,W,Clay,2024 Roland Garros R16,-0.0026,-0.1028,Elena Rybakina,Elina Svitolina,0.0026,0.1028,true
+20240603-W-Roland_Garros-R16-Emma_Navarro-Aryna_Sabalenka,W,Clay,2024 Roland Garros R16,-0.0155,-0.21905,Aryna Sabalenka,Emma Navarro,0.0155,0.21905,true
+20240603-W-Roland_Garros-R16-Jasmine_Paolini-Elina_Avanesyan,W,Clay,2024 Roland Garros R16,-0.004,0.11515,Elina Avanesyan,Jasmine Paolini,0.004,-0.11515,false
+20240603-W-Roland_Garros-R16-Varvara_Gracheva-Mirra_Andreeva,W,Clay,2024 Roland Garros R16,-0.1044,-0.14062,Mirra Andreeva,Varvara Gracheva,0.1044,0.14062,true
+20240604-M-Roland_Garros-QF-Grigor_Dimitrov-Jannik_Sinner,M,Clay,2024 Roland Garros QF,0.0711,-0.12821,Grigor Dimitrov,Jannik Sinner,0.0711,-0.12821,false
+20240604-M-Roland_Garros-R16-Alexander_Zverev-Holger_Rune,M,Clay,2024 Roland Garros R16,-0.0782,0.07237,Holger Rune,Alexander Zverev,0.0782,-0.07237,false
+20240604-W-Roland_Garros-QF-Coco_Gauff-Ons_Jabeur,W,Clay,2024 Roland Garros QF,-0.061,0.04865,Ons Jabeur,Coco Gauff,0.061,-0.04865,false
+20240604-W-Roland_Garros-QF-Iga_Swiatek-Marketa_Vondrousova,W,Clay,2024 Roland Garros QF,-0.0369,0.30337,Marketa Vondrousova,Iga Swiatek,0.0369,-0.30337,false
+20240605-W-Roland_Garros-QF-Aryna_Sabalenka-Mirra_Andreeva,W,Clay,2024 Roland Garros QF,-0.0245,-0.02,Mirra Andreeva,Aryna Sabalenka,0.0245,0.02,true
+20240606-W-Roland_Garros-SF-Coco_Gauff-Iga_Swiatek,W,Clay,2024 Roland Garros SF,-0.016,-0.14286,Iga Swiatek,Coco Gauff,0.016,0.14286,true
+20240606-W-Roland_Garros-SF-Jasmine_Paolini-Mirra_Andreeva,W,Clay,2024 Roland Garros SF,-0.0493,0.18868,Mirra Andreeva,Jasmine Paolini,0.0493,-0.18868,false
+20240607-M-Roland_Garros-SF-Carlos_Alcaraz-Jannik_Sinner,M,Clay,2024 Roland Garros SF,0.0009,-0.00685,Carlos Alcaraz,Jannik Sinner,0.0009,-0.00685,true
+20240607-M-Roland_Garros-SF-Casper_Ruud-Alexander_Zverev,M,Clay,2024 Roland Garros SF,0.0812,-0.11702,Casper Ruud,Alexander Zverev,0.0812,-0.11702,false
+20240608-W-Roland_Garros-F-Iga_Swiatek-Jasmine_Paolini,W,Clay,2024 Roland Garros F,0.0027,0.29545,Iga Swiatek,Jasmine Paolini,0.0027,0.29545,true
+20240609-M-Roland_Garros-F-Alexander_Zverev-Carlos_Alcaraz,M,Clay,2024 Roland Garros F,0.0063,-0.04795,Alexander Zverev,Carlos Alcaraz,0.0063,-0.04795,false
+20240625-W-Wimbledon-Q1-Olivia_Gadecki-Maria_Timofeeva,W,Grass,2024 Wimbledon Q1,-0.0431,0.16667,Maria Timofeeva,Olivia Gadecki,0.0431,-0.16667,
+20240626-W-Wimbledon-Q2-Kayla_Day-Amarni_Banks,W,Grass,2024 Wimbledon Q2,-0.0699,-0.08955,Amarni Banks,Kayla Day,0.0699,0.08955,
+20240701-M-Wimbledon-R128-Alex_Michelsen-Lloyd_Harris,M,Grass,2024 Wimbledon R128,0.0158,-0.00923,Alex Michelsen,Lloyd Harris,0.0158,-0.00923,false
+20240701-M-Wimbledon-R128-Carlos_Alcaraz-Mark_Lajal,M,Grass,2024 Wimbledon R128,0.0392,0.13089,Carlos Alcaraz,Mark Lajal,0.0392,0.13089,true
+20240701-M-Wimbledon-R128-Gael_Monfils-Adrian_Mannarino,M,Grass,2024 Wimbledon R128,0.0404,0.04615,Gael Monfils,Adrian Mannarino,0.0404,0.04615,true
+20240701-M-Wimbledon-R128-Jannik_Sinner-Yannick_Hanfmann,M,Grass,2024 Wimbledon R128,0.0021,0.06667,Jannik Sinner,Yannick Hanfmann,0.0021,0.06667,true
+20240701-M-Wimbledon-R128-Matteo_Berrettini-Marton_Fucsovics,M,Grass,2024 Wimbledon R128,-0.0048,0.10823,Marton Fucsovics,Matteo Berrettini,0.0048,-0.10823,false
+20240701-M-Wimbledon-R128-Stan_Wawrinka-Charles_Broom,M,Grass,2024 Wimbledon R128,-0.0003,0.06806,Charles Broom,Stan Wawrinka,0.0003,-0.06806,false
+20240701-W-Wimbledon-R128-Anca_Alexia_Todoni-Olga_Danilovic,W,Grass,2024 Wimbledon R128,-0.0461,0.19328,Olga Danilovic,Anca Alexia Todoni,0.0461,-0.19328,false
+20240701-W-Wimbledon-R128-Elsa_Jacquemot-Sloane_Stephens,W,Grass,2024 Wimbledon R128,0.0149,-0.12605,Elsa Jacquemot,Sloane Stephens,0.0149,-0.12605,false
+20240701-W-Wimbledon-R128-Jaqueline_Cristian-Bianca_Andreescu,W,Grass,2024 Wimbledon R128,-0.0916,-0.16981,Bianca Andreescu,Jaqueline Cristian,0.0916,0.16981,true
+20240701-W-Wimbledon-R128-Lulu_Sun-Qinwen_Zheng,W,Grass,2024 Wimbledon R128,-0.0195,0.06832,Qinwen Zheng,Lulu Sun,0.0195,-0.06832,false
+20240701-W-Wimbledon-R128-Maria_Sakkari-Mccartney_Kessler,W,Grass,2024 Wimbledon R128,0.0121,0.22917,Maria Sakkari,Mccartney Kessler,0.0121,0.22917,true
+20240701-W-Wimbledon-R128-Renata_Zarazua-Emma_Raducanu,W,Grass,2024 Wimbledon R128,0.0729,-0.07353,Renata Zarazua,Emma Raducanu,0.0729,-0.07353,false
+20240702-M-Wimbledon-R128-Alejandro_Moro_Canas-Jacob_Fearnley,M,Grass,2024 Wimbledon R128,-0.0204,-0.0678,Jacob Fearnley,Alejandro Moro Canas,0.0204,0.0678,true
+20240702-M-Wimbledon-R128-Andrey_Rublev-Francisco_Comesana,M,Grass,2024 Wimbledon R128,-0.0943,-0.03371,Francisco Comesana,Andrey Rublev,0.0943,0.03371,true
+20240702-M-Wimbledon-R128-Giovanni_Mpetshi_Perricard-Sebastian_Korda,M,Grass,2024 Wimbledon R128,0.0987,0.01639,Giovanni Mpetshi Perricard,Sebastian Korda,0.0987,0.01639,true
+20240702-M-Wimbledon-R128-Hubert_Hurkacz-Radu_Albot,M,Grass,2024 Wimbledon R128,0.003,0.07296,Hubert Hurkacz,Radu Albot,0.003,0.07296,true
+20240702-M-Wimbledon-R128-Lorenzo_Musetti-Constant_Lestienne,M,Grass,2024 Wimbledon R128,-0.0065,0.05185,Constant Lestienne,Lorenzo Musetti,0.0065,-0.05185,false
+20240702-M-Wimbledon-R128-Mackenzie_Mcdonald-Emil_Ruusuvuori,M,Grass,2024 Wimbledon R128,0.0092,0.02273,Mackenzie Mcdonald,Emil Ruusuvuori,0.0092,0.02273,false
+20240702-M-Wimbledon-R128-Novak_Djokovic-Vit_Kopriva,M,Grass,2024 Wimbledon R128,0.1046,0.26797,Novak Djokovic,Vit Kopriva,0.1046,0.26797,true
+20240702-M-Wimbledon-R128-Thiago_Seyboth_Wild-Paul_Jubb,M,Grass,2024 Wimbledon R128,0.0263,-0.02639,Thiago Seyboth Wild,Paul Jubb,0.0263,-0.02639,true
+20240702-M-Wimbledon-R128-Tomas_Machac-David_Goffin,M,Grass,2024 Wimbledon R128,-0.0134,0.00929,David Goffin,Tomas Machac,0.0134,-0.00929,false
+20240702-W-Wimbledon-R128-Alycia_Parks-Caroline_Wozniacki,W,Grass,2024 Wimbledon R128,0.0391,-0.38462,Alycia Parks,Caroline Wozniacki,0.0391,-0.38462,false
+20240702-W-Wimbledon-R128-Anna_Kalinskaya-Panna_Udvardy,W,Grass,2024 Wimbledon R128,0.0202,0.1619,Anna Kalinskaya,Panna Udvardy,0.0202,0.1619,true
+20240702-W-Wimbledon-R128-Elena_Rybakina-Elena_Gabriela_Ruse,W,Grass,2024 Wimbledon R128,-0.075,0.18519,Elena Gabriela Ruse,Elena Rybakina,0.075,-0.18519,false
+20240702-W-Wimbledon-R128-Iga_Swiatek-Sofia_Kenin,W,Grass,2024 Wimbledon R128,-0.0565,0.15044,Sofia Kenin,Iga Swiatek,0.0565,-0.15044,false
+20240702-W-Wimbledon-R128-Leylah_Fernandez-Lucia_Bronzetti,W,Grass,2024 Wimbledon R128,0.1384,0.125,Leylah Fernandez,Lucia Bronzetti,0.1384,0.125,true
+20240703-M-Wimbledon-R64-Jannik_Sinner-Matteo_Berrettini,M,Grass,2024 Wimbledon R64,-0.0913,0.05051,Matteo Berrettini,Jannik Sinner,0.0913,-0.05051,false
+20240703-M-Wimbledon-R64-Tommy_Paul-Otto_Virtanen,M,Grass,2024 Wimbledon R64,-0.0251,0.06,Otto Virtanen,Tommy Paul,0.0251,-0.06,false
+20240703-W-Wimbledon-R64-Anca_Alexia_Todoni-Coco_Gauff,W,Grass,2024 Wimbledon R64,-0.0203,-0.22105,Coco Gauff,Anca Alexia Todoni,0.0203,0.22105,true
+20240703-W-Wimbledon-R64-Bianca_Andreescu-Linda_Noskova,W,Grass,2024 Wimbledon R64,0.0819,0.09211,Bianca Andreescu,Linda Noskova,0.0819,0.09211,true
+20240703-W-Wimbledon-R64-Emma_Raducanu-Elise_Mertens,W,Grass,2024 Wimbledon R64,-0.0055,0.20833,Elise Mertens,Emma Raducanu,0.0055,-0.20833,false
+20240703-W-Wimbledon-R64-Jasmine_Paolini-Greet_Minnen,W,Grass,2024 Wimbledon R64,0.0402,0.09859,Jasmine Paolini,Greet Minnen,0.0402,0.09859,true
+20240704-M-Wimbledon-R64-Giovanni_Mpetshi_Perricard-Yoshihito_Nishioka,M,Grass,2024 Wimbledon R64,0.0495,0.25758,Giovanni Mpetshi Perricard,Yoshihito Nishioka,0.0495,0.25758,true
+20240704-M-Wimbledon-R64-Hubert_Hurkacz-Arthur_Fils,M,Grass,2024 Wimbledon R64,0.0127,0.02778,Hubert Hurkacz,Arthur Fils,0.0127,0.02778,false
+20240704-W-Wimbledon-R64-Anna_Kalinskaya-Marie_Bouzkova,W,Grass,2024 Wimbledon R64,0.0083,0.13274,Anna Kalinskaya,Marie Bouzkova,0.0083,0.13274,true
+20240704-W-Wimbledon-R64-Caroline_Wozniacki-Leylah_Fernandez,W,Grass,2024 Wimbledon R64,-0.0798,0.00503,Leylah Fernandez,Caroline Wozniacki,0.0798,-0.00503,false
+20240704-W-Wimbledon-R64-Iga_Swiatek-Petra_Martic,W,Grass,2024 Wimbledon R64,-0.0115,0.15315,Petra Martic,Iga Swiatek,0.0115,-0.15315,false
+20240704-W-Wimbledon-R64-Liudmila_Samsonova-Elina_Avanesyan,W,Grass,2024 Wimbledon R64,-0.043,0.12727,Elina Avanesyan,Liudmila Samsonova,0.043,-0.12727,false
+20240704-W-Wimbledon-R64-Paula_Badosa-Brenda_Fruhvirtova,W,Grass,2024 Wimbledon R64,-0.0507,0.16364,Brenda Fruhvirtova,Paula Badosa,0.0507,-0.16364,false
+20240705-M-Wimbledon-R32-Grigor_Dimitrov-Gael_Monfils,M,Grass,2024 Wimbledon R32,0.0297,0.19277,Grigor Dimitrov,Gael Monfils,0.0297,0.19277,true
+20240705-M-Wimbledon-R32-Jannik_Sinner-Miomir_Kecmanovic,M,Grass,2024 Wimbledon R32,0.016,0.20863,Jannik Sinner,Miomir Kecmanovic,0.016,0.20863,true
+20240705-W-Wimbledon-R32-Emma_Navarro-Diana_Shnaider,W,Grass,2024 Wimbledon R32,-0.0355,0.01863,Diana Shnaider,Emma Navarro,0.0355,-0.01863,false
+20240705-W-Wimbledon-R32-Jasmine_Paolini-Bianca_Andreescu,W,Grass,2024 Wimbledon R32,-0.102,0.1405,Bianca Andreescu,Jasmine Paolini,0.102,-0.1405,false
+20240705-W-Wimbledon-R32-Maria_Sakkari-Emma_Raducanu,W,Grass,2024 Wimbledon R32,-0.0227,-0.1405,Emma Raducanu,Maria Sakkari,0.0227,0.1405,true
+20240705-W-Wimbledon-R32-Marta_Kostyuk-Madison_Keys,W,Grass,2024 Wimbledon R32,0.0328,-0.12397,Marta Kostyuk,Madison Keys,0.0328,-0.12397,false
+20240706-M-Wimbledon-R32-Novak_Djokovic-Alexei_Popyrin,M,Grass,2024 Wimbledon R32,-0.0347,0.09756,Alexei Popyrin,Novak Djokovic,0.0347,-0.09756,false
+20240706-W-Wimbledon-R32-Elena_Rybakina-Caroline_Wozniacki,W,Grass,2024 Wimbledon R32,-0.0176,0.31034,Caroline Wozniacki,Elena Rybakina,0.0176,-0.31034,false
+20240706-W-Wimbledon-R32-Elina_Svitolina-Ons_Jabeur,W,Grass,2024 Wimbledon R32,-0.1015,0.11475,Ons Jabeur,Elina Svitolina,0.1015,-0.11475,false
+20240706-W-Wimbledon-R32-Iga_Swiatek-Yulia_Putintseva,W,Grass,2024 Wimbledon R32,-0.0668,-0.07975,Yulia Putintseva,Iga Swiatek,0.0668,0.07975,true
+20240706-W-Wimbledon-R32-Liudmila_Samsonova-Anna_Kalinskaya,W,Grass,2024 Wimbledon R32,0.0033,-0.12698,Liudmila Samsonova,Anna Kalinskaya,0.0033,-0.12698,false
+20240707-M-Wimbledon-R16-Ben_Shelton-Jannik_Sinner,M,Grass,2024 Wimbledon R16,0.0731,-0.11828,Ben Shelton,Jannik Sinner,0.0731,-0.11828,false
+20240707-M-Wimbledon-R16-Grigor_Dimitrov-Daniil_Medvedev,M,Grass,2024 Wimbledon R16,0.1729,-0.16667,Grigor Dimitrov,Daniil Medvedev,0.1729,-0.16667,false
+20240707-W-Wimbledon-R16-Emma_Navarro-Coco_Gauff,W,Grass,2024 Wimbledon R16,0.0614,0.07018,Emma Navarro,Coco Gauff,0.0614,0.07018,true
+20240707-W-Wimbledon-R16-Emma_Raducanu-Lulu_Sun,W,Grass,2024 Wimbledon R16,-0.0206,-0.08,Lulu Sun,Emma Raducanu,0.0206,0.08,true
+20240707-W-Wimbledon-R16-Jasmine_Paolini-Madison_Keys,W,Grass,2024 Wimbledon R16,-0.0481,0.0411,Madison Keys,Jasmine Paolini,0.0481,-0.0411,false
+20240708-M-Wimbledon-R16-Lorenzo_Musetti-Giovanni_Mpetshi_Perricard,M,Grass,2024 Wimbledon R16,-0.0035,0.14286,Giovanni Mpetshi Perricard,Lorenzo Musetti,0.0035,-0.14286,false
+20240708-M-Wimbledon-R16-Novak_Djokovic-Holger_Rune,M,Grass,2024 Wimbledon R16,0.0218,0.1375,Novak Djokovic,Holger Rune,0.0218,0.1375,true
+20240708-W-Wimbledon-R16-Elena_Rybakina-Anna_Kalinskaya,W,Grass,2024 Wimbledon R16,-0.0131,0.21053,Anna Kalinskaya,Elena Rybakina,0.0131,-0.21053,false
+20240708-W-Wimbledon-R16-Jelena_Ostapenko-Yulia_Putintseva,W,Grass,2024 Wimbledon R16,-0.1004,0.125,Yulia Putintseva,Jelena Ostapenko,0.1004,-0.125,false
+20240709-M-Wimbledon-QF-Daniil_Medvedev-Jannik_Sinner,M,Grass,2024 Wimbledon QF,-0.0384,-0.01235,Jannik Sinner,Daniil Medvedev,0.0384,0.01235,false
+20240709-M-Wimbledon-QF-Tommy_Paul-Carlos_Alcaraz,M,Grass,2024 Wimbledon QF,0.013,-0.0902,Tommy Paul,Carlos Alcaraz,0.013,-0.0902,false
+20240709-W-Wimbledon-QF-Donna_Vekic-Lulu_Sun,W,Grass,2024 Wimbledon QF,0.0355,0.12707,Donna Vekic,Lulu Sun,0.0355,0.12707,true
+20240709-W-Wimbledon-QF-Jasmine_Paolini-Emma_Navarro,W,Grass,2024 Wimbledon QF,-0.0047,0.2619,Emma Navarro,Jasmine Paolini,0.0047,-0.2619,false
+20240710-M-Wimbledon-QF-Taylor_Fritz-Lorenzo_Musetti,M,Grass,2024 Wimbledon QF,-0.0799,-0.04626,Lorenzo Musetti,Taylor Fritz,0.0799,0.04626,true
+20240710-W-Wimbledon-QF-Elena_Rybakina-Elina_Svitolina,W,Grass,2024 Wimbledon QF,-0.0743,0.18367,Elina Svitolina,Elena Rybakina,0.0743,-0.18367,false
+20240710-W-Wimbledon-QF-Jelena_Ostapenko-Barbora_Krejcikova,W,Grass,2024 Wimbledon QF,0.0063,-0.09459,Jelena Ostapenko,Barbora Krejcikova,0.0063,-0.09459,false
+20240711-W-Wimbledon-SF-Elena_Rybakina-Barbora_Krejcikova,W,Grass,2024 Wimbledon SF,-0.0195,-0.01604,Barbora Krejcikova,Elena Rybakina,0.0195,0.01604,true
+20240711-W-Wimbledon-SF-Jasmine_Paolini-Donna_Vekic,W,Grass,2024 Wimbledon SF,0.0045,-0.03057,Jasmine Paolini,Donna Vekic,0.0045,-0.03057,true
+20240712-M-Wimbledon-SF-Daniil_Medvedev-Carlos_Alcaraz,M,Grass,2024 Wimbledon SF,-0.1398,-0.04098,Carlos Alcaraz,Daniil Medvedev,0.1398,0.04098,true
+20240712-M-Wimbledon-SF-Novak_Djokovic-Lorenzo_Musetti,M,Grass,2024 Wimbledon SF,-0.0504,0.08411,Lorenzo Musetti,Novak Djokovic,0.0504,-0.08411,false
+20240713-W-Wimbledon-F-Jasmine_Paolini-Barbora_Krejcikova,W,Grass,2024 Wimbledon F,-0.0611,-0.0559,Barbora Krejcikova,Jasmine Paolini,0.0611,0.0559,true
+20240820-W-US_Open-Q1-Arianne_Hartono-Suzan_Lamens,W,Hard,2024 US Open Q1,-0.0462,0.125,Suzan Lamens,Arianne Hartono,0.0462,-0.125,
+20240821-W-US_Open-Q2-Arianne_Hartono-Rebecca_Marino,W,Hard,2024 US Open Q2,-0.082,0.05882,Rebecca Marino,Arianne Hartono,0.082,-0.05882,
+20240822-M-US_Open-Q3-Jesper_De_Jong-Li_Tu,M,Hard,2024 US Open Q3,-0.0082,-0.08671,Li Tu,Jesper De Jong,0.0082,0.08671,
+20240822-M-US_Open-Q3-Joao_Fonseca-Eliot_Spizzirri,M,Hard,2024 US Open Q3,0.0095,-0.04681,Joao Fonseca,Eliot Spizzirri,0.0095,-0.04681,
+20240822-W-US_Open-Q3-Arianne_Hartono-Ena_Shibahara,W,Hard,2024 US Open Q3,-0.0744,-0.07975,Ena Shibahara,Arianne Hartono,0.0744,0.07975,
+20240826-M-US_Open-R128-Ben_Shelton-Dominic_Thiem,M,Hard,2024 US Open R128,0.0699,0.23377,Ben Shelton,Dominic Thiem,0.0699,0.23377,true
+20240826-M-US_Open-R128-Brandon_Nakashima-Holger_Rune,M,Hard,2024 US Open R128,0.0412,0.21795,Brandon Nakashima,Holger Rune,0.0412,0.21795,true
+20240826-M-US_Open-R128-Casper_Ruud-Bu_Yunchaokete,M,Hard,2024 US Open R128,0.0836,0.21637,Casper Ruud,Bu Yunchaokete,0.0836,0.21637,true
+20240826-M-US_Open-R128-Gael_Monfils-Diego_Schwartzman,M,Hard,2024 US Open R128,-0.006,0.15254,Diego Schwartzman,Gael Monfils,0.006,-0.15254,false
+20240826-M-US_Open-R128-Giovanni_Mpetshi_Perricard-Tomas_Martin_Etcheverry,M,Hard,2024 US Open R128,0.0795,-0.20755,Giovanni Mpetshi Perricard,Tomas Martin Etcheverry,0.0795,-0.20755,false
+20240826-M-US_Open-R128-Kyrian_Jacquet-Grigor_Dimitrov,M,Hard,2024 US Open R128,0.0337,-0.15976,Kyrian Jacquet,Grigor Dimitrov,0.0337,-0.15976,false
+20240826-M-US_Open-R128-Lorenzo_Musetti-Reilly_Opelka,M,Hard,2024 US Open R128,-0.0263,0.07631,Reilly Opelka,Lorenzo Musetti,0.0263,-0.07631,false
+20240826-M-US_Open-R128-Pedro_Martinez-Maks_Kasnikowski,M,Hard,2024 US Open R128,0.0851,0.08176,Pedro Martinez,Maks Kasnikowski,0.0851,0.08176,true
+20240826-M-US_Open-R128-Taylor_Fritz-Camilo_Ugo_Carabelli,M,Hard,2024 US Open R128,-0.1212,0.2,Camilo Ugo Carabelli,Taylor Fritz,0.1212,-0.2,false
+20240826-W-US_Open-R128-Amanda_Anisimova-Qinwen_Zheng,W,Hard,2024 US Open R128,0.0142,-0.06818,Amanda Anisimova,Qinwen Zheng,0.0142,-0.06818,false
+20240826-W-US_Open-R128-Arantxa_Rus-Ana_Bogdan,W,Hard,2024 US Open R128,0.0711,0.05521,Arantxa Rus,Ana Bogdan,0.0711,0.05521,true
+20240826-W-US_Open-R128-Magda_Linette-Iva_Jovic,W,Hard,2024 US Open R128,0.0231,-0.09244,Magda Linette,Iva Jovic,0.0231,-0.09244,false
+20240826-W-US_Open-R128-Priscilla_Hon-Aryna_Sabalenka,W,Hard,2024 US Open R128,0.0465,-0.15044,Priscilla Hon,Aryna Sabalenka,0.0465,-0.15044,false
+20240826-W-US_Open-R128-Tatjana_Maria-Solana_Sierra,W,Hard,2024 US Open R128,-0.068,0.2233,Solana Sierra,Tatjana Maria,0.068,-0.2233,false
+20240826-W-US_Open-R128-Varvara_Gracheva-Coco_Gauff,W,Hard,2024 US Open R128,0.0705,-0.21569,Varvara Gracheva,Coco Gauff,0.0705,-0.21569,false
+20240827-M-US_Open-R128-Alex_De_Minaur-Marcos_Giron,M,Hard,2024 US Open R128,0.048,0.06137,Alex De Minaur,Marcos Giron,0.048,0.06137,true
+20240827-M-US_Open-R128-Hubert_Hurkacz-Timofey_Skatov,M,Hard,2024 US Open R128,0.0603,0.075,Hubert Hurkacz,Timofey Skatov,0.0603,0.075,true
+20240827-M-US_Open-R128-Jakub_Mensik-Felix_Auger_Aliassime,M,Hard,2024 US Open R128,0.002,0.12195,Jakub Mensik,Felix Auger Aliassime,0.002,0.12195,true
+20240827-M-US_Open-R128-Jannik_Sinner-Mackenzie_Mcdonald,M,Hard,2024 US Open R128,-0.0738,0.13542,Mackenzie Mcdonald,Jannik Sinner,0.0738,-0.13542,false
+20240827-M-US_Open-R128-Karen_Khachanov-Daniel_Evans,M,Hard,2024 US Open R128,0.0253,-0.02551,Karen Khachanov,Daniel Evans,0.0253,-0.02551,false
+20240827-M-US_Open-R128-Learner_Tien-Arthur_Fils,M,Hard,2024 US Open R128,-0.0063,-0.11521,Arthur Fils,Learner Tien,0.0063,0.11521,true
+20240827-M-US_Open-R128-Li_Tu-Carlos_Alcaraz,M,Hard,2024 US Open R128,0.0295,-0.18483,Li Tu,Carlos Alcaraz,0.0295,-0.18483,false
+20240827-M-US_Open-R128-Radu_Albot-Novak_Djokovic,M,Hard,2024 US Open R128,0.0064,-0.11364,Radu Albot,Novak Djokovic,0.0064,-0.11364,false
+20240827-M-US_Open-R128-Stan_Wawrinka-Mattia_Bellucci,M,Hard,2024 US Open R128,-0.0079,-0.10995,Mattia Bellucci,Stan Wawrinka,0.0079,0.10995,true
+20240827-M-US_Open-R128-Stefanos_Tsitsipas-Thanasi_Kokkinakis,M,Hard,2024 US Open R128,0.0474,-0.05747,Stefanos Tsitsipas,Thanasi Kokkinakis,0.0474,-0.05747,false
+20240827-M-US_Open-R128-Tristan_Schoolkate-Taro_Daniel,M,Hard,2024 US Open R128,0.0498,0.00952,Tristan Schoolkate,Taro Daniel,0.0498,0.00952,true
+20240827-W-US_Open-R128-Alexa_Noel-Sara_Sorribes_Tormo,W,Hard,2024 US Open R128,0.0173,-0.2233,Alexa Noel,Sara Sorribes Tormo,0.0173,-0.2233,false
+20240827-W-US_Open-R128-Caroline_Wozniacki-Nao_Hibino,W,Hard,2024 US Open R128,-0.12,0.39474,Nao Hibino,Caroline Wozniacki,0.12,-0.39474,false
+20240827-W-US_Open-R128-Danielle_Collins-Caroline_Dolehide,W,Hard,2024 US Open R128,-0.0854,0.03,Caroline Dolehide,Danielle Collins,0.0854,-0.03,true
+20240827-W-US_Open-R128-Elena_Rybakina-Destanee_Aiava,W,Hard,2024 US Open R128,-0.0834,0.09353,Destanee Aiava,Elena Rybakina,0.0834,-0.09353,false
+20240827-W-US_Open-R128-Emma_Raducanu-Sofia_Kenin,W,Hard,2024 US Open R128,0.0164,-0.06977,Emma Raducanu,Sofia Kenin,0.0164,-0.06977,false
+20240827-W-US_Open-R128-Jasmine_Paolini-Bianca_Andreescu,W,Hard,2024 US Open R128,-0.063,0.05778,Bianca Andreescu,Jasmine Paolini,0.063,-0.05778,false
+20240827-W-US_Open-R128-Jessica_Pegula-Shelby_Rogers,W,Hard,2024 US Open R128,-0.0473,0.08065,Shelby Rogers,Jessica Pegula,0.0473,-0.08065,false
+20240827-W-US_Open-R128-Naomi_Osaka-Jelena_Ostapenko,W,Hard,2024 US Open R128,0.0236,0.22,Naomi Osaka,Jelena Ostapenko,0.0236,0.22,true
+20240827-W-US_Open-R128-Shuai_Zhang-Ashlyn_Krueger,W,Hard,2024 US Open R128,-0.0395,0.00637,Ashlyn Krueger,Shuai Zhang,0.0395,-0.00637,true
+20240827-W-US_Open-R128-Taylah_Preston-Anastasia_Pavlyuchenkova,W,Hard,2024 US Open R128,-0.0732,-0.30233,Anastasia Pavlyuchenkova,Taylah Preston,0.0732,0.30233,true
+20240828-M-US_Open-R64-Lorenzo_Musetti-Miomir_Kecmanovic,M,Hard,2024 US Open R64,0.0485,-0.00645,Lorenzo Musetti,Miomir Kecmanovic,0.0485,-0.00645,true
+20240828-M-US_Open-R64-Novak_Djokovic-Laslo_Djere,M,Hard,2024 US Open R64,0.0166,0.11111,Novak Djokovic,Laslo Djere,0.0166,0.11111,true
+20240828-W-US_Open-R64-Aryna_Sabalenka-Lucia_Bronzetti,W,Hard,2024 US Open R64,0.1408,0.23596,Aryna Sabalenka,Lucia Bronzetti,0.1408,0.23596,true
+20240828-W-US_Open-R64-Erika_Andreeva-Qinwen_Zheng,W,Hard,2024 US Open R64,0.0114,-0.12941,Erika Andreeva,Qinwen Zheng,0.0114,-0.12941,false
+20240828-W-US_Open-R64-Iva_Jovic-Ekaterina_Alexandrova,W,Hard,2024 US Open R64,-0.003,-0.02752,Ekaterina Alexandrova,Iva Jovic,0.003,0.02752,true
+20240829-M-US_Open-R64-Adrian_Mannarino-David_Goffin,M,Hard,2024 US Open R64,-0.0553,-0.07904,David Goffin,Adrian Mannarino,0.0553,0.07904,true
+20240829-M-US_Open-R64-Alex_Michelsen-Jannik_Sinner,M,Hard,2024 US Open R64,0.0476,-0.23188,Alex Michelsen,Jannik Sinner,0.0476,-0.23188,false
+20240829-M-US_Open-R64-Botic_Van_De_Zandschulp-Carlos_Alcaraz,M,Hard,2024 US Open R64,0.0237,0.11515,Botic Van De Zandschulp,Carlos Alcaraz,0.0237,0.11515,true
+20240829-M-US_Open-R64-Fabian_Marozsan-Daniil_Medvedev,M,Hard,2024 US Open R64,0.0702,-0.05435,Fabian Marozsan,Daniil Medvedev,0.0702,-0.05435,false
+20240829-M-US_Open-R64-Gabriel_Diallo-Arthur_Fils,M,Hard,2024 US Open R64,-0.0024,0.06061,Arthur Fils,Gabriel Diallo,0.0024,-0.06061,false
+20240829-M-US_Open-R64-Hubert_Hurkacz-Jordan_Thompson,M,Hard,2024 US Open R64,0.0057,-0.10769,Hubert Hurkacz,Jordan Thompson,0.0057,-0.10769,false
+20240829-M-US_Open-R64-Otto_Virtanen-Alex_De_Minaur,M,Hard,2024 US Open R64,-0.0455,-0.14851,Alex De Minaur,Otto Virtanen,0.0455,0.14851,true
+20240829-M-US_Open-R64-Taylor_Fritz-Matteo_Berrettini,M,Hard,2024 US Open R64,-0.0534,0.24691,Matteo Berrettini,Taylor Fritz,0.0534,-0.24691,false
+20240829-W-US_Open-R64-Ashlyn_Krueger-Mirra_Andreeva,W,Hard,2024 US Open R64,-0.007,0.20833,Mirra Andreeva,Ashlyn Krueger,0.007,-0.20833,false
+20240829-W-US_Open-R64-Caroline_Wozniacki-Renata_Zarazua,W,Hard,2024 US Open R64,0.0178,0.13115,Caroline Wozniacki,Renata Zarazua,0.0178,0.13115,true
+20240829-W-US_Open-R64-Iga_Swiatek-Ena_Shibahara,W,Hard,2024 US Open R64,-0.1743,0.34831,Ena Shibahara,Iga Swiatek,0.1743,-0.34831,false
+20240829-W-US_Open-R64-Naomi_Osaka-Karolina_Muchova,W,Hard,2024 US Open R64,-0.223,-0.07463,Karolina Muchova,Naomi Osaka,0.223,0.07463,true
+20240829-W-US_Open-R64-Sofia_Kenin-Jessica_Pegula,W,Hard,2024 US Open R64,-0.0972,-0.07914,Jessica Pegula,Sofia Kenin,0.0972,0.07914,true
+20240830-M-US_Open-R32-Andrey_Rublev-Jiri_Lehecka,M,Hard,2024 US Open R32,-0.08,0.11224,Jiri Lehecka,Andrey Rublev,0.08,-0.11224,false
+20240830-M-US_Open-R32-Ben_Shelton-Frances_Tiafoe,M,Hard,2024 US Open R32,0.0521,-0.04532,Ben Shelton,Frances Tiafoe,0.0521,-0.04532,false
+20240830-M-US_Open-R32-Grigor_Dimitrov-Tallon_Griekspoor,M,Hard,2024 US Open R32,0.056,0.18571,Grigor Dimitrov,Tallon Griekspoor,0.056,0.18571,true
+20240830-M-US_Open-R32-Novak_Djokovic-Alexei_Popyrin,M,Hard,2024 US Open R32,-0.0662,-0.01167,Alexei Popyrin,Novak Djokovic,0.0662,0.01167,true
+20240830-W-US_Open-R32-Elina_Svitolina-Coco_Gauff,W,Hard,2024 US Open R32,-0.0136,-0.04,Coco Gauff,Elina Svitolina,0.0136,0.04,true
+20240830-W-US_Open-R32-Jule_Niemeier-Qinwen_Zheng,W,Hard,2024 US Open R32,-0.0134,-0.23913,Qinwen Zheng,Jule Niemeier,0.0134,0.23913,true
+20240831-M-US_Open-R32-David_Goffin-Tomas_Machac,M,Hard,2024 US Open R32,0.0241,-0.20588,David Goffin,Tomas Machac,0.0241,-0.20588,false
+20240831-M-US_Open-R32-Jack_Draper-Botic_Van_De_Zandschulp,M,Hard,2024 US Open R32,-0.0179,0.125,Botic Van De Zandschulp,Jack Draper,0.0179,-0.125,false
+20240831-M-US_Open-R32-Jannik_Sinner-Christopher_Oconnell,M,Hard,2024 US Open R32,-0.0068,0.2349,Christopher Oconnell,Jannik Sinner,0.0068,-0.2349,false
+20240831-W-US_Open-R32-Anastasia_Pavlyuchenkova-Iga_Swiatek,W,Hard,2024 US Open R32,0.1136,-0.17431,Anastasia Pavlyuchenkova,Iga Swiatek,0.1136,-0.17431,false
+20240831-W-US_Open-R32-Anastasia_Potapova-Karolina_Muchova,W,Hard,2024 US Open R32,-0.0608,-0.20755,Karolina Muchova,Anastasia Potapova,0.0608,0.20755,true
+20240831-W-US_Open-R32-Aryna_Sabalenka-Ekaterina_Alexandrova,W,Hard,2024 US Open R32,-0.0231,0.10345,Ekaterina Alexandrova,Aryna Sabalenka,0.0231,-0.10345,false
+20240831-W-US_Open-R32-Ashlyn_Krueger-Liudmila_Samsonova,W,Hard,2024 US Open R32,0.0005,-0.31818,Ashlyn Krueger,Liudmila Samsonova,0.0005,-0.31818,false
+20240831-W-US_Open-R32-Caroline_Wozniacki-Jessika_Ponchet,W,Hard,2024 US Open R32,-0.0863,0.18868,Jessika Ponchet,Caroline Wozniacki,0.0863,-0.18868,false
+20240831-W-US_Open-R32-Jasmine_Paolini-Yulia_Putintseva,W,Hard,2024 US Open R32,-0.0449,0.1194,Yulia Putintseva,Jasmine Paolini,0.0449,-0.1194,false
+20240831-W-US_Open-R32-Jessica_Bouzas_Maneiro-Jessica_Pegula,W,Hard,2024 US Open R32,-0.0756,-0.22936,Jessica Pegula,Jessica Bouzas Maneiro,0.0756,0.22936,true
+20240901-M-US_Open-R16-Casper_Ruud-Taylor_Fritz,M,Hard,2024 US Open R16,0.1009,-0.05069,Casper Ruud,Taylor Fritz,0.1009,-0.05069,false
+20240901-M-US_Open-R16-Grigor_Dimitrov-Andrey_Rublev,M,Hard,2024 US Open R16,0.0548,0.00658,Grigor Dimitrov,Andrey Rublev,0.0548,0.00658,true
+20240901-M-US_Open-R32-Daniil_Medvedev-Flavio_Cobolli,M,Hard,2024 US Open R32,-0.0752,0.14917,Flavio Cobolli,Daniil Medvedev,0.0752,-0.14917,false
+20240901-W-US_Open-R16-Elise_Mertens-Aryna_Sabalenka,W,Hard,2024 US Open R16,0.0526,-0.13178,Elise Mertens,Aryna Sabalenka,0.0526,-0.13178,false
+20240901-W-US_Open-R16-Paula_Badosa-Yafan_Wang,W,Hard,2024 US Open R16,-0.0442,0.15517,Yafan Wang,Paula Badosa,0.0442,-0.15517,false
+20240901-W-US_Open-R16-Qinwen_Zheng-Donna_Vekic,W,Hard,2024 US Open R16,0.0246,0.03382,Qinwen Zheng,Donna Vekic,0.0246,0.03382,true
+20240902-M-US_Open-R16-Jannik_Sinner-Tommy_Paul,M,Hard,2024 US Open R16,-0.0886,0.11005,Tommy Paul,Jannik Sinner,0.0886,-0.11005,false
+20240902-M-US_Open-R16-Nuno_Borges-Daniil_Medvedev,M,Hard,2024 US Open R16,0.1309,-0.24691,Nuno Borges,Daniil Medvedev,0.1309,-0.24691,false
+20240902-W-US_Open-R16-Diana_Shnaider-Jessica_Pegula,W,Hard,2024 US Open R16,-0.0118,-0.08824,Jessica Pegula,Diana Shnaider,0.0118,0.08824,true
+20240902-W-US_Open-R16-Karolina_Muchova-Jasmine_Paolini,W,Hard,2024 US Open R16,0.0784,0.19588,Karolina Muchova,Jasmine Paolini,0.0784,0.19588,true
+20240903-M-US_Open-QF-Grigor_Dimitrov-Frances_Tiafoe,M,Hard,2024 US Open QF,0.0528,-0.09705,Grigor Dimitrov,Frances Tiafoe,0.0528,-0.09705,false
+20240903-W-US_Open-QF-Aryna_Sabalenka-Qinwen_Zheng,W,Hard,2024 US Open QF,-0.0298,0.18812,Qinwen Zheng,Aryna Sabalenka,0.0298,-0.18812,false
+20240904-M-US_Open-QF-Daniil_Medvedev-Jannik_Sinner,M,Hard,2024 US Open QF,-0.056,-0.1165,Jannik Sinner,Daniil Medvedev,0.056,0.1165,true
+20240904-W-US_Open-QF-Iga_Swiatek-Jessica_Pegula,W,Hard,2024 US Open QF,-0.0057,-0.14035,Jessica Pegula,Iga Swiatek,0.0057,0.14035,true
+20240905-W-US_Open-SF-Aryna_Sabalenka-Emma_Navarro,W,Hard,2024 US Open SF,-0.0008,0.09091,Emma Navarro,Aryna Sabalenka,0.0008,-0.09091,false
+20240905-W-US_Open-SF-Karolina_Muchova-Jessica_Pegula,W,Hard,2024 US Open SF,0.1207,0.0,Karolina Muchova,Jessica Pegula,0.1207,0.0,false
+20240906-M-US_Open-SF-Jack_Draper-Jannik_Sinner,M,Hard,2024 US Open SF,0.0762,-0.13656,Jack Draper,Jannik Sinner,0.0762,-0.13656,false
+20240906-M-US_Open-SF-Taylor_Fritz-Frances_Tiafoe,M,Hard,2024 US Open SF,-0.0481,0.0687,Frances Tiafoe,Taylor Fritz,0.0481,-0.0687,false
+20240907-W-US_Open-F-Aryna_Sabalenka-Jessica_Pegula,W,Hard,2024 US Open F,0.0209,0.05389,Aryna Sabalenka,Jessica Pegula,0.0209,0.05389,true
+20240908-M-US_Open-F-Taylor_Fritz-Jannik_Sinner,M,Hard,2024 US Open F,-0.0335,-0.09195,Jannik Sinner,Taylor Fritz,0.0335,0.09195,true
+20241103-W-Riyadh_Finals-RR-Coco_Gauff-Jessica_Pegula,W,Hard,2024 Riyadh Finals RR,-0.0231,0.11504,Jessica Pegula,Coco Gauff,0.0231,-0.11504,false
+20241104-W-Riyadh_Finals-RR-Aryna_Sabalenka-Jasmine_Paolini,W,Hard,2024 Riyadh Finals RR,0.0077,0.1145,Aryna Sabalenka,Jasmine Paolini,0.0077,0.1145,true
+20241106-W-Riyadh_Finals-RR-Jasmine_Paolini-Qinwen_Zheng,W,Hard,2024 Riyadh Finals RR,-0.02,-0.22917,Qinwen Zheng,Jasmine Paolini,0.02,0.22917,true
+20241110-M-Tour_Finals-RR-Jannik_Sinner-Alex_De_Minaur,M,Hard,2024 Tour Finals RR,0.0217,0.21154,Jannik Sinner,Alex De Minaur,0.0217,0.21154,true
+20241110-M-Tour_Finals-RR-Taylor_Fritz-Daniil_Medvedev,M,Hard,2024 Tour Finals RR,-0.0486,0.1453,Daniil Medvedev,Taylor Fritz,0.0486,-0.1453,false
+20241111-M-Tour_Finals-RR-Andrey_Rublev-Alexander_Zverev,M,Hard,2024 Tour Finals RR,0.0394,-0.11111,Andrey Rublev,Alexander Zverev,0.0394,-0.11111,false
+20241111-M-Tour_Finals-RR-Casper_Ruud-Carlos_Alcaraz,M,Hard,2024 Tour Finals RR,0.078,0.13559,Casper Ruud,Carlos Alcaraz,0.078,0.13559,true
+20241112-M-Tour_Finals-RR-Alex_De_Minaur-Daniil_Medvedev,M,Hard,2024 Tour Finals RR,0.0611,-0.15596,Alex De Minaur,Daniil Medvedev,0.0611,-0.15596,false
+20241112-M-Tour_Finals-RR-Jannik_Sinner-Taylor_Fritz,M,Hard,2024 Tour Finals RR,-0.017,0.07692,Taylor Fritz,Jannik Sinner,0.017,-0.07692,false
+20241113-M-Tour_Finals-RR-Casper_Ruud-Alexander_Zverev,M,Hard,2024 Tour Finals RR,0.0337,-0.12821,Casper Ruud,Alexander Zverev,0.0337,-0.12821,false
+20241114-M-Tour_Finals-RR-Jannik_Sinner-Daniil_Medvedev,M,Hard,2024 Tour Finals RR,0.0979,0.14851,Jannik Sinner,Daniil Medvedev,0.0979,0.14851,true
+20241116-M-Tour_Finals-SF-Jannik_Sinner-Casper_Ruud,M,Hard,2024 Tour Finals SF,-0.0358,0.29412,Casper Ruud,Jannik Sinner,0.0358,-0.29412,false
+20241116-M-Tour_Finals-SF-Taylor_Fritz-Alexander_Zverev,M,Hard,2024 Tour Finals SF,-0.0118,0.0,Alexander Zverev,Taylor Fritz,0.0118,-0.0,false
+20241117-M-Tour_Finals-F-Taylor_Fritz-Jannik_Sinner,M,Hard,2024 Tour Finals F,-0.007,-0.07692,Jannik Sinner,Taylor Fritz,0.007,0.07692,true
+20250106-M-Australian_Open-Q1-Elmer_Moller-Lukas_Neumayer,M,Hard,2025 Australian Open Q1,-0.0728,-0.03478,Lukas Neumayer,Elmer Moller,0.0728,0.03478,
+20250106-W-Australian_Open-Q1-Lucija_Ciric_Bagaric-Solana_Sierra,W,Hard,2025 Australian Open Q1,0.0308,0.06173,Lucija Ciric Bagaric,Solana Sierra,0.0308,0.06173,
+20250107-M-Australian_Open-Q1-Dominik_Koepfer-Ignacio_Buse,M,Hard,2025 Australian Open Q1,-0.0277,0.00503,Ignacio Buse,Dominik Koepfer,0.0277,-0.00503,
+20250111-W-Australian_Open-R128-Marie_Bouzkova-Mirra_Andreeva,W,Hard,2025 Australian Open R128,-0.0418,-0.16393,Mirra Andreeva,Marie Bouzkova,0.0418,0.16393,true
+20250112-M-Australian_Open-R128-Casper_Ruud-Jaume_Munar,M,Hard,2025 Australian Open R128,0.0032,0.02682,Casper Ruud,Jaume Munar,0.0032,0.02682,true
+20250112-M-Australian_Open-R128-Kei_Nishikori-Thiago_Monteiro,M,Hard,2025 Australian Open R128,0.0539,0.04854,Kei Nishikori,Thiago Monteiro,0.0539,0.04854,true
+20250112-M-Australian_Open-R128-Otto_Virtanen-Arthur_Fils,M,Hard,2025 Australian Open R128,-0.031,-0.05344,Arthur Fils,Otto Virtanen,0.031,0.05344,true
+20250112-W-Australian_Open-R128-Suzan_Lamens-Veronika_Erjavec,W,Hard,2025 Australian Open R128,-0.087,0.08671,Veronika Erjavec,Suzan Lamens,0.087,-0.08671,false
+20250113-M-Australian_Open-R128-Alex_Michelsen-Stefanos_Tsitsipas,M,Hard,2025 Australian Open R128,0.0072,0.01667,Alex Michelsen,Stefanos Tsitsipas,0.0072,0.01667,true
+20250113-M-Australian_Open-R128-Alexander_Shevchenko-Carlos_Alcaraz,M,Hard,2025 Australian Open R128,0.0102,-0.2,Alexander Shevchenko,Carlos Alcaraz,0.0102,-0.2,false
+20250113-M-Australian_Open-R128-Brandon_Nakashima-Ben_Shelton,M,Hard,2025 Australian Open R128,-0.029,-0.03571,Ben Shelton,Brandon Nakashima,0.029,0.03571,true
+20250113-M-Australian_Open-R128-Christopher_Oconnell-Tommy_Paul,M,Hard,2025 Australian Open R128,-0.0249,-0.07034,Tommy Paul,Christopher Oconnell,0.0249,0.07034,true
+20250113-M-Australian_Open-R128-Jannik_Sinner-Nicolas_Jarry,M,Hard,2025 Australian Open R128,-0.0558,0.11558,Nicolas Jarry,Jannik Sinner,0.0558,-0.11558,false
+20250113-M-Australian_Open-R128-Novak_Djokovic-Nishesh_Basavareddy,M,Hard,2025 Australian Open R128,0.0515,0.09787,Novak Djokovic,Nishesh Basavareddy,0.0515,0.09787,true
+20250113-W-Australian_Open-R128-Coco_Gauff-Sofia_Kenin,W,Hard,2025 Australian Open R128,-0.0256,0.1194,Sofia Kenin,Coco Gauff,0.0256,-0.1194,false
+20250113-W-Australian_Open-R128-Iga_Swiatek-Katerina_Siniakova,W,Hard,2025 Australian Open R128,-0.0197,0.16071,Katerina Siniakova,Iga Swiatek,0.0197,-0.16071,false
+20250113-W-Australian_Open-R128-Marta_Kostyuk-Nao_Hibino,W,Hard,2025 Australian Open R128,0.0152,0.08,Marta Kostyuk,Nao Hibino,0.0152,0.08,true
+20250113-W-Australian_Open-R128-Maya_Joint-Jessica_Pegula,W,Hard,2025 Australian Open R128,-0.0647,-0.23711,Jessica Pegula,Maya Joint,0.0647,0.23711,true
+20250113-W-Australian_Open-R128-Viktoriya_Tomova-Daria_Kasatkina,W,Hard,2025 Australian Open R128,0.0206,-0.24,Viktoriya Tomova,Daria Kasatkina,0.0206,-0.24,false
+20250114-M-Australian_Open-R128-Adrian_Mannarino-Karen_Khachanov,M,Hard,2025 Australian Open R128,-0.0887,-0.15508,Karen Khachanov,Adrian Mannarino,0.0887,0.15508,true
+20250114-M-Australian_Open-R128-Alex_De_Minaur-Botic_Van_De_Zandschulp,M,Hard,2025 Australian Open R128,-0.0163,0.14754,Botic Van De Zandschulp,Alex De Minaur,0.0163,-0.14754,false
+20250114-M-Australian_Open-R128-Andrey_Rublev-Joao_Fonseca,M,Hard,2025 Australian Open R128,-0.0222,-0.08444,Joao Fonseca,Andrey Rublev,0.0222,0.08444,true
+20250114-M-Australian_Open-R128-Giovanni_Mpetshi_Perricard-Gael_Monfils,M,Hard,2025 Australian Open R128,0.0881,-0.03099,Giovanni Mpetshi Perricard,Gael Monfils,0.0881,-0.03099,false
+20250114-M-Australian_Open-R128-Hubert_Hurkacz-Tallon_Griekspoor,M,Hard,2025 Australian Open R128,-0.0212,0.08374,Tallon Griekspoor,Hubert Hurkacz,0.0212,-0.08374,false
+20250114-M-Australian_Open-R128-Kasidit_Samrej-Daniil_Medvedev,M,Hard,2025 Australian Open R128,0.1086,-0.14286,Kasidit Samrej,Daniil Medvedev,0.1086,-0.14286,false
+20250114-M-Australian_Open-R128-Matteo_Arnaldi-Lorenzo_Musetti,M,Hard,2025 Australian Open R128,0.0135,-0.02424,Matteo Arnaldi,Lorenzo Musetti,0.0135,-0.02424,false
+20250114-M-Australian_Open-R128-Stan_Wawrinka-Lorenzo_Sonego,M,Hard,2025 Australian Open R128,-0.1005,-0.04098,Lorenzo Sonego,Stan Wawrinka,0.1005,0.04098,true
+20250114-M-Australian_Open-R128-Taylor_Fritz-Jenson_Brooksby,M,Hard,2025 Australian Open R128,-0.0646,0.26667,Jenson Brooksby,Taylor Fritz,0.0646,-0.26667,false
+20250114-W-Australian_Open-R128-Elena_Rybakina-Emerson_Jones,W,Hard,2025 Australian Open R128,-0.0473,0.31111,Emerson Jones,Elena Rybakina,0.0473,-0.31111,false
+20250114-W-Australian_Open-R128-Emma_Raducanu-Ekaterina_Alexandrova,W,Hard,2025 Australian Open R128,-0.019,0.03297,Ekaterina Alexandrova,Emma Raducanu,0.019,-0.03297,false
+20250114-W-Australian_Open-R128-Eva_Lys-Kimberly_Birrell,W,Hard,2025 Australian Open R128,0.0292,0.21277,Eva Lys,Kimberly Birrell,0.0292,0.21277,true
+20250114-W-Australian_Open-R128-Olivia_Gadecki-Veronika_Kudermetova,W,Hard,2025 Australian Open R128,0.0205,-0.35897,Olivia Gadecki,Veronika Kudermetova,0.0205,-0.35897,false
+20250114-W-Australian_Open-R64-Liudmila_Samsonova-Olga_Danilovic,W,Hard,2025 Australian Open R64,-0.0437,-0.24731,Olga Danilovic,Liudmila Samsonova,0.0437,0.24731,true
+20250115-M-Australian_Open-R64-Alexander_Zverev-Pedro_Martinez,M,Hard,2025 Australian Open R64,-0.0697,0.26389,Pedro Martinez,Alexander Zverev,0.0697,-0.26389,false
+20250115-M-Australian_Open-R64-Carlos_Alcaraz-Yoshihito_Nishioka,M,Hard,2025 Australian Open R64,0.0188,0.32231,Carlos Alcaraz,Yoshihito Nishioka,0.0188,0.32231,true
+20250115-M-Australian_Open-R64-Casper_Ruud-Jakub_Mensik,M,Hard,2025 Australian Open R64,0.0264,-0.10044,Casper Ruud,Jakub Mensik,0.0264,-0.10044,false
+20250115-M-Australian_Open-R64-Kei_Nishikori-Tommy_Paul,M,Hard,2025 Australian Open R64,0.0337,-0.16738,Kei Nishikori,Tommy Paul,0.0337,-0.16738,false
+20250115-M-Australian_Open-R64-Ugo_Humbert-Hady_Habib,M,Hard,2025 Australian Open R64,-0.1047,0.14634,Hady Habib,Ugo Humbert,0.1047,-0.14634,false
+20250115-W-Australian_Open-R64-Amanda_Anisimova-Emma_Raducanu,W,Hard,2025 Australian Open R64,0.0746,-0.06579,Amanda Anisimova,Emma Raducanu,0.0746,-0.06579,false
+20250115-W-Australian_Open-R64-Coco_Gauff-Jodie_Burrage,W,Hard,2025 Australian Open R64,-0.0309,0.11111,Jodie Burrage,Coco Gauff,0.0309,-0.11111,false
+20250115-W-Australian_Open-R64-Paula_Badosa-Talia_Gibson,W,Hard,2025 Australian Open R64,0.0182,0.41667,Paula Badosa,Talia Gibson,0.0182,0.41667,true
+20250116-M-Australian_Open-Q3-Mark_Lajal-Jaime_Faria,M,Hard,2025 Australian Open Q3,0.009,0.01111,Mark Lajal,Jaime Faria,0.009,0.01111,
+20250116-M-Australian_Open-R64-Gael_Monfils-Daniel_Altmaier,M,Hard,2025 Australian Open R64,-0.0798,0.10101,Daniel Altmaier,Gael Monfils,0.0798,-0.10101,false
+20250116-M-Australian_Open-R64-Hubert_Hurkacz-Miomir_Kecmanovic,M,Hard,2025 Australian Open R64,-0.0324,-0.10843,Miomir Kecmanovic,Hubert Hurkacz,0.0324,0.10843,true
+20250116-M-Australian_Open-R64-Learner_Tien-Daniil_Medvedev,M,Hard,2025 Australian Open R64,0.081,-0.01622,Learner Tien,Daniil Medvedev,0.081,-0.01622,true
+20250116-M-Australian_Open-R64-Lorenzo_Sonego-Joao_Fonseca,M,Hard,2025 Australian Open R64,0.0402,0.07692,Lorenzo Sonego,Joao Fonseca,0.0402,0.07692,true
+20250116-M-Australian_Open-R64-Taylor_Fritz-Cristian_Garin,M,Hard,2025 Australian Open R64,0.0264,0.29508,Taylor Fritz,Cristian Garin,0.0264,0.29508,true
+20250116-M-Australian_Open-R64-Tristan_Schoolkate-Jannik_Sinner,M,Hard,2025 Australian Open R64,0.1354,-0.08403,Tristan Schoolkate,Jannik Sinner,0.1354,-0.08403,false
+20250116-W-Australian_Open-R32-Aryna_Sabalenka-Clara_Tauson,W,Hard,2025 Australian Open R32,0.0172,0.04972,Aryna Sabalenka,Clara Tauson,0.0172,0.04972,true
+20250116-W-Australian_Open-R64-Daria_Kasatkina-Yafan_Wang,W,Hard,2025 Australian Open R64,-0.033,0.23077,Yafan Wang,Daria Kasatkina,0.033,-0.23077,false
+20250116-W-Australian_Open-R64-Elena_Rybakina-Iva_Jovic,W,Hard,2025 Australian Open R64,-0.0094,0.20661,Iva Jovic,Elena Rybakina,0.0094,-0.20661,false
+20250116-W-Australian_Open-R64-Iga_Swiatek-Rebecca_Sramkova,W,Hard,2025 Australian Open R64,-0.007,0.30667,Rebecca Sramkova,Iga Swiatek,0.007,-0.30667,false
+20250117-M-Australian_Open-R32-Corentin_Moutet-Learner_Tien,M,Hard,2025 Australian Open R32,0.0547,-0.08411,Corentin Moutet,Learner Tien,0.0547,-0.08411,false
+20250117-M-Australian_Open-R32-Novak_Djokovic-Tomas_Machac,M,Hard,2025 Australian Open R32,0.0228,0.15663,Novak Djokovic,Tomas Machac,0.0228,0.15663,true
+20250117-M-Australian_Open-R32-Nuno_Borges-Carlos_Alcaraz,M,Hard,2025 Australian Open R32,-0.0037,-0.08943,Carlos Alcaraz,Nuno Borges,0.0037,0.08943,true
+20250117-W-Australian_Open-R32-Diana_Shnaider-Donna_Vekic,W,Hard,2025 Australian Open R32,0.0517,-0.02929,Diana Shnaider,Donna Vekic,0.0517,-0.02929,false
+20250117-W-Australian_Open-R32-Leylah_Fernandez-Coco_Gauff,W,Hard,2025 Australian Open R32,0.0555,-0.18447,Leylah Fernandez,Coco Gauff,0.0555,-0.18447,false
+20250117-W-Australian_Open-R32-Mirra_Andreeva-Magdalena_Frech,W,Hard,2025 Australian Open R32,0.0346,0.06494,Mirra Andreeva,Magdalena Frech,0.0346,0.06494,true
+20250117-W-Australian_Open-R32-Paula_Badosa-Marta_Kostyuk,W,Hard,2025 Australian Open R32,-0.0238,0.05023,Marta Kostyuk,Paula Badosa,0.0238,-0.05023,false
+20250118-M-Australian_Open-R32-Alex_Michelsen-Karen_Khachanov,M,Hard,2025 Australian Open R32,0.0058,0.06593,Alex Michelsen,Karen Khachanov,0.0058,0.06593,true
+20250118-M-Australian_Open-R32-Ben_Shelton-Lorenzo_Musetti,M,Hard,2025 Australian Open R32,-0.0073,0.02979,Lorenzo Musetti,Ben Shelton,0.0073,-0.02979,false
+20250118-M-Australian_Open-R32-Jannik_Sinner-Marcos_Giron,M,Hard,2025 Australian Open R32,0.0111,0.14815,Jannik Sinner,Marcos Giron,0.0111,0.14815,true
+20250118-M-Australian_Open-R32-Miomir_Kecmanovic-Holger_Rune,M,Hard,2025 Australian Open R32,0.0074,-0.0228,Miomir Kecmanovic,Holger Rune,0.0074,-0.0228,false
+20250118-M-Australian_Open-R32-Taylor_Fritz-Gael_Monfils,M,Hard,2025 Australian Open R32,-0.0542,-0.05976,Gael Monfils,Taylor Fritz,0.0542,0.05976,true
+20250118-W-Australian_Open-R16-Paula_Badosa-Olga_Danilovic,W,Hard,2025 Australian Open R16,-0.0315,0.15044,Olga Danilovic,Paula Badosa,0.0315,-0.15044,false
+20250118-W-Australian_Open-R32-Danielle_Collins-Madison_Keys,W,Hard,2025 Australian Open R32,-0.0763,-0.06667,Madison Keys,Danielle Collins,0.0763,0.06667,true
+20250118-W-Australian_Open-R32-Eva_Lys-Jaqueline_Cristian,W,Hard,2025 Australian Open R32,-0.0411,0.10112,Jaqueline Cristian,Eva Lys,0.0411,-0.10112,false
+20250118-W-Australian_Open-R32-Iga_Swiatek-Emma_Raducanu,W,Hard,2025 Australian Open R32,-0.0362,0.34091,Emma Raducanu,Iga Swiatek,0.0362,-0.34091,false
+20250119-M-Australian_Open-R16-Novak_Djokovic-Jiri_Lehecka,M,Hard,2025 Australian Open R16,-0.0587,0.09091,Jiri Lehecka,Novak Djokovic,0.0587,-0.09091,false
+20250119-M-Australian_Open-R16-Ugo_Humbert-Alexander_Zverev,M,Hard,2025 Australian Open R16,0.0263,-0.14286,Ugo Humbert,Alexander Zverev,0.0263,-0.14286,false
+20250119-W-Australian_Open-R16-Coco_Gauff-Belinda_Bencic,W,Hard,2025 Australian Open R16,-0.0059,0.12432,Belinda Bencic,Coco Gauff,0.0059,-0.12432,false
+20250120-M-Australian_Open-R16-Ben_Shelton-Gael_Monfils,M,Hard,2025 Australian Open R16,0.0321,0.04098,Ben Shelton,Gael Monfils,0.0321,0.04098,true
+20250120-M-Australian_Open-R16-Jannik_Sinner-Holger_Rune,M,Hard,2025 Australian Open R16,-0.0429,0.11628,Holger Rune,Jannik Sinner,0.0429,-0.11628,false
+20250120-W-Australian_Open-R16-Iga_Swiatek-Eva_Lys,W,Hard,2025 Australian Open R16,0.0078,0.37209,Iga Swiatek,Eva Lys,0.0078,0.37209,true
+20250121-M-Australian_Open-QF-Alexander_Zverev-Tommy_Paul,M,Hard,2025 Australian Open QF,-0.065,0.0757,Tommy Paul,Alexander Zverev,0.065,-0.0757,false
+20250121-M-Australian_Open-QF-Novak_Djokovic-Carlos_Alcaraz,M,Hard,2025 Australian Open QF,-0.0394,0.03448,Carlos Alcaraz,Novak Djokovic,0.0394,-0.03448,false
+20250122-M-Australian_Open-QF-Jannik_Sinner-Alex_De_Minaur,M,Hard,2025 Australian Open QF,-0.0271,0.25547,Alex De Minaur,Jannik Sinner,0.0271,-0.25547,false
+20250122-M-Australian_Open-QF-Lorenzo_Sonego-Ben_Shelton,M,Hard,2025 Australian Open QF,0.0498,-0.04082,Lorenzo Sonego,Ben Shelton,0.0498,-0.04082,false
+20250122-W-Australian_Open-QF-Elina_Svitolina-Madison_Keys,W,Hard,2025 Australian Open QF,-0.1277,-0.00559,Madison Keys,Elina Svitolina,0.1277,0.00559,true
+20250122-W-Australian_Open-QF-Emma_Navarro-Iga_Swiatek,W,Hard,2025 Australian Open QF,0.0437,-0.19643,Emma Navarro,Iga Swiatek,0.0437,-0.19643,false
+20250123-W-Australian_Open-SF-Iga_Swiatek-Madison_Keys,W,Hard,2025 Australian Open SF,-0.0046,-0.05213,Madison Keys,Iga Swiatek,0.0046,0.05213,true
+20250124-M-Australian_Open-SF-Jannik_Sinner-Ben_Shelton,M,Hard,2025 Australian Open SF,-0.0729,0.1401,Ben Shelton,Jannik Sinner,0.0729,-0.1401,false
+20250124-M-Australian_Open-SF-Novak_Djokovic-Alexander_Zverev,M,Hard,2025 Australian Open SF,0.0991,-0.06522,Novak Djokovic,Alexander Zverev,0.0991,-0.06522,false
+20250126-M-Australian_Open-F-Jannik_Sinner-Alexander_Zverev,M,Hard,2025 Australian Open F,-0.05,0.12632,Alexander Zverev,Jannik Sinner,0.05,-0.12632,false
+20250519-W-Roland_Garros-Q1-Xinxin_Yao-Bianca_Andreescu,W,Clay,2025 Roland Garros Q1,-0.1271,-0.43662,Bianca Andreescu,Xinxin Yao,0.1271,0.43662,
+20250520-W-Roland_Garros-Q1-Linda_Fruhvirtova-Linda_Klimovicova,W,Clay,2025 Roland Garros Q1,0.104,-0.08271,Linda Fruhvirtova,Linda Klimovicova,0.104,-0.08271,
+20250521-W-Roland_Garros-Q2-Nao_Hibino-Bianca_Andreescu,W,Clay,2025 Roland Garros Q2,-0.0224,-0.01523,Bianca Andreescu,Nao Hibino,0.0224,0.01523,
+20250523-M-Roland_Garros-Q3-Maximilian_Marterer-Federico_Arnaboldi,M,Clay,2025 Roland Garros Q3,-0.1448,0.16364,Federico Arnaboldi,Maximilian Marterer,0.1448,-0.16364,
+20250523-W-Roland_Garros-Q3-Xiyu_Wang-Solana_Sierra,W,Clay,2025 Roland Garros Q3,-0.0016,-0.12069,Solana Sierra,Xiyu Wang,0.0016,0.12069,
+20250525-M-Roland_Garros-R128-Ben_Shelton-Lorenzo_Sonego,M,Clay,2025 Roland Garros R128,-0.0056,0.06464,Lorenzo Sonego,Ben Shelton,0.0056,-0.06464,false
+20250525-M-Roland_Garros-R128-Brandon_Nakashima-Mariano_Navone,M,Clay,2025 Roland Garros R128,0.0251,-0.09924,Brandon Nakashima,Mariano Navone,0.0251,-0.09924,false
+20250525-M-Roland_Garros-R128-Giovanni_Mpetshi_Perricard-Zizou_Bergs,M,Clay,2025 Roland Garros R128,0.0588,0.02642,Giovanni Mpetshi Perricard,Zizou Bergs,0.0588,0.02642,true
+20250525-M-Roland_Garros-R128-Kyrian_Jacquet-Nuno_Borges,M,Clay,2025 Roland Garros R128,0.099,-0.0289,Kyrian Jacquet,Nuno Borges,0.099,-0.0289,false
+20250525-M-Roland_Garros-R128-Tommy_Paul-Elmer_Moller,M,Clay,2025 Roland Garros R128,0.017,0.09312,Tommy Paul,Elmer Moller,0.017,0.09312,true
+20250525-M-Roland_Garros-R128-Valentin_Royer-Daniel_Elahi_Galan,M,Clay,2025 Roland Garros R128,-0.0358,-0.00282,Daniel Elahi Galan,Valentin Royer,0.0358,0.00282,true
+20250525-M-Roland_Garros-R128-Yannick_Hanfmann-Lorenzo_Musetti,M,Clay,2025 Roland Garros R128,-0.0557,-0.19527,Lorenzo Musetti,Yannick Hanfmann,0.0557,0.19527,true
+20250526-M-Roland_Garros-R128-Alejandro_Tabilo-Arthur_Cazaux,M,Clay,2025 Roland Garros R128,-0.0137,0.0219,Arthur Cazaux,Alejandro Tabilo,0.0137,-0.0219,false
+20250526-M-Roland_Garros-R128-Arthur_Fils-Nicolas_Jarry,M,Clay,2025 Roland Garros R128,-0.0311,0.09408,Nicolas Jarry,Arthur Fils,0.0311,-0.09408,false
+20250526-M-Roland_Garros-R128-Carlos_Alcaraz-Giulio_Zeppieri,M,Clay,2025 Roland Garros R128,-0.0453,0.1462,Giulio Zeppieri,Carlos Alcaraz,0.0453,-0.1462,false
+20250526-M-Roland_Garros-R128-Casper_Ruud-Albert_Ramos,M,Clay,2025 Roland Garros R128,0.0374,0.10588,Casper Ruud,Albert Ramos,0.0374,0.10588,true
+20250526-M-Roland_Garros-R128-Jannik_Sinner-Arthur_Rinderknech,M,Clay,2025 Roland Garros R128,-0.0551,0.14286,Arthur Rinderknech,Jannik Sinner,0.0551,-0.14286,false
+20250526-M-Roland_Garros-R128-Roberto_Bautista_Agut-Holger_Rune,M,Clay,2025 Roland Garros R128,-0.035,-0.06349,Holger Rune,Roberto Bautista Agut,0.035,0.06349,true
+20250526-M-Roland_Garros-R128-Stefanos_Tsitsipas-Tomas_Martin_Etcheverry,M,Clay,2025 Roland Garros R128,0.0173,0.11443,Stefanos Tsitsipas,Tomas Martin Etcheverry,0.0173,0.11443,true
+20250526-M-Roland_Garros-R128-Taylor_Fritz-Daniel_Altmaier,M,Clay,2025 Roland Garros R128,-0.0847,-0.05116,Daniel Altmaier,Taylor Fritz,0.0847,0.05116,true
+20250526-M-Roland_Garros-R128-Terence_Atmane-Richard_Gasquet,M,Clay,2025 Roland Garros R128,0.0455,-0.09091,Terence Atmane,Richard Gasquet,0.0455,-0.09091,false
+20250526-M-Roland_Garros-R128-Ugo_Blanchet-Hugo_Gaston,M,Clay,2025 Roland Garros R128,0.0079,-0.03346,Ugo Blanchet,Hugo Gaston,0.0079,-0.03346,false
+20250526-W-Roland_Garros-R128-Naomi_Osaka-Paula_Badosa,W,Clay,2025 Roland Garros R128,-0.0113,-0.10101,Paula Badosa,Naomi Osaka,0.0113,0.10101,true
+20250526-W-Roland_Garros-R128-Rebecca_Sramkova-Iga_Swiatek,W,Clay,2025 Roland Garros R128,0.0512,-0.10744,Rebecca Sramkova,Iga Swiatek,0.0512,-0.10744,false
+20250527-M-Roland_Garros-R128-Cameron_Norrie-Daniil_Medvedev,M,Clay,2025 Roland Garros R128,-0.0182,-0.02154,Daniil Medvedev,Cameron Norrie,0.0182,0.02154,false
+20250527-M-Roland_Garros-R128-Hubert_Hurkacz-Joao_Fonseca,M,Clay,2025 Roland Garros R128,-0.0494,-0.2,Joao Fonseca,Hubert Hurkacz,0.0494,0.2,true
+20250527-M-Roland_Garros-R128-Matteo_Arnaldi-Felix_Auger_Aliassime,M,Clay,2025 Roland Garros R128,0.0052,-0.00971,Matteo Arnaldi,Felix Auger Aliassime,0.0052,-0.00971,true
+20250527-M-Roland_Garros-R128-Novak_Djokovic-Mackenzie_Mcdonald,M,Clay,2025 Roland Garros R128,0.0051,0.2,Novak Djokovic,Mackenzie Mcdonald,0.0051,0.2,true
+20250527-W-Roland_Garros-R128-Mirra_Andreeva-Cristina_Bucsa,W,Clay,2025 Roland Garros R128,0.0133,0.08197,Mirra Andreeva,Cristina Bucsa,0.0133,0.08197,true
+20250527-W-Roland_Garros-R128-Olivia_Gadecki-Coco_Gauff,W,Clay,2025 Roland Garros R128,0.0293,-0.21569,Olivia Gadecki,Coco Gauff,0.0293,-0.21569,false
+20250527-W-Roland_Garros-R128-Varvara_Gracheva-Sofia_Kenin,W,Clay,2025 Roland Garros R128,-0.1067,-0.16667,Sofia Kenin,Varvara Gracheva,0.1067,0.16667,true
+20250528-M-Roland_Garros-R64-Daniel_Elahi_Galan-Lorenzo_Musetti,M,Clay,2025 Roland Garros R64,-0.0084,-0.16049,Lorenzo Musetti,Daniel Elahi Galan,0.0084,0.16049,true
+20250528-M-Roland_Garros-R64-Fabian_Marozsan-Carlos_Alcaraz,M,Clay,2025 Roland Garros R64,0.0575,-0.17413,Fabian Marozsan,Carlos Alcaraz,0.0575,-0.17413,false
+20250528-M-Roland_Garros-R64-Stefanos_Tsitsipas-Matteo_Gigante,M,Clay,2025 Roland Garros R64,0.0648,-0.05263,Stefanos Tsitsipas,Matteo Gigante,0.0648,-0.05263,false
+20250528-W-Roland_Garros-R64-Elena_Rybakina-Iva_Jovic,W,Clay,2025 Roland Garros R64,-0.0471,0.15044,Iva Jovic,Elena Rybakina,0.0471,-0.15044,false
+20250528-W-Roland_Garros-R64-Iga_Swiatek-Emma_Raducanu,W,Clay,2025 Roland Garros R64,-0.0218,0.23529,Emma Raducanu,Iga Swiatek,0.0218,-0.23529,false
+20250529-M-Roland_Garros-R64-Alexander_Bublik-Alex_De_Minaur,M,Clay,2025 Roland Garros R64,0.0684,-0.00775,Alexander Bublik,Alex De Minaur,0.0684,-0.00775,true
+20250529-M-Roland_Garros-R64-Arthur_Fils-Jaume_Munar,M,Clay,2025 Roland Garros R64,0.0024,-0.04532,Arthur Fils,Jaume Munar,0.0024,-0.04532,true
+20250529-M-Roland_Garros-R64-Jannik_Sinner-Richard_Gasquet,M,Clay,2025 Roland Garros R64,0.0133,0.18421,Jannik Sinner,Richard Gasquet,0.0133,0.18421,true
+20250529-M-Roland_Garros-R64-Tallon_Griekspoor-Gabriel_Diallo,M,Clay,2025 Roland Garros R64,-0.0239,0.01215,Gabriel Diallo,Tallon Griekspoor,0.0239,-0.01215,false
+20250529-W-Roland_Garros-R64-Mirra_Andreeva-Ashlyn_Krueger,W,Clay,2025 Roland Garros R64,0.1285,0.16667,Mirra Andreeva,Ashlyn Krueger,0.1285,0.16667,true
+20250530-M-Roland_Garros-R32-Lorenzo_Musetti-Mariano_Navone,M,Clay,2025 Roland Garros R32,0.0412,0.08502,Lorenzo Musetti,Mariano Navone,0.0412,0.08502,true
+20250530-M-Roland_Garros-R32-Sebastian_Korda-Frances_Tiafoe,M,Clay,2025 Roland Garros R32,-0.019,-0.09179,Frances Tiafoe,Sebastian Korda,0.019,0.09179,true
+20250530-M-Roland_Garros-R32-Tommy_Paul-Karen_Khachanov,M,Clay,2025 Roland Garros R32,0.0334,-0.01235,Tommy Paul,Karen Khachanov,0.0334,-0.01235,true
+20250530-W-Roland_Garros-R32-Amanda_Anisimova-Clara_Tauson,W,Clay,2025 Roland Garros R32,-0.0957,0.05732,Clara Tauson,Amanda Anisimova,0.0957,-0.05732,false
+20250530-W-Roland_Garros-R32-Aryna_Sabalenka-Olga_Danilovic,W,Clay,2025 Roland Garros R32,0.0373,0.14035,Aryna Sabalenka,Olga Danilovic,0.0373,0.14035,true
+20250530-W-Roland_Garros-R32-Iga_Swiatek-Jaqueline_Cristian,W,Clay,2025 Roland Garros R32,-0.0721,0.14925,Jaqueline Cristian,Iga Swiatek,0.0721,-0.14925,false
+20250530-W-Roland_Garros-R32-Jelena_Ostapenko-Elena_Rybakina,W,Clay,2025 Roland Garros R32,0.0061,-0.16522,Jelena Ostapenko,Elena Rybakina,0.0061,-0.16522,false
+20250531-M-Roland_Garros-R32-Jannik_Sinner-Jiri_Lehecka,M,Clay,2025 Roland Garros R32,-0.0604,0.33824,Jiri Lehecka,Jannik Sinner,0.0604,-0.33824,false
+20250531-M-Roland_Garros-R32-Joao_Fonseca-Jack_Draper,M,Clay,2025 Roland Garros R32,0.0317,-0.21053,Joao Fonseca,Jack Draper,0.0317,-0.21053,false
+20250531-M-Roland_Garros-R32-Novak_Djokovic-Filip_Misolic,M,Clay,2025 Roland Garros R32,-0.0066,0.15152,Filip Misolic,Novak Djokovic,0.0066,-0.15152,false
+20250531-M-Roland_Garros-R32-Tallon_Griekspoor-Ethan_Quinn,M,Clay,2025 Roland Garros R32,0.0129,0.07534,Tallon Griekspoor,Ethan Quinn,0.0129,0.07534,true
+20250531-W-Roland_Garros-R32-Yulia_Putintseva-Mirra_Andreeva,W,Clay,2025 Roland Garros R32,0.0337,-0.2,Yulia Putintseva,Mirra Andreeva,0.0337,-0.2,false
+20250601-M-Roland_Garros-R16-Ben_Shelton-Carlos_Alcaraz,M,Clay,2025 Roland Garros R16,0.0299,-0.03321,Ben Shelton,Carlos Alcaraz,0.0299,-0.03321,false
+20250601-M-Roland_Garros-R16-Frances_Tiafoe-Daniel_Altmaier,M,Clay,2025 Roland Garros R16,-0.0286,0.11795,Daniel Altmaier,Frances Tiafoe,0.0286,-0.11795,false
+20250601-M-Roland_Garros-R16-Holger_Rune-Lorenzo_Musetti,M,Clay,2025 Roland Garros R16,-0.0485,-0.05738,Lorenzo Musetti,Holger Rune,0.0485,0.05738,true
+20250601-M-Roland_Garros-R16-Tommy_Paul-Alexei_Popyrin,M,Clay,2025 Roland Garros R16,-0.0495,0.15723,Alexei Popyrin,Tommy Paul,0.0495,-0.15723,false
+20250601-W-Roland_Garros-R16-Aryna_Sabalenka-Amanda_Anisimova,W,Clay,2025 Roland Garros R16,0.0409,0.07692,Aryna Sabalenka,Amanda Anisimova,0.0409,0.07692,true
+20250601-W-Roland_Garros-R16-Elena_Rybakina-Iga_Swiatek,W,Clay,2025 Roland Garros R16,0.0194,-0.00552,Elena Rybakina,Iga Swiatek,0.0194,-0.00552,false
+20250601-W-Roland_Garros-R16-Jasmine_Paolini-Elina_Svitolina,W,Clay,2025 Roland Garros R16,0.045,-0.00493,Jasmine Paolini,Elina Svitolina,0.045,-0.00493,false
+20250602-M-Roland_Garros-R16-Alexander_Bublik-Jack_Draper,M,Clay,2025 Roland Garros R16,0.0526,0.06383,Alexander Bublik,Jack Draper,0.0526,0.06383,true
+20250602-M-Roland_Garros-R16-Jannik_Sinner-Andrey_Rublev,M,Clay,2025 Roland Garros R16,-0.0105,0.19745,Andrey Rublev,Jannik Sinner,0.0105,-0.19745,false
+20250602-M-Roland_Garros-R16-Novak_Djokovic-Cameron_Norrie,M,Clay,2025 Roland Garros R16,0.06,0.19497,Novak Djokovic,Cameron Norrie,0.06,0.19497,true
+20250602-W-Roland_Garros-R16-Mirra_Andreeva-Daria_Kasatkina,W,Clay,2025 Roland Garros R16,0.0408,0.10294,Mirra Andreeva,Daria Kasatkina,0.0408,0.10294,true
+20250603-M-Roland_Garros-QF-Carlos_Alcaraz-Tommy_Paul,M,Clay,2025 Roland Garros QF,0.034,0.28169,Carlos Alcaraz,Tommy Paul,0.034,0.28169,true
+20250603-M-Roland_Garros-QF-Lorenzo_Musetti-Frances_Tiafoe,M,Clay,2025 Roland Garros QF,0.0303,0.11312,Lorenzo Musetti,Frances Tiafoe,0.0303,0.11312,true
+20250603-W-Roland_Garros-QF-Aryna_Sabalenka-Qinwen_Zheng,W,Clay,2025 Roland Garros QF,0.0025,0.07914,Aryna Sabalenka,Qinwen Zheng,0.0025,0.07914,true
+20250603-W-Roland_Garros-QF-Iga_Swiatek-Elina_Svitolina,W,Clay,2025 Roland Garros QF,-0.0159,0.09924,Elina Svitolina,Iga Swiatek,0.0159,-0.09924,false
+20250604-M-Roland_Garros-QF-Jannik_Sinner-Alexander_Bublik,M,Clay,2025 Roland Garros QF,-0.0685,0.21212,Alexander Bublik,Jannik Sinner,0.0685,-0.21212,false
+20250604-M-Roland_Garros-QF-Novak_Djokovic-Alexander_Zverev,M,Clay,2025 Roland Garros QF,0.0734,0.09009,Novak Djokovic,Alexander Zverev,0.0734,0.09009,true
+20250604-W-Roland_Garros-QF-Lois_Boisson-Mirra_Andreeva,W,Clay,2025 Roland Garros QF,0.0227,0.0838,Lois Boisson,Mirra Andreeva,0.0227,0.0838,true
+20250606-M-Roland_Garros-SF-Lorenzo_Musetti-Carlos_Alcaraz,M,Clay,2025 Roland Garros SF,0.0908,-0.13661,Lorenzo Musetti,Carlos Alcaraz,0.0908,-0.13661,false
+20250606-M-Roland_Garros-SF-Novak_Djokovic-Jannik_Sinner,M,Clay,2025 Roland Garros SF,0.0699,-0.06667,Novak Djokovic,Jannik Sinner,0.0699,-0.06667,false
+20250608-M-Roland_Garros-F-Jannik_Sinner-Carlos_Alcaraz,M,Clay,2025 Roland Garros F,-0.0231,0.0026,Carlos Alcaraz,Jannik Sinner,0.0231,-0.0026,true
+20250624-W-Wimbledon-Q1-Iva_Jovic-Linda_Klimovicova,W,Grass,2025 Wimbledon Q1,-0.0095,0.01408,Linda Klimovicova,Iva Jovic,0.0095,-0.01408,
+20250630-M-Wimbledon-R128-Alexander_Zverev-Arthur_Rinderknech,M,Grass,2025 Wimbledon R128,-0.0725,-0.01928,Arthur Rinderknech,Alexander Zverev,0.0725,0.01928,true
+20250630-M-Wimbledon-R128-Alexei_Popyrin-Arthur_Fery,M,Grass,2025 Wimbledon R128,0.0422,-0.05882,Alexei Popyrin,Arthur Fery,0.0422,-0.05882,false
+20250630-M-Wimbledon-R128-Ethan_Quinn-Henry_Searle,M,Grass,2025 Wimbledon R128,0.0542,0.10656,Ethan Quinn,Henry Searle,0.0542,0.10656,true
+20250630-M-Wimbledon-R128-Fabio_Fognini-Carlos_Alcaraz,M,Grass,2025 Wimbledon R128,0.017,-0.03081,Fabio Fognini,Carlos Alcaraz,0.017,-0.03081,false
+20250630-M-Wimbledon-R128-Giovanni_Mpetshi_Perricard-Taylor_Fritz,M,Grass,2025 Wimbledon R128,0.0898,-0.05814,Giovanni Mpetshi Perricard,Taylor Fritz,0.0898,-0.05814,false
+20250630-M-Wimbledon-R128-Kamil_Majchrzak-Matteo_Berrettini,M,Grass,2025 Wimbledon R128,-0.1187,0.04444,Matteo Berrettini,Kamil Majchrzak,0.1187,-0.04444,false
+20250630-M-Wimbledon-R128-Leandro_Riedi-Oliver_Tarvet,M,Grass,2025 Wimbledon R128,0.0968,-0.15607,Leandro Riedi,Oliver Tarvet,0.0968,-0.15607,false
+20250630-M-Wimbledon-R128-Nicolas_Jarry-Holger_Rune,M,Grass,2025 Wimbledon R128,0.0274,0.05556,Nicolas Jarry,Holger Rune,0.0274,0.05556,true
+20250630-M-Wimbledon-R128-Nuno_Borges-Francisco_Cerundolo,M,Grass,2025 Wimbledon R128,0.0061,0.12664,Nuno Borges,Francisco Cerundolo,0.0061,0.12664,true
+20250630-W-Wimbledon-R128-Elina_Svitolina-Anna_Bondar,W,Grass,2025 Wimbledon R128,-0.0463,0.26882,Anna Bondar,Elina Svitolina,0.0463,-0.26882,false
+20250630-W-Wimbledon-R128-Jasmine_Paolini-Anastasija_Sevastova,W,Grass,2025 Wimbledon R128,0.0277,0.05814,Jasmine Paolini,Anastasija Sevastova,0.0277,0.05814,true
+20250701-M-Wimbledon-R128-Alexandre_Muller-Novak_Djokovic,M,Grass,2025 Wimbledon R128,-0.0214,-0.14909,Novak Djokovic,Alexandre Muller,0.0214,0.14909,true
+20250701-M-Wimbledon-R128-Jannik_Sinner-Luca_Nardi,M,Grass,2025 Wimbledon R128,-0.0481,0.2549,Luca Nardi,Jannik Sinner,0.0481,-0.2549,false
+20250701-M-Wimbledon-R128-Jesper_De_Jong-Christopher_Eubanks,M,Grass,2025 Wimbledon R128,0.0305,0.05234,Jesper De Jong,Christopher Eubanks,0.0305,0.05234,true
+20250701-W-Wimbledon-R128-Elena_Rybakina-Elina_Avanesyan,W,Grass,2025 Wimbledon R128,-0.0635,0.21154,Elina Avanesyan,Elena Rybakina,0.0635,-0.21154,false
+20250701-W-Wimbledon-R128-Emma_Navarro-Petra_Kvitova,W,Grass,2025 Wimbledon R128,0.0425,0.25532,Emma Navarro,Petra Kvitova,0.0425,0.25532,true
+20250701-W-Wimbledon-R128-Iga_Swiatek-Polina_Kudermetova,W,Grass,2025 Wimbledon R128,-0.0561,0.16832,Polina Kudermetova,Iga Swiatek,0.0561,-0.16832,false
+20250701-W-Wimbledon-R128-Iva_Jovic-Suzan_Lamens,W,Grass,2025 Wimbledon R128,-0.0669,-0.2766,Suzan Lamens,Iva Jovic,0.0669,0.2766,true
+20250701-W-Wimbledon-R128-Mayar_Sherif-Mirra_Andreeva,W,Grass,2025 Wimbledon R128,-0.0182,-0.1453,Mirra Andreeva,Mayar Sherif,0.0182,0.1453,true
+20250702-M-Wimbledon-R64-Gabriel_Diallo-Taylor_Fritz,M,Grass,2025 Wimbledon R64,0.0378,-0.06441,Gabriel Diallo,Taylor Fritz,0.0378,-0.06441,false
+20250702-M-Wimbledon-R64-Jenson_Brooksby-Joao_Fonseca,M,Grass,2025 Wimbledon R64,-0.0849,-0.04412,Joao Fonseca,Jenson Brooksby,0.0849,0.04412,true
+20250702-M-Wimbledon-R64-Kamil_Majchrzak-Ethan_Quinn,M,Grass,2025 Wimbledon R64,-0.0595,0.17197,Ethan Quinn,Kamil Majchrzak,0.0595,-0.17197,false
+20250703-M-Wimbledon-R64-Jannik_Sinner-Aleksandar_Vukic,M,Grass,2025 Wimbledon R64,-0.0288,0.26897,Aleksandar Vukic,Jannik Sinner,0.0288,-0.26897,false
+20250703-W-Wimbledon-R64-Anna_Kalinskaya-Clara_Tauson,W,Grass,2025 Wimbledon R64,-0.0629,-0.03497,Clara Tauson,Anna Kalinskaya,0.0629,0.03497,true
+20250703-W-Wimbledon-R64-Iga_Swiatek-Caty_Mcnally,W,Grass,2025 Wimbledon R64,-0.1122,0.1027,Caty Mcnally,Iga Swiatek,0.1122,-0.1027,false
+20250703-W-Wimbledon-R64-Mirra_Andreeva-Lucia_Bronzetti,W,Grass,2025 Wimbledon R64,0.084,0.16535,Mirra Andreeva,Lucia Bronzetti,0.084,0.16535,true
+20250704-M-Wimbledon-R32-Alejandro_Davidovich_Fokina-Taylor_Fritz,M,Grass,2025 Wimbledon R32,0.0749,-0.104,Alejandro Davidovich Fokina,Taylor Fritz,0.0749,-0.104,false
+20250704-M-Wimbledon-R32-Kamil_Majchrzak-Arthur_Rinderknech,M,Grass,2025 Wimbledon R32,-0.0528,0.05172,Arthur Rinderknech,Kamil Majchrzak,0.0528,-0.05172,false
+20250704-W-Wimbledon-R32-Aryna_Sabalenka-Emma_Raducanu,W,Grass,2025 Wimbledon R32,-0.0108,0.04294,Emma Raducanu,Aryna Sabalenka,0.0108,-0.04294,false
+20250705-M-Wimbledon-R32-Jannik_Sinner-Pedro_Martinez,M,Grass,2025 Wimbledon R32,-0.0773,0.21053,Pedro Martinez,Jannik Sinner,0.0773,-0.21053,false
+20250705-M-Wimbledon-R32-Lorenzo_Sonego-Brandon_Nakashima,M,Grass,2025 Wimbledon R32,0.0471,-0.00775,Lorenzo Sonego,Brandon Nakashima,0.0471,-0.00775,true
+20250705-M-Wimbledon-R32-Novak_Djokovic-Miomir_Kecmanovic,M,Grass,2025 Wimbledon R32,0.0419,0.21519,Novak Djokovic,Miomir Kecmanovic,0.0419,0.21519,true
+20250705-W-Wimbledon-R32-Danielle_Collins-Iga_Swiatek,W,Grass,2025 Wimbledon R32,0.0558,-0.18447,Danielle Collins,Iga Swiatek,0.0558,-0.18447,false
+20250705-W-Wimbledon-R32-Hailey_Baptiste-Mirra_Andreeva,W,Grass,2025 Wimbledon R32,0.03,-0.2069,Hailey Baptiste,Mirra Andreeva,0.03,-0.2069,false
+20250706-M-Wimbledon-R16-Taylor_Fritz-Jordan_Thompson,M,Grass,2025 Wimbledon R16,-0.1146,0.53846,Jordan Thompson,Taylor Fritz,0.1146,-0.53846,false
+20250706-W-Wimbledon-R16-Amanda_Anisimova-Linda_Noskova,W,Grass,2025 Wimbledon R16,0.0047,0.04762,Amanda Anisimova,Linda Noskova,0.0047,0.04762,true
+20250707-M-Wimbledon-R16-Grigor_Dimitrov-Jannik_Sinner,M,Grass,2025 Wimbledon R16,0.1079,0.09722,Grigor Dimitrov,Jannik Sinner,0.1079,0.09722,false
+20250707-M-Wimbledon-R16-Marin_Cilic-Flavio_Cobolli,M,Grass,2025 Wimbledon R16,-0.0619,-0.03754,Flavio Cobolli,Marin Cilic,0.0619,0.03754,true
+20250707-M-Wimbledon-R16-Novak_Djokovic-Alex_De_Minaur,M,Grass,2025 Wimbledon R16,-0.0219,0.04132,Alex De Minaur,Novak Djokovic,0.0219,-0.04132,false
+20250707-W-Wimbledon-R16-Emma_Navarro-Mirra_Andreeva,W,Grass,2025 Wimbledon R16,-0.0467,-0.16667,Mirra Andreeva,Emma Navarro,0.0467,0.16667,true
+20250707-W-Wimbledon-R16-Iga_Swiatek-Clara_Tauson,W,Grass,2025 Wimbledon R16,0.0306,0.22892,Iga Swiatek,Clara Tauson,0.0306,0.22892,true
+20250708-M-Wimbledon-QF-Taylor_Fritz-Karen_Khachanov,M,Grass,2025 Wimbledon QF,-0.0314,0.07207,Karen Khachanov,Taylor Fritz,0.0314,-0.07207,false
+20250708-W-Wimbledon-QF-Anastasia_Pavlyuchenkova-Amanda_Anisimova,W,Grass,2025 Wimbledon QF,0.0086,-0.11258,Anastasia Pavlyuchenkova,Amanda Anisimova,0.0086,-0.11258,false
+20250709-M-Wimbledon-QF-Ben_Shelton-Jannik_Sinner,M,Grass,2025 Wimbledon QF,0.0937,-0.12903,Ben Shelton,Jannik Sinner,0.0937,-0.12903,false
+20250709-M-Wimbledon-QF-Novak_Djokovic-Flavio_Cobolli,M,Grass,2025 Wimbledon QF,-0.021,0.10078,Flavio Cobolli,Novak Djokovic,0.021,-0.10078,false
+20250709-W-Wimbledon-QF-Belinda_Bencic-Mirra_Andreeva,W,Grass,2025 Wimbledon QF,-0.0974,0.05618,Mirra Andreeva,Belinda Bencic,0.0974,-0.05618,false
+20250709-W-Wimbledon-QF-Iga_Swiatek-Liudmila_Samsonova,W,Grass,2025 Wimbledon QF,-0.0069,0.1194,Liudmila Samsonova,Iga Swiatek,0.0069,-0.1194,false
+20250710-W-Wimbledon-SF-Iga_Swiatek-Belinda_Bencic,W,Grass,2025 Wimbledon SF,-0.0652,0.26437,Belinda Bencic,Iga Swiatek,0.0652,-0.26437,false
+20250711-M-Wimbledon-SF-Novak_Djokovic-Jannik_Sinner,M,Grass,2025 Wimbledon SF,0.1016,-0.15152,Novak Djokovic,Jannik Sinner,0.1016,-0.15152,false
+20250711-M-Wimbledon-SF-Taylor_Fritz-Carlos_Alcaraz,M,Grass,2025 Wimbledon SF,-0.0429,-0.04274,Carlos Alcaraz,Taylor Fritz,0.0429,0.04274,true
+20250712-W-Wimbledon-F-Amanda_Anisimova-Iga_Swiatek,W,Grass,2025 Wimbledon F,0.0792,-0.39241,Amanda Anisimova,Iga Swiatek,0.0792,-0.39241,false
+20250713-M-Wimbledon-F-Carlos_Alcaraz-Jannik_Sinner,M,Grass,2025 Wimbledon F,0.0189,-0.05042,Carlos Alcaraz,Jannik Sinner,0.0189,-0.05042,false
+20250822-W-US_Open-Q2-Darja_Semenistaja-Linda_Klimovicova,W,Hard,2025 US Open Q2,0.0458,0.07895,Darja Semenistaja,Linda Klimovicova,0.0458,0.07895,
+20250822-W-US_Open-Q3-Aoi_Ito-Janice_Tjen,W,Hard,2025 US Open Q3,-0.007,-0.32558,Janice Tjen,Aoi Ito,0.007,0.32558,
+20250824-M-US_Open-R128-Adrian_Mannarino-Tallon_Griekspoor,M,Hard,2025 US Open R128,-0.0782,0.18919,Tallon Griekspoor,Adrian Mannarino,0.0782,-0.18919,false
+20250824-M-US_Open-R128-Benjamin_Bonzi-Daniil_Medvedev,M,Hard,2025 US Open R128,0.0014,0.01961,Benjamin Bonzi,Daniil Medvedev,0.0014,0.01961,true
+20250824-M-US_Open-R128-Jesper_De_Jong-Brandon_Nakashima,M,Hard,2025 US Open R128,-0.0029,-0.06081,Brandon Nakashima,Jesper De Jong,0.0029,0.06081,true
+20250824-M-US_Open-R128-Novak_Djokovic-Learner_Tien,M,Hard,2025 US Open R128,0.0491,0.18033,Novak Djokovic,Learner Tien,0.0491,0.18033,true
+20250824-M-US_Open-R128-Taylor_Fritz-Emilio_Nava,M,Hard,2025 US Open R128,-0.0628,0.12299,Emilio Nava,Taylor Fritz,0.0628,-0.12299,false
+20250824-W-US_Open-R128-Clara_Tauson-Alexandra_Eala,W,Hard,2025 US Open R128,0.0552,0.02439,Clara Tauson,Alexandra Eala,0.0552,0.02439,false
+20250824-W-US_Open-R128-Tereza_Valentova-Lucia_Bronzetti,W,Hard,2025 US Open R128,0.0321,0.06742,Tereza Valentova,Lucia Bronzetti,0.0321,0.06742,true
+20250825-M-US_Open-R128-Martin_Damm-Darwin_Blanch,M,Hard,2025 US Open R128,0.0954,0.11656,Martin Damm,Darwin Blanch,0.0954,0.11656,true
+20250825-W-US_Open-R128-Alycia_Parks-Mirra_Andreeva,W,Hard,2025 US Open R128,-0.0173,-0.38462,Mirra Andreeva,Alycia Parks,0.0173,0.38462,true
+20250825-W-US_Open-R128-Clervie_Ngounoue-Anna_Kalinskaya,W,Hard,2025 US Open R128,0.0975,-0.07345,Clervie Ngounoue,Anna Kalinskaya,0.0975,-0.07345,false
+20250825-W-US_Open-R128-Elina_Svitolina-Anna_Bondar,W,Hard,2025 US Open R128,-0.095,-0.09589,Anna Bondar,Elina Svitolina,0.095,0.09589,true
+20250825-W-US_Open-R128-Emma_Raducanu-Ena_Shibahara,W,Hard,2025 US Open R128,-0.0229,0.31034,Ena Shibahara,Emma Raducanu,0.0229,-0.31034,false
+20250825-W-US_Open-R128-Iva_Jovic-Aliaksandra_Sasnovich,W,Hard,2025 US Open R128,0.0262,0.04636,Iva Jovic,Aliaksandra Sasnovich,0.0262,0.04636,true
+20250825-W-US_Open-R128-Venus_Williams-Karolina_Muchova,W,Hard,2025 US Open R128,-0.0628,-0.08974,Karolina Muchova,Venus Williams,0.0628,0.08974,true
+20250825-W-US_Open-R128-Victoria_Mboko-Barbora_Krejcikova,W,Hard,2025 US Open R128,-0.0529,-0.16949,Barbora Krejcikova,Victoria Mboko,0.0529,0.16949,true
+20250826-M-US_Open-R128-Daniel_Altmaier-Hamad_Medjedovic,M,Hard,2025 US Open R128,-0.0101,0.00529,Hamad Medjedovic,Daniel Altmaier,0.0101,-0.00529,false
+20250826-M-US_Open-R128-Jannik_Sinner-Vit_Kopriva,M,Hard,2025 US Open R128,-0.0509,0.28244,Vit Kopriva,Jannik Sinner,0.0509,-0.28244,false
+20250826-M-US_Open-R128-Reilly_Opelka-Carlos_Alcaraz,M,Hard,2025 US Open R128,0.0271,-0.12766,Reilly Opelka,Carlos Alcaraz,0.0271,-0.12766,false
+20250826-W-US_Open-R128-Amanda_Anisimova-Kimberly_Birrell,W,Hard,2025 US Open R128,0.0949,0.22449,Amanda Anisimova,Kimberly Birrell,0.0949,0.22449,true
+20250826-W-US_Open-R128-Maya_Joint-Victoria_Jimenez_Kasintseva,W,Hard,2025 US Open R128,0.019,0.04403,Maya Joint,Victoria Jimenez Kasintseva,0.019,0.04403,true
+20250826-W-US_Open-R128-Valerie_Glozman-Suzan_Lamens,W,Hard,2025 US Open R128,0.0455,-0.15447,Valerie Glozman,Suzan Lamens,0.0455,-0.15447,false
+20250827-M-US_Open-R64-Casper_Ruud-Raphael_Collignon,M,Hard,2025 US Open R64,-0.0108,0.03654,Raphael Collignon,Casper Ruud,0.0108,-0.03654,true
+20250827-M-US_Open-R64-Joao_Fonseca-Tomas_Machac,M,Hard,2025 US Open R64,0.0596,-0.09412,Joao Fonseca,Tomas Machac,0.0596,-0.09412,false
+20250827-M-US_Open-R64-Zachary_Svajda-Novak_Djokovic,M,Hard,2025 US Open R64,-0.033,-0.14155,Novak Djokovic,Zachary Svajda,0.033,0.14155,true
+20250827-W-US_Open-R64 -Emma_Raducanu-Janice_Tjen,W,Hard,2025 US Open R64,-0.0415,0.25,Janice Tjen,Emma Raducanu,0.0415,-0.25,false
+20250827-W-US_Open-R64-Anastasia_Pavlyuchenkova-Victoria_Azarenka,W,Hard,2025 US Open R64,-0.0459,-0.13115,Victoria Azarenka,Anastasia Pavlyuchenkova,0.0459,0.13115,true
+20250827-W-US_Open-R64-Anastasia_Potapova-Mirra_Andreeva,W,Hard,2025 US Open R64,-0.0663,-0.13559,Mirra Andreeva,Anastasia Potapova,0.0663,0.13559,true
+20250827-W-US_Open-R64-Caty_Mcnally-Emma_Navarro,W,Hard,2025 US Open R64,0.0719,-0.24752,Caty Mcnally,Emma Navarro,0.0719,-0.24752,false
+20250827-W-US_Open-R64-Elena_Rybakina-Tereza_Valentova,W,Hard,2025 US Open R64,-0.066,0.05556,Tereza Valentova,Elena Rybakina,0.066,-0.05556,false
+20250827-W-US_Open-R64-Emma_Raducanu-Janice_Tjen,W,Hard,2025 US Open R64,-0.0415,0.25,Janice Tjen,Emma Raducanu,0.0415,-0.25,false
+20250827-W-US_Open-R64-Jasmine_Paolini-Iva_Jovic,W,Hard,2025 US Open R64,0.0172,0.07812,Jasmine Paolini,Iva Jovic,0.0172,0.07812,true
+20250828-M-US_Open-R64-Carlos_Alcaraz-Mattia_Bellucci,M,Hard,2025 US Open R64,0.0582,0.26241,Carlos Alcaraz,Mattia Bellucci,0.0582,0.26241,true
+20250828-M-US_Open-R64-Jannik_Sinner-Alexei_Popyrin,M,Hard,2025 US Open R64,-0.0636,0.21795,Alexei Popyrin,Jannik Sinner,0.0636,-0.21795,false
+20250828-W-US_Open-R64-Amanda_Anisimova-Maya_Joint,W,Hard,2025 US Open R64,0.0111,0.12903,Amanda Anisimova,Maya Joint,0.0111,0.12903,true
+20250828-W-US_Open-R64-Maria_Sakkari-Anna_Bondar,W,Hard,2025 US Open R64,-0.0274,0.14851,Anna Bondar,Maria Sakkari,0.0274,-0.14851,false
+20250828-W-US_Open-R64-Marta_Kostyuk-Zeynep_Sonmez,W,Hard,2025 US Open R64,0.0165,0.04225,Marta Kostyuk,Zeynep Sonmez,0.0165,0.04225,true
+20250828-W-US_Open-R64-Naomi_Osaka-Hailey_Baptiste,W,Hard,2025 US Open R64,-0.0683,0.23232,Hailey Baptiste,Naomi Osaka,0.0683,-0.23232,false
+20250829-M-US_Open-R32-Carlos_Alcaraz-Luciano_Darderi,M,Hard,2025 US Open R32,0.0259,0.2381,Carlos Alcaraz,Luciano Darderi,0.0259,0.2381,true
+20250829-M-US_Open-R32-Denis_Shapovalov-Jannik_Sinner,M,Hard,2025 US Open R32,0.0919,-0.08085,Denis Shapovalov,Jannik Sinner,0.0919,-0.08085,false
+20250829-W-US_Open-R32-Elena_Rybakina-Emma_Raducanu,W,Hard,2025 US Open R32,0.0069,0.23077,Elena Rybakina,Emma Raducanu,0.0069,0.23077,true
+20250829-W-US_Open-R32-Mirra_Andreeva-Taylor_Townsend,W,Hard,2025 US Open R32,-0.0075,-0.11712,Taylor Townsend,Mirra Andreeva,0.0075,0.11712,true
+20250830-M-US_Open-R32-Lorenzo_Musetti-Flavio_Cobolli,M,Hard,2025 US Open R32,0.0185,0.2069,Lorenzo Musetti,Flavio Cobolli,0.0185,0.2069,true
+20250830-W-US_Open-R32-Diane_Parry-Marta_Kostyuk,W,Hard,2025 US Open R32,0.025,-0.07216,Diane Parry,Marta Kostyuk,0.025,-0.07216,false
+20250830-W-US_Open-R32-Jaqueline_Cristian-Amanda_Anisimova,W,Hard,2025 US Open R32,-0.0426,-0.05319,Amanda Anisimova,Jaqueline Cristian,0.0426,0.05319,true
+20250830-W-US_Open-R32-Karolina_Muchova-Linda_Noskova,W,Hard,2025 US Open R32,0.0678,0.09524,Karolina Muchova,Linda Noskova,0.0678,0.09524,true
+20250830-W-US_Open-R32-Naomi_Osaka-Daria_Kasatkina,W,Hard,2025 US Open R32,0.0075,0.14685,Naomi Osaka,Daria Kasatkina,0.0075,0.14685,true
+20250831-W-US_Open-R16-Barbora_Krejcikova-Taylor_Townsend,W,Hard,2025 US Open R16,-0.0539,-0.0431,Taylor Townsend,Barbora Krejcikova,0.0539,0.0431,false
+20250901-M-US_Open-R16-Alexander_Bublik-Jannik_Sinner,M,Hard,2025 US Open R16,0.102,-0.30303,Alexander Bublik,Jannik Sinner,0.102,-0.30303,false
+20250901-M-US_Open-R16-Taylor_Fritz-Tomas_Machac,M,Hard,2025 US Open R16,-0.0608,0.16,Tomas Machac,Taylor Fritz,0.0608,-0.16,false
+20250901-W-US_Open-R16-Beatriz_Haddad_Maia-Amanda_Anisimova,W,Hard,2025 US Open R16,0.0591,-0.24272,Beatriz Haddad Maia,Amanda Anisimova,0.0591,-0.24272,false
+20250901-W-US_Open-R16-Coco_Gauff-Naomi_Osaka,W,Hard,2025 US Open R16,-0.0332,-0.25,Naomi Osaka,Coco Gauff,0.0332,0.25,true
+20250901-W-US_Open-R16-Karolina_Muchova-Marta_Kostyuk,W,Hard,2025 US Open R16,0.0021,0.00962,Karolina Muchova,Marta Kostyuk,0.0021,0.00962,true
+20250902-M-US_Open-QF-Jiri_Lehecka-Carlos_Alcaraz,M,Hard,2025 US Open QF,-0.0197,-0.17197,Carlos Alcaraz,Jiri Lehecka,0.0197,0.17197,true
+20250902-M-US_Open-QF-Novak_Djokovic-Taylor_Fritz,M,Hard,2025 US Open QF,0.0385,0.01961,Novak Djokovic,Taylor Fritz,0.0385,0.01961,true
+20250902-W-US_Open-QF-Jessica_Pegula-Barbora_Krejcikova,W,Hard,2025 US Open QF,-0.073,0.15,Barbora Krejcikova,Jessica Pegula,0.073,-0.15,false
+20250903-M-US_Open-QF-Felix_Auger_Aliassime-Alex_De_Minaur,M,Hard,2025 US Open QF,0.0363,0.01935,Felix Auger Aliassime,Alex De Minaur,0.0363,0.01935,true
+20250903-M-US_Open-QF-Jannik_Sinner-Lorenzo_Musetti,M,Hard,2025 US Open QF,-0.0802,0.20567,Lorenzo Musetti,Jannik Sinner,0.0802,-0.20567,false
+20250903-W-US_Open-QF-Amanda_Anisimova-Iga_Swiatek,W,Hard,2025 US Open QF,0.0007,0.10744,Amanda Anisimova,Iga Swiatek,0.0007,0.10744,true
+20250904-W-US_Open-SF-Amanda_Anisimova-Naomi_Osaka,W,Hard,2025 US Open SF,0.0359,0.04274,Amanda Anisimova,Naomi Osaka,0.0359,0.04274,true
+20250904-W-US_Open-SF-Aryna_Sabalenka-Jessica_Pegula,W,Hard,2025 US Open SF,0.0542,0.01124,Aryna Sabalenka,Jessica Pegula,0.0542,0.01124,true
+20250905-M-US_Open-SF-Novak_Djokovic-Carlos_Alcaraz,M,Hard,2025 US Open SF,0.0316,-0.10989,Novak Djokovic,Carlos Alcaraz,0.0316,-0.10989,false
+20250906-M-US_Open-SF-Jannik_Sinner-Felix_Auger_Aliassime,M,Hard,2025 US Open SF,-0.0419,0.09091,Felix Auger Aliassime,Jannik Sinner,0.0419,-0.09091,false
+20250906-W-US_Open-F-Aryna_Sabalenka-Amanda_Anisimova,W,Hard,2025 US Open F,0.0293,0.12593,Aryna Sabalenka,Amanda Anisimova,0.0293,0.12593,true
+20250907-M-US_Open-F-Jannik_Sinner-Carlos_Alcaraz,M,Hard,2025 US Open F,-0.0472,-0.11443,Carlos Alcaraz,Jannik Sinner,0.0472,0.11443,true
+20251103-W-Riyadh_Finals-RR-Amanda_Anisimova-Madison_Keys,W,Hard,2025 Riyadh Finals RR,-0.0067,0.07692,Madison Keys,Amanda Anisimova,0.0067,-0.07692,false
+20251110-M-Tour_Finals-RR-Taylor_Fritz-Lorenzo_Musetti,M,Hard,2025 Tour Finals RR,-0.107,0.12676,Lorenzo Musetti,Taylor Fritz,0.107,-0.12676,false
+20251111-M-Tour_Finals-RR-Alex_De_Minaur-Lorenzo_Musetti,M,Hard,2025 Tour Finals RR,-0.0537,0.0,Lorenzo Musetti,Alex De Minaur,0.0537,-0.0,true
+20251112-M-Tour_Finals-RR-Jannik_Sinner-Alexander_Zverev,M,Hard,2025 Tour Finals RR,-0.0224,0.08333,Alexander Zverev,Jannik Sinner,0.0224,-0.08333,false
+20251113-M-Tour_Finals-RR-Carlos_Alcaraz-Lorenzo_Musetti,M,Hard,2025 Tour Finals RR,-0.0439,0.18868,Lorenzo Musetti,Carlos Alcaraz,0.0439,-0.18868,false
+20251114-M-Tour_Finals-RR-Taylor_Fritz-Alex_De_Minaur,M,Hard,2025 Tour Finals RR,-0.0226,-0.08148,Alex De Minaur,Taylor Fritz,0.0226,0.08148,true
+20251115-M-Tour_Finals-SF-Alex_De_Minaur-Jannik_Sinner,M,Hard,2025 Tour Finals SF,0.0316,-0.14286,Alex De Minaur,Jannik Sinner,0.0316,-0.14286,false
+20251115-M-Tour_Finals-SF-Carlos_Alcaraz-Felix_Auger_Aliassime,M,Hard,2025 Tour Finals SF,-0.0172,0.14815,Felix Auger Aliassime,Carlos Alcaraz,0.0172,-0.14815,false
+20251116-M-Tour_Finals-F-Carlos_Alcaraz-Jannik_Sinner,M,Hard,2025 Tour Finals F,0.0508,-0.04,Carlos Alcaraz,Jannik Sinner,0.0508,-0.04,false

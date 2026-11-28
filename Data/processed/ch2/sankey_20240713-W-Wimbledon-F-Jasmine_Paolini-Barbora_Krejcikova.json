@@ -1,0 +1,1088 @@
+{
+ "match_id": "20240713-W-Wimbledon-F-Jasmine_Paolini-Barbora_Krejcikova",
+ "label": "2024 Wimbledon F · Paolini v Krejcikova",
+ "role": "underdog",
+ "players": [
+  "Jasmine Paolini",
+  "Barbora Krejcikova"
+ ],
+ "columns": [
+  "Serve",
+  "Return",
+  "3rd shot",
+  "4th shot",
+  "5th+ (last shot)",
+  "Outcome"
+ ],
+ "points": 158,
+ "excluded_points": 3,
+ "nodes": [
+  {
+   "id": "Serve|1st serve Body",
+   "column": "Serve",
+   "label": "1st serve Body",
+   "value": 6
+  },
+  {
+   "id": "Serve|1st serve T",
+   "column": "Serve",
+   "label": "1st serve T",
+   "value": 65
+  },
+  {
+   "id": "Serve|1st serve Wide",
+   "column": "Serve",
+   "label": "1st serve Wide",
+   "value": 45
+  },
+  {
+   "id": "Serve|2nd serve",
+   "column": "Serve",
+   "label": "2nd serve",
+   "value": 42
+  },
+  {
+   "id": "Return|BH",
+   "column": "Return",
+   "label": "BH",
+   "value": 61
+  },
+  {
+   "id": "Return|Drop/lob/other",
+   "column": "Return",
+   "label": "Drop/lob/other",
+   "value": 3
+  },
+  {
+   "id": "Return|FH",
+   "column": "Return",
+   "label": "FH",
+   "value": 48
+  },
+  {
+   "id": "Return|Slice",
+   "column": "Return",
+   "label": "Slice",
+   "value": 32
+  },
+  {
+   "id": "3rd shot|BH",
+   "column": "3rd shot",
+   "label": "BH",
+   "value": 34
+  },
+  {
+   "id": "3rd shot|Drop/lob/other",
+   "column": "3rd shot",
+   "label": "Drop/lob/other",
+   "value": 1
+  },
+  {
+   "id": "3rd shot|FH",
+   "column": "3rd shot",
+   "label": "FH",
+   "value": 63
+  },
+  {
+   "id": "3rd shot|Net",
+   "column": "3rd shot",
+   "label": "Net",
+   "value": 3
+  },
+  {
+   "id": "3rd shot|Slice",
+   "column": "3rd shot",
+   "label": "Slice",
+   "value": 5
+  },
+  {
+   "id": "4th shot|BH",
+   "column": "4th shot",
+   "label": "BH",
+   "value": 29
+  },
+  {
+   "id": "4th shot|Drop/lob/other",
+   "column": "4th shot",
+   "label": "Drop/lob/other",
+   "value": 5
+  },
+  {
+   "id": "4th shot|FH",
+   "column": "4th shot",
+   "label": "FH",
+   "value": 35
+  },
+  {
+   "id": "4th shot|Slice",
+   "column": "4th shot",
+   "label": "Slice",
+   "value": 13
+  },
+  {
+   "id": "5th+ (last shot)|BH",
+   "column": "5th+ (last shot)",
+   "label": "BH",
+   "value": 22
+  },
+  {
+   "id": "5th+ (last shot)|Drop/lob/other",
+   "column": "5th+ (last shot)",
+   "label": "Drop/lob/other",
+   "value": 3
+  },
+  {
+   "id": "5th+ (last shot)|FH",
+   "column": "5th+ (last shot)",
+   "label": "FH",
+   "value": 19
+  },
+  {
+   "id": "5th+ (last shot)|Net",
+   "column": "5th+ (last shot)",
+   "label": "Net",
+   "value": 12
+  },
+  {
+   "id": "5th+ (last shot)|Slice",
+   "column": "5th+ (last shot)",
+   "label": "Slice",
+   "value": 7
+  },
+  {
+   "id": "Outcome|Forced error",
+   "column": "Outcome",
+   "label": "Forced error",
+   "value": 50
+  },
+  {
+   "id": "Outcome|Unforced error",
+   "column": "Outcome",
+   "label": "Unforced error",
+   "value": 66
+  },
+  {
+   "id": "Outcome|Winner",
+   "column": "Outcome",
+   "label": "Winner",
+   "value": 42
+  }
+ ],
+ "links": [
+  {
+   "source": "Serve|2nd serve",
+   "target": "Return|BH",
+   "value": 20,
+   "server_won": 13,
+   "won_by": {
+    "Barbora Krejcikova": 11,
+    "Jasmine Paolini": 9
+   }
+  },
+  {
+   "source": "Return|BH",
+   "target": "3rd shot|FH",
+   "value": 27,
+   "server_won": 17,
+   "won_by": {
+    "Barbora Krejcikova": 14,
+    "Jasmine Paolini": 13
+   }
+  },
+  {
+   "source": "3rd shot|FH",
+   "target": "4th shot|BH",
+   "value": 15,
+   "server_won": 8,
+   "won_by": {
+    "Barbora Krejcikova": 10,
+    "Jasmine Paolini": 5
+   }
+  },
+  {
+   "source": "4th shot|BH",
+   "target": "5th+ (last shot)|BH",
+   "value": 8,
+   "server_won": 2,
+   "won_by": {
+    "Barbora Krejcikova": 4,
+    "Jasmine Paolini": 4
+   }
+  },
+  {
+   "source": "5th+ (last shot)|BH",
+   "target": "Outcome|Unforced error",
+   "value": 16,
+   "server_won": 5,
+   "won_by": {
+    "Barbora Krejcikova": 7,
+    "Jasmine Paolini": 9
+   }
+  },
+  {
+   "source": "Serve|1st serve T",
+   "target": "Return|Slice",
+   "value": 25,
+   "server_won": 16,
+   "won_by": {
+    "Jasmine Paolini": 10,
+    "Barbora Krejcikova": 15
+   }
+  },
+  {
+   "source": "Return|Slice",
+   "target": "3rd shot|FH",
+   "value": 15,
+   "server_won": 8,
+   "won_by": {
+    "Jasmine Paolini": 8,
+    "Barbora Krejcikova": 7
+   }
+  },
+  {
+   "source": "3rd shot|FH",
+   "target": "4th shot|FH",
+   "value": 20,
+   "server_won": 12,
+   "won_by": {
+    "Jasmine Paolini": 12,
+    "Barbora Krejcikova": 8
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "5th+ (last shot)|BH",
+   "value": 11,
+   "server_won": 4,
+   "won_by": {
+    "Jasmine Paolini": 7,
+    "Barbora Krejcikova": 4
+   }
+  },
+  {
+   "source": "Serve|1st serve T",
+   "target": "Return|BH",
+   "value": 18,
+   "server_won": 10,
+   "won_by": {
+    "Barbora Krejcikova": 11,
+    "Jasmine Paolini": 7
+   }
+  },
+  {
+   "source": "Return|BH",
+   "target": "3rd shot|BH",
+   "value": 20,
+   "server_won": 10,
+   "won_by": {
+    "Barbora Krejcikova": 10,
+    "Jasmine Paolini": 10
+   }
+  },
+  {
+   "source": "3rd shot|BH",
+   "target": "4th shot|FH",
+   "value": 14,
+   "server_won": 8,
+   "won_by": {
+    "Barbora Krejcikova": 6,
+    "Jasmine Paolini": 8
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "5th+ (last shot)|FH",
+   "value": 9,
+   "server_won": 5,
+   "won_by": {
+    "Barbora Krejcikova": 3,
+    "Jasmine Paolini": 6
+   }
+  },
+  {
+   "source": "5th+ (last shot)|FH",
+   "target": "Outcome|Unforced error",
+   "value": 6,
+   "server_won": 3,
+   "won_by": {
+    "Barbora Krejcikova": 2,
+    "Jasmine Paolini": 4
+   }
+  },
+  {
+   "source": "Serve|2nd serve",
+   "target": "Return|FH",
+   "value": 15,
+   "server_won": 10,
+   "won_by": {
+    "Barbora Krejcikova": 6,
+    "Jasmine Paolini": 9
+   }
+  },
+  {
+   "source": "Return|FH",
+   "target": "3rd shot|BH",
+   "value": 13,
+   "server_won": 7,
+   "won_by": {
+    "Barbora Krejcikova": 6,
+    "Jasmine Paolini": 7
+   }
+  },
+  {
+   "source": "3rd shot|BH",
+   "target": "4th shot|BH",
+   "value": 11,
+   "server_won": 7,
+   "won_by": {
+    "Barbora Krejcikova": 7,
+    "Jasmine Paolini": 4
+   }
+  },
+  {
+   "source": "4th shot|BH",
+   "target": "5th+ (last shot)|FH",
+   "value": 6,
+   "server_won": 2,
+   "won_by": {
+    "Barbora Krejcikova": 4,
+    "Jasmine Paolini": 2
+   }
+  },
+  {
+   "source": "5th+ (last shot)|FH",
+   "target": "Outcome|Winner",
+   "value": 9,
+   "server_won": 5,
+   "won_by": {
+    "Barbora Krejcikova": 5,
+    "Jasmine Paolini": 4
+   }
+  },
+  {
+   "source": "Return|Slice",
+   "target": "Outcome|Forced error",
+   "value": 12,
+   "server_won": 12,
+   "won_by": {
+    "Barbora Krejcikova": 7,
+    "Jasmine Paolini": 5
+   }
+  },
+  {
+   "source": "Serve|1st serve T",
+   "target": "Return|FH",
+   "value": 14,
+   "server_won": 8,
+   "won_by": {
+    "Barbora Krejcikova": 10,
+    "Jasmine Paolini": 4
+   }
+  },
+  {
+   "source": "Return|FH",
+   "target": "Outcome|Forced error",
+   "value": 6,
+   "server_won": 6,
+   "won_by": {
+    "Barbora Krejcikova": 5,
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "3rd shot|FH",
+   "target": "Outcome|Winner",
+   "value": 8,
+   "server_won": 8,
+   "won_by": {
+    "Barbora Krejcikova": 6,
+    "Jasmine Paolini": 2
+   }
+  },
+  {
+   "source": "Serve|1st serve Wide",
+   "target": "Return|FH",
+   "value": 17,
+   "server_won": 9,
+   "won_by": {
+    "Barbora Krejcikova": 9,
+    "Jasmine Paolini": 8
+   }
+  },
+  {
+   "source": "Return|FH",
+   "target": "3rd shot|FH",
+   "value": 20,
+   "server_won": 11,
+   "won_by": {
+    "Barbora Krejcikova": 14,
+    "Jasmine Paolini": 6
+   }
+  },
+  {
+   "source": "3rd shot|FH",
+   "target": "4th shot|Slice",
+   "value": 10,
+   "server_won": 6,
+   "won_by": {
+    "Barbora Krejcikova": 7,
+    "Jasmine Paolini": 3
+   }
+  },
+  {
+   "source": "4th shot|Slice",
+   "target": "5th+ (last shot)|FH",
+   "value": 4,
+   "server_won": 2,
+   "won_by": {
+    "Barbora Krejcikova": 3,
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "3rd shot|FH",
+   "target": "Outcome|Forced error",
+   "value": 2,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 2
+   }
+  },
+  {
+   "source": "Serve|1st serve Body",
+   "target": "Return|BH",
+   "value": 3,
+   "server_won": 2,
+   "won_by": {
+    "Jasmine Paolini": 2,
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "Return|BH",
+   "target": "Outcome|Forced error",
+   "value": 9,
+   "server_won": 9,
+   "won_by": {
+    "Jasmine Paolini": 6,
+    "Barbora Krejcikova": 3
+   }
+  },
+  {
+   "source": "Serve|1st serve Wide",
+   "target": "Return|BH",
+   "value": 20,
+   "server_won": 15,
+   "won_by": {
+    "Jasmine Paolini": 14,
+    "Barbora Krejcikova": 6
+   }
+  },
+  {
+   "source": "3rd shot|BH",
+   "target": "Outcome|Winner",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "5th+ (last shot)|Drop/lob/other",
+   "value": 2,
+   "server_won": 2,
+   "won_by": {
+    "Jasmine Paolini": 2
+   }
+  },
+  {
+   "source": "5th+ (last shot)|Drop/lob/other",
+   "target": "Outcome|Forced error",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "4th shot|Slice",
+   "target": "5th+ (last shot)|BH",
+   "value": 3,
+   "server_won": 2,
+   "won_by": {
+    "Barbora Krejcikova": 2,
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "3rd shot|BH",
+   "target": "Outcome|Unforced error",
+   "value": 5,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 2,
+    "Jasmine Paolini": 3
+   }
+  },
+  {
+   "source": "5th+ (last shot)|Drop/lob/other",
+   "target": "Outcome|Winner",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "Serve|1st serve Wide",
+   "target": "Return|Slice",
+   "value": 5,
+   "server_won": 4,
+   "won_by": {
+    "Jasmine Paolini": 3,
+    "Barbora Krejcikova": 2
+   }
+  },
+  {
+   "source": "3rd shot|FH",
+   "target": "4th shot|Drop/lob/other",
+   "value": 3,
+   "server_won": 3,
+   "won_by": {
+    "Jasmine Paolini": 3
+   }
+  },
+  {
+   "source": "4th shot|Drop/lob/other",
+   "target": "5th+ (last shot)|Net",
+   "value": 4,
+   "server_won": 2,
+   "won_by": {
+    "Jasmine Paolini": 2,
+    "Barbora Krejcikova": 2
+   }
+  },
+  {
+   "source": "5th+ (last shot)|Net",
+   "target": "Outcome|Winner",
+   "value": 9,
+   "server_won": 7,
+   "won_by": {
+    "Jasmine Paolini": 4,
+    "Barbora Krejcikova": 5
+   }
+  },
+  {
+   "source": "5th+ (last shot)|FH",
+   "target": "Outcome|Forced error",
+   "value": 4,
+   "server_won": 1,
+   "won_by": {
+    "Barbora Krejcikova": 3,
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "3rd shot|FH",
+   "target": "Outcome|Unforced error",
+   "value": 5,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 3,
+    "Jasmine Paolini": 2
+   }
+  },
+  {
+   "source": "5th+ (last shot)|BH",
+   "target": "Outcome|Forced error",
+   "value": 4,
+   "server_won": 2,
+   "won_by": {
+    "Jasmine Paolini": 2,
+    "Barbora Krejcikova": 2
+   }
+  },
+  {
+   "source": "Return|BH",
+   "target": "Outcome|Unforced error",
+   "value": 4,
+   "server_won": 4,
+   "won_by": {
+    "Barbora Krejcikova": 2,
+    "Jasmine Paolini": 2
+   }
+  },
+  {
+   "source": "5th+ (last shot)|BH",
+   "target": "Outcome|Winner",
+   "value": 2,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1,
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "3rd shot|BH",
+   "target": "Outcome|Forced error",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "Outcome|Unforced error",
+   "value": 5,
+   "server_won": 5,
+   "won_by": {
+    "Jasmine Paolini": 3,
+    "Barbora Krejcikova": 2
+   }
+  },
+  {
+   "source": "4th shot|BH",
+   "target": "5th+ (last shot)|Net",
+   "value": 4,
+   "server_won": 4,
+   "won_by": {
+    "Barbora Krejcikova": 1,
+    "Jasmine Paolini": 3
+   }
+  },
+  {
+   "source": "Serve|1st serve T",
+   "target": "Outcome|Winner",
+   "value": 6,
+   "server_won": 6,
+   "won_by": {
+    "Jasmine Paolini": 3,
+    "Barbora Krejcikova": 3
+   }
+  },
+  {
+   "source": "Return|FH",
+   "target": "3rd shot|Slice",
+   "value": 4,
+   "server_won": 1,
+   "won_by": {
+    "Barbora Krejcikova": 1,
+    "Jasmine Paolini": 3
+   }
+  },
+  {
+   "source": "3rd shot|Slice",
+   "target": "4th shot|Slice",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "4th shot|Slice",
+   "target": "5th+ (last shot)|Net",
+   "value": 2,
+   "server_won": 1,
+   "won_by": {
+    "Barbora Krejcikova": 2
+   }
+  },
+  {
+   "source": "4th shot|Drop/lob/other",
+   "target": "5th+ (last shot)|Slice",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "5th+ (last shot)|Slice",
+   "target": "Outcome|Unforced error",
+   "value": 5,
+   "server_won": 3,
+   "won_by": {
+    "Jasmine Paolini": 5
+   }
+  },
+  {
+   "source": "Return|Slice",
+   "target": "3rd shot|Net",
+   "value": 2,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 2
+   }
+  },
+  {
+   "source": "3rd shot|Net",
+   "target": "4th shot|Drop/lob/other",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "5th+ (last shot)|Net",
+   "target": "Outcome|Forced error",
+   "value": 2,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 2
+   }
+  },
+  {
+   "source": "Return|FH",
+   "target": "Outcome|Unforced error",
+   "value": 4,
+   "server_won": 4,
+   "won_by": {
+    "Jasmine Paolini": 4
+   }
+  },
+  {
+   "source": "Return|Slice",
+   "target": "3rd shot|Slice",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "3rd shot|Slice",
+   "target": "4th shot|BH",
+   "value": 3,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 3
+   }
+  },
+  {
+   "source": "4th shot|BH",
+   "target": "Outcome|Unforced error",
+   "value": 7,
+   "server_won": 7,
+   "won_by": {
+    "Jasmine Paolini": 2,
+    "Barbora Krejcikova": 5
+   }
+  },
+  {
+   "source": "Serve|1st serve Body",
+   "target": "Return|Slice",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "5th+ (last shot)|Slice",
+   "value": 2,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 2
+   }
+  },
+  {
+   "source": "4th shot|Slice",
+   "target": "Outcome|Unforced error",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "4th shot|Slice",
+   "target": "5th+ (last shot)|Drop/lob/other",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "5th+ (last shot)|Drop/lob/other",
+   "target": "Outcome|Unforced error",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "Return|Slice",
+   "target": "3rd shot|BH",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "3rd shot|BH",
+   "target": "4th shot|Drop/lob/other",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "3rd shot|BH",
+   "target": "4th shot|Slice",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "4th shot|Slice",
+   "target": "5th+ (last shot)|Slice",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "Serve|2nd serve",
+   "target": "Outcome|Unforced error",
+   "value": 5,
+   "server_won": 0,
+   "won_by": {
+    "Jasmine Paolini": 4,
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "4th shot|Slice",
+   "target": "Outcome|Forced error",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "Outcome|Forced error",
+   "value": 3,
+   "server_won": 3,
+   "won_by": {
+    "Barbora Krejcikova": 2,
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "3rd shot|Net",
+   "target": "Outcome|Forced error",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "Serve|1st serve Body",
+   "target": "Return|FH",
+   "value": 2,
+   "server_won": 2,
+   "won_by": {
+    "Barbora Krejcikova": 1,
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "Serve|2nd serve",
+   "target": "Outcome|Winner",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "Return|FH",
+   "target": "Outcome|Winner",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "3rd shot|Slice",
+   "target": "4th shot|FH",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "5th+ (last shot)|Net",
+   "target": "Outcome|Unforced error",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "5th+ (last shot)|Net",
+   "value": 2,
+   "server_won": 1,
+   "won_by": {
+    "Barbora Krejcikova": 2
+   }
+  },
+  {
+   "source": "Return|BH",
+   "target": "3rd shot|Drop/lob/other",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "3rd shot|Drop/lob/other",
+   "target": "Outcome|Forced error",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "4th shot|BH",
+   "target": "5th+ (last shot)|Slice",
+   "value": 3,
+   "server_won": 1,
+   "won_by": {
+    "Barbora Krejcikova": 2,
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "5th+ (last shot)|Slice",
+   "target": "Outcome|Forced error",
+   "value": 2,
+   "server_won": 1,
+   "won_by": {
+    "Barbora Krejcikova": 2
+   }
+  },
+  {
+   "source": "Serve|2nd serve",
+   "target": "Return|Slice",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "Return|Slice",
+   "target": "Outcome|Unforced error",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Jasmine Paolini": 1
+   }
+  },
+  {
+   "source": "Serve|1st serve T",
+   "target": "Return|Drop/lob/other",
+   "value": 2,
+   "server_won": 2,
+   "won_by": {
+    "Barbora Krejcikova": 2
+   }
+  },
+  {
+   "source": "Return|Drop/lob/other",
+   "target": "3rd shot|Net",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "3rd shot|Net",
+   "target": "4th shot|Slice",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "Outcome|Winner",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "Serve|1st serve Wide",
+   "target": "Outcome|Winner",
+   "value": 2,
+   "server_won": 2,
+   "won_by": {
+    "Barbora Krejcikova": 2
+   }
+  },
+  {
+   "source": "4th shot|BH",
+   "target": "Outcome|Winner",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "Return|Drop/lob/other",
+   "target": "3rd shot|FH",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "Serve|1st serve Wide",
+   "target": "Return|Drop/lob/other",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  },
+  {
+   "source": "Return|Drop/lob/other",
+   "target": "Outcome|Forced error",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Barbora Krejcikova": 1
+   }
+  }
+ ],
+ "generated_by": "src/ch2_shot_sequences.py",
+ "sample": "C (one match; no confidence intervals)"
+}

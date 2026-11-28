@@ -1,0 +1,781 @@
+{
+ "match_id": "20250712-W-Wimbledon-F-Amanda_Anisimova-Iga_Swiatek",
+ "label": "2025 Wimbledon F · Anisimova v Swiatek",
+ "role": "slam_final",
+ "players": [
+  "Amanda Anisimova",
+  "Iga Swiatek"
+ ],
+ "columns": [
+  "Serve",
+  "Return",
+  "3rd shot",
+  "4th shot",
+  "5th+ (last shot)",
+  "Outcome"
+ ],
+ "points": 79,
+ "excluded_points": 0,
+ "nodes": [
+  {
+   "id": "Serve|1st serve Body",
+   "column": "Serve",
+   "label": "1st serve Body",
+   "value": 8
+  },
+  {
+   "id": "Serve|1st serve T",
+   "column": "Serve",
+   "label": "1st serve T",
+   "value": 19
+  },
+  {
+   "id": "Serve|1st serve Wide",
+   "column": "Serve",
+   "label": "1st serve Wide",
+   "value": 21
+  },
+  {
+   "id": "Serve|2nd serve",
+   "column": "Serve",
+   "label": "2nd serve",
+   "value": 31
+  },
+  {
+   "id": "Return|BH",
+   "column": "Return",
+   "label": "BH",
+   "value": 26
+  },
+  {
+   "id": "Return|Drop/lob/other",
+   "column": "Return",
+   "label": "Drop/lob/other",
+   "value": 1
+  },
+  {
+   "id": "Return|FH",
+   "column": "Return",
+   "label": "FH",
+   "value": 39
+  },
+  {
+   "id": "Return|Slice",
+   "column": "Return",
+   "label": "Slice",
+   "value": 3
+  },
+  {
+   "id": "3rd shot|BH",
+   "column": "3rd shot",
+   "label": "BH",
+   "value": 25
+  },
+  {
+   "id": "3rd shot|Drop/lob/other",
+   "column": "3rd shot",
+   "label": "Drop/lob/other",
+   "value": 1
+  },
+  {
+   "id": "3rd shot|FH",
+   "column": "3rd shot",
+   "label": "FH",
+   "value": 31
+  },
+  {
+   "id": "3rd shot|Slice",
+   "column": "3rd shot",
+   "label": "Slice",
+   "value": 2
+  },
+  {
+   "id": "4th shot|BH",
+   "column": "4th shot",
+   "label": "BH",
+   "value": 20
+  },
+  {
+   "id": "4th shot|Drop/lob/other",
+   "column": "4th shot",
+   "label": "Drop/lob/other",
+   "value": 1
+  },
+  {
+   "id": "4th shot|FH",
+   "column": "4th shot",
+   "label": "FH",
+   "value": 18
+  },
+  {
+   "id": "4th shot|Slice",
+   "column": "4th shot",
+   "label": "Slice",
+   "value": 3
+  },
+  {
+   "id": "5th+ (last shot)|BH",
+   "column": "5th+ (last shot)",
+   "label": "BH",
+   "value": 8
+  },
+  {
+   "id": "5th+ (last shot)|Drop/lob/other",
+   "column": "5th+ (last shot)",
+   "label": "Drop/lob/other",
+   "value": 1
+  },
+  {
+   "id": "5th+ (last shot)|FH",
+   "column": "5th+ (last shot)",
+   "label": "FH",
+   "value": 12
+  },
+  {
+   "id": "5th+ (last shot)|Net",
+   "column": "5th+ (last shot)",
+   "label": "Net",
+   "value": 3
+  },
+  {
+   "id": "5th+ (last shot)|Slice",
+   "column": "5th+ (last shot)",
+   "label": "Slice",
+   "value": 1
+  },
+  {
+   "id": "Outcome|Forced error",
+   "column": "Outcome",
+   "label": "Forced error",
+   "value": 20
+  },
+  {
+   "id": "Outcome|Unforced error",
+   "column": "Outcome",
+   "label": "Unforced error",
+   "value": 42
+  },
+  {
+   "id": "Outcome|Winner",
+   "column": "Outcome",
+   "label": "Winner",
+   "value": 17
+  }
+ ],
+ "links": [
+  {
+   "source": "Serve|1st serve Body",
+   "target": "Return|BH",
+   "value": 6,
+   "server_won": 3,
+   "won_by": {
+    "Iga Swiatek": 3,
+    "Amanda Anisimova": 3
+   }
+  },
+  {
+   "source": "Return|BH",
+   "target": "3rd shot|BH",
+   "value": 15,
+   "server_won": 6,
+   "won_by": {
+    "Iga Swiatek": 10,
+    "Amanda Anisimova": 5
+   }
+  },
+  {
+   "source": "3rd shot|BH",
+   "target": "Outcome|Unforced error",
+   "value": 2,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 1,
+    "Amanda Anisimova": 1
+   }
+  },
+  {
+   "source": "Serve|1st serve Body",
+   "target": "Return|FH",
+   "value": 2,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 2
+   }
+  },
+  {
+   "source": "Return|FH",
+   "target": "3rd shot|FH",
+   "value": 21,
+   "server_won": 7,
+   "won_by": {
+    "Iga Swiatek": 17,
+    "Amanda Anisimova": 4
+   }
+  },
+  {
+   "source": "3rd shot|FH",
+   "target": "Outcome|Forced error",
+   "value": 3,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 3
+   }
+  },
+  {
+   "source": "Serve|2nd serve",
+   "target": "Return|FH",
+   "value": 16,
+   "server_won": 8,
+   "won_by": {
+    "Iga Swiatek": 10,
+    "Amanda Anisimova": 6
+   }
+  },
+  {
+   "source": "3rd shot|FH",
+   "target": "Outcome|Unforced error",
+   "value": 7,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 5,
+    "Amanda Anisimova": 2
+   }
+  },
+  {
+   "source": "Serve|2nd serve",
+   "target": "Return|BH",
+   "value": 8,
+   "server_won": 5,
+   "won_by": {
+    "Amanda Anisimova": 3,
+    "Iga Swiatek": 5
+   }
+  },
+  {
+   "source": "3rd shot|BH",
+   "target": "4th shot|BH",
+   "value": 12,
+   "server_won": 5,
+   "won_by": {
+    "Amanda Anisimova": 5,
+    "Iga Swiatek": 7
+   }
+  },
+  {
+   "source": "4th shot|BH",
+   "target": "5th+ (last shot)|FH",
+   "value": 5,
+   "server_won": 2,
+   "won_by": {
+    "Amanda Anisimova": 3,
+    "Iga Swiatek": 2
+   }
+  },
+  {
+   "source": "5th+ (last shot)|FH",
+   "target": "Outcome|Winner",
+   "value": 3,
+   "server_won": 2,
+   "won_by": {
+    "Amanda Anisimova": 3
+   }
+  },
+  {
+   "source": "3rd shot|FH",
+   "target": "4th shot|BH",
+   "value": 7,
+   "server_won": 5,
+   "won_by": {
+    "Iga Swiatek": 5,
+    "Amanda Anisimova": 2
+   }
+  },
+  {
+   "source": "4th shot|BH",
+   "target": "Outcome|Unforced error",
+   "value": 5,
+   "server_won": 5,
+   "won_by": {
+    "Iga Swiatek": 4,
+    "Amanda Anisimova": 1
+   }
+  },
+  {
+   "source": "Return|FH",
+   "target": "3rd shot|BH",
+   "value": 10,
+   "server_won": 5,
+   "won_by": {
+    "Iga Swiatek": 7,
+    "Amanda Anisimova": 3
+   }
+  },
+  {
+   "source": "Return|BH",
+   "target": "3rd shot|FH",
+   "value": 8,
+   "server_won": 4,
+   "won_by": {
+    "Amanda Anisimova": 5,
+    "Iga Swiatek": 3
+   }
+  },
+  {
+   "source": "3rd shot|FH",
+   "target": "4th shot|FH",
+   "value": 12,
+   "server_won": 7,
+   "won_by": {
+    "Amanda Anisimova": 4,
+    "Iga Swiatek": 8
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "5th+ (last shot)|FH",
+   "value": 7,
+   "server_won": 1,
+   "won_by": {
+    "Amanda Anisimova": 3,
+    "Iga Swiatek": 4
+   }
+  },
+  {
+   "source": "5th+ (last shot)|FH",
+   "target": "Outcome|Unforced error",
+   "value": 8,
+   "server_won": 1,
+   "won_by": {
+    "Amanda Anisimova": 3,
+    "Iga Swiatek": 5
+   }
+  },
+  {
+   "source": "Serve|1st serve T",
+   "target": "Return|BH",
+   "value": 4,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 2,
+    "Amanda Anisimova": 2
+   }
+  },
+  {
+   "source": "Return|BH",
+   "target": "Outcome|Forced error",
+   "value": 2,
+   "server_won": 2,
+   "won_by": {
+    "Iga Swiatek": 2
+   }
+  },
+  {
+   "source": "Return|FH",
+   "target": "Outcome|Unforced error",
+   "value": 4,
+   "server_won": 4,
+   "won_by": {
+    "Amanda Anisimova": 4
+   }
+  },
+  {
+   "source": "Serve|2nd serve",
+   "target": "Outcome|Unforced error",
+   "value": 7,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 5,
+    "Amanda Anisimova": 2
+   }
+  },
+  {
+   "source": "3rd shot|BH",
+   "target": "Outcome|Winner",
+   "value": 2,
+   "server_won": 2,
+   "won_by": {
+    "Amanda Anisimova": 1,
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "Serve|1st serve Wide",
+   "target": "Return|BH",
+   "value": 8,
+   "server_won": 4,
+   "won_by": {
+    "Amanda Anisimova": 3,
+    "Iga Swiatek": 5
+   }
+  },
+  {
+   "source": "4th shot|BH",
+   "target": "Outcome|Winner",
+   "value": 3,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 1,
+    "Amanda Anisimova": 2
+   }
+  },
+  {
+   "source": "3rd shot|BH",
+   "target": "Outcome|Forced error",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "4th shot|BH",
+   "target": "Outcome|Forced error",
+   "value": 3,
+   "server_won": 3,
+   "won_by": {
+    "Amanda Anisimova": 1,
+    "Iga Swiatek": 2
+   }
+  },
+  {
+   "source": "4th shot|BH",
+   "target": "5th+ (last shot)|BH",
+   "value": 3,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 3
+   }
+  },
+  {
+   "source": "5th+ (last shot)|BH",
+   "target": "Outcome|Forced error",
+   "value": 2,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 2
+   }
+  },
+  {
+   "source": "Serve|1st serve Wide",
+   "target": "Return|FH",
+   "value": 10,
+   "server_won": 2,
+   "won_by": {
+    "Iga Swiatek": 7,
+    "Amanda Anisimova": 3
+   }
+  },
+  {
+   "source": "5th+ (last shot)|FH",
+   "target": "Outcome|Forced error",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "Serve|1st serve T",
+   "target": "Return|FH",
+   "value": 11,
+   "server_won": 8,
+   "won_by": {
+    "Iga Swiatek": 9,
+    "Amanda Anisimova": 2
+   }
+  },
+  {
+   "source": "Return|FH",
+   "target": "Outcome|Forced error",
+   "value": 3,
+   "server_won": 3,
+   "won_by": {
+    "Iga Swiatek": 3
+   }
+  },
+  {
+   "source": "3rd shot|BH",
+   "target": "4th shot|FH",
+   "value": 6,
+   "server_won": 4,
+   "won_by": {
+    "Iga Swiatek": 5,
+    "Amanda Anisimova": 1
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "Outcome|Forced error",
+   "value": 2,
+   "server_won": 2,
+   "won_by": {
+    "Iga Swiatek": 1,
+    "Amanda Anisimova": 1
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "Outcome|Unforced error",
+   "value": 4,
+   "server_won": 4,
+   "won_by": {
+    "Iga Swiatek": 3,
+    "Amanda Anisimova": 1
+   }
+  },
+  {
+   "source": "Return|FH",
+   "target": "3rd shot|Slice",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "3rd shot|Slice",
+   "target": "4th shot|Slice",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "4th shot|Slice",
+   "target": "5th+ (last shot)|BH",
+   "value": 3,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 3
+   }
+  },
+  {
+   "source": "5th+ (last shot)|BH",
+   "target": "Outcome|Winner",
+   "value": 3,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 3
+   }
+  },
+  {
+   "source": "Serve|1st serve Wide",
+   "target": "Return|Slice",
+   "value": 2,
+   "server_won": 2,
+   "won_by": {
+    "Iga Swiatek": 2
+   }
+  },
+  {
+   "source": "Return|Slice",
+   "target": "Outcome|Forced error",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "5th+ (last shot)|Drop/lob/other",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "5th+ (last shot)|Drop/lob/other",
+   "target": "Outcome|Forced error",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "Return|BH",
+   "target": "3rd shot|Drop/lob/other",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Amanda Anisimova": 1
+   }
+  },
+  {
+   "source": "3rd shot|Drop/lob/other",
+   "target": "Outcome|Winner",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Amanda Anisimova": 1
+   }
+  },
+  {
+   "source": "Return|Slice",
+   "target": "3rd shot|FH",
+   "value": 2,
+   "server_won": 2,
+   "won_by": {
+    "Iga Swiatek": 2
+   }
+  },
+  {
+   "source": "Serve|1st serve T",
+   "target": "Return|Slice",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "5th+ (last shot)|Net",
+   "value": 2,
+   "server_won": 2,
+   "won_by": {
+    "Iga Swiatek": 2
+   }
+  },
+  {
+   "source": "5th+ (last shot)|Net",
+   "target": "Outcome|Winner",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "3rd shot|FH",
+   "target": "4th shot|Drop/lob/other",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "4th shot|Drop/lob/other",
+   "target": "5th+ (last shot)|Net",
+   "value": 1,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "5th+ (last shot)|Net",
+   "target": "Outcome|Unforced error",
+   "value": 2,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 2
+   }
+  },
+  {
+   "source": "3rd shot|FH",
+   "target": "Outcome|Winner",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Amanda Anisimova": 1
+   }
+  },
+  {
+   "source": "3rd shot|BH",
+   "target": "4th shot|Slice",
+   "value": 2,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 2
+   }
+  },
+  {
+   "source": "5th+ (last shot)|BH",
+   "target": "Outcome|Unforced error",
+   "value": 3,
+   "server_won": 0,
+   "won_by": {
+    "Iga Swiatek": 3
+   }
+  },
+  {
+   "source": "Serve|1st serve T",
+   "target": "Return|Drop/lob/other",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "Return|Drop/lob/other",
+   "target": "3rd shot|Slice",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "3rd shot|Slice",
+   "target": "4th shot|BH",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "4th shot|BH",
+   "target": "5th+ (last shot)|Slice",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "5th+ (last shot)|Slice",
+   "target": "Outcome|Forced error",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "Serve|1st serve Wide",
+   "target": "Outcome|Winner",
+   "value": 1,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 1
+   }
+  },
+  {
+   "source": "Serve|1st serve T",
+   "target": "Outcome|Winner",
+   "value": 2,
+   "server_won": 2,
+   "won_by": {
+    "Iga Swiatek": 2
+   }
+  },
+  {
+   "source": "4th shot|FH",
+   "target": "5th+ (last shot)|BH",
+   "value": 2,
+   "server_won": 1,
+   "won_by": {
+    "Iga Swiatek": 2
+   }
+  }
+ ],
+ "generated_by": "src/ch2_shot_sequences.py",
+ "sample": "C (one match; no confidence intervals)"
+}

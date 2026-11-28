@@ -1,0 +1,16 @@
+{
+  "name": "court-is-a-chessboard-tests",
+  "private": true,
+  "type": "module",
+  "description": "Browser tests only (Playwright snapshots of the slider animations). The site itself has no build step.",
+  "scripts": {
+    "snapshots": "node tests/snapshot-sliders.js",
+    "video": "node tests/export-video.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.1"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1"
+  }
+}

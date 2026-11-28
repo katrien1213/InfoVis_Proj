@@ -1,0 +1,3324 @@
+{
+ "summary": "Across 90 upsets (rank gap ≥ 30), underdogs out-played favourites on every indicator — most in points won in rallies of 10+ shots (Δ = +27.2 pp vs non-upsets) — but that is largely what winning looks like; compared with typical winners, upset winners differed only in return points won (-2.6 pp, Holm-adjusted p = 0.15, not significant after correction for 14 indicators).",
+ "meta": {
+  "sample": "M",
+  "description": "MCP-charted Grand Slams and Tour Finals",
+  "period": "2024–2025",
+  "gap_threshold": 30,
+  "late_rounds": [
+   "F",
+   "QF",
+   "R16",
+   "RR",
+   "SF"
+  ],
+  "groups": {
+   "all|all": {
+    "upset": 90,
+    "comparison": 277,
+    "reference": 237
+   },
+   "all|M": {
+    "upset": 50,
+    "comparison": 148,
+    "reference": 142
+   },
+   "all|W": {
+    "upset": 40,
+    "comparison": 129,
+    "reference": 95
+   },
+   "late|all": {
+    "upset": 6,
+    "comparison": 34,
+    "reference": 140
+   },
+   "late|M": {
+    "upset": 1,
+    "comparison": 11,
+    "reference": 91
+   },
+   "late|W": {
+    "upset": 5,
+    "comparison": 23,
+    "reference": 49
+   }
+  },
+  "median_gap": {
+   "upset": 62.5,
+   "comparison": 69.0,
+   "reference": 11.0
+  },
+  "definitions": "upset: underdog won with gap ≥ threshold; comparison: favourite won with gap ≥ threshold (d = underdog − favourite); reference: gap < threshold, d = winner − loser",
+  "units": "percentage points",
+  "ci_method": "bootstrap 95% resampling matches within each group (B = 1000, seed 42)",
+  "p_method": "delta_ref.p: two-sided Welch t-test of the per-match differences, upset vs reference group; delta_ref.p_holm: Holm-adjusted over the 14 indicators of the same (scope, gender)",
+  "generated_by": "src/ch3_upsets.py"
+ },
+ "indicators": [
+  {
+   "key": "first_in",
+   "label": "1st serves in",
+   "family": "Serve"
+  },
+  {
+   "key": "first_won",
+   "label": "1st-serve points won",
+   "family": "Serve"
+  },
+  {
+   "key": "second_won",
+   "label": "2nd-serve points won",
+   "family": "Serve"
+  },
+  {
+   "key": "aces",
+   "label": "Aces per serve point",
+   "family": "Serve"
+  },
+  {
+   "key": "dfs",
+   "label": "Double faults per serve point",
+   "family": "Serve"
+  },
+  {
+   "key": "first_t",
+   "label": "1st serves to the T (of directed)",
+   "family": "Serve"
+  },
+  {
+   "key": "second_body",
+   "label": "2nd serves to the body (of directed)",
+   "family": "Serve"
+  },
+  {
+   "key": "return_won",
+   "label": "Return points won",
+   "family": "Return"
+  },
+  {
+   "key": "short_won",
+   "label": "Points won in rallies of 1–3 shots",
+   "family": "Rally"
+  },
+  {
+   "key": "long_won",
+   "label": "Points won in rallies of 10+ shots",
+   "family": "Rally"
+  },
+  {
+   "key": "net_rate",
+   "label": "Points at the net per point played",
+   "family": "Net"
+  },
+  {
+   "key": "net_won",
+   "label": "Net points won",
+   "family": "Net"
+  },
+  {
+   "key": "winners",
+   "label": "Winners per point played",
+   "family": "Shot-making"
+  },
+  {
+   "key": "unforced",
+   "label": "Unforced errors per point played",
+   "family": "Shot-making"
+  }
+ ],
+ "rows": [
+  {
+   "indicator": "first_in",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 2.11,
+     "n": 90,
+     "ci_low": 0.36,
+     "ci_high": 3.94
+    },
+    "comparison": {
+     "mean": -1.77,
+     "n": 276,
+     "ci_low": -2.91,
+     "ci_high": -0.6
+    },
+    "reference": {
+     "mean": 1.62,
+     "n": 237,
+     "ci_low": 0.34,
+     "ci_high": 2.87
+    }
+   },
+   "delta": {
+    "mean": 3.88,
+    "ci_low": 1.67,
+    "ci_high": 6.15
+   },
+   "delta_ref": {
+    "mean": 0.49,
+    "ci_low": -1.75,
+    "ci_high": 2.8,
+    "p": 0.6765,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "first_won",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 7.92,
+     "n": 90,
+     "ci_low": 5.97,
+     "ci_high": 10.14
+    },
+    "comparison": {
+     "mean": -15.75,
+     "n": 276,
+     "ci_low": -17.18,
+     "ci_high": -14.29
+    },
+    "reference": {
+     "mean": 10.32,
+     "n": 237,
+     "ci_low": 8.98,
+     "ci_high": 11.72
+    }
+   },
+   "delta": {
+    "mean": 23.67,
+    "ci_low": 21.16,
+    "ci_high": 26.27
+   },
+   "delta_ref": {
+    "mean": -2.4,
+    "ci_low": -4.82,
+    "ci_high": 0.09,
+    "p": 0.0572,
+    "p_holm": 0.6287
+   },
+   "masked": false
+  },
+  {
+   "indicator": "second_won",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 8.2,
+     "n": 90,
+     "ci_low": 5.66,
+     "ci_high": 10.7
+    },
+    "comparison": {
+     "mean": -14.86,
+     "n": 276,
+     "ci_low": -16.62,
+     "ci_high": -12.98
+    },
+    "reference": {
+     "mean": 11.24,
+     "n": 237,
+     "ci_low": 9.39,
+     "ci_high": 13.4
+    }
+   },
+   "delta": {
+    "mean": 23.06,
+    "ci_low": 19.84,
+    "ci_high": 26.1
+   },
+   "delta_ref": {
+    "mean": -3.04,
+    "ci_low": -6.45,
+    "ci_high": 0.22,
+    "p": 0.0678,
+    "p_holm": 0.6785
+   },
+   "masked": false
+  },
+  {
+   "indicator": "aces",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 0.74,
+     "n": 90,
+     "ci_low": -0.68,
+     "ci_high": 2.2
+    },
+    "comparison": {
+     "mean": -4.08,
+     "n": 276,
+     "ci_low": -4.93,
+     "ci_high": -3.28
+    },
+    "reference": {
+     "mean": 2.4,
+     "n": 237,
+     "ci_low": 1.58,
+     "ci_high": 3.18
+    }
+   },
+   "delta": {
+    "mean": 4.82,
+    "ci_low": 3.26,
+    "ci_high": 6.44
+   },
+   "delta_ref": {
+    "mean": -1.66,
+    "ci_low": -3.33,
+    "ci_high": -0.0,
+    "p": 0.0428,
+    "p_holm": 0.5566
+   },
+   "masked": false
+  },
+  {
+   "indicator": "dfs",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": -0.77,
+     "n": 90,
+     "ci_low": -1.54,
+     "ci_high": -0.01
+    },
+    "comparison": {
+     "mean": 1.11,
+     "n": 276,
+     "ci_low": 0.59,
+     "ci_high": 1.65
+    },
+    "reference": {
+     "mean": -0.85,
+     "n": 237,
+     "ci_low": -1.36,
+     "ci_high": -0.31
+    }
+   },
+   "delta": {
+    "mean": -1.88,
+    "ci_low": -2.79,
+    "ci_high": -0.95
+   },
+   "delta_ref": {
+    "mean": 0.08,
+    "ci_low": -0.81,
+    "ci_high": 1.01,
+    "p": 0.8726,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "first_t",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 0.34,
+     "n": 90,
+     "ci_low": -2.08,
+     "ci_high": 2.75
+    },
+    "comparison": {
+     "mean": -2.11,
+     "n": 276,
+     "ci_low": -3.74,
+     "ci_high": -0.56
+    },
+    "reference": {
+     "mean": 1.08,
+     "n": 237,
+     "ci_low": -0.65,
+     "ci_high": 2.97
+    }
+   },
+   "delta": {
+    "mean": 2.45,
+    "ci_low": -0.43,
+    "ci_high": 5.43
+   },
+   "delta_ref": {
+    "mean": -0.74,
+    "ci_low": -3.8,
+    "ci_high": 2.11,
+    "p": 0.6195,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "second_body",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 2.94,
+     "n": 90,
+     "ci_low": -1.34,
+     "ci_high": 7.33
+    },
+    "comparison": {
+     "mean": 1.41,
+     "n": 276,
+     "ci_low": -0.94,
+     "ci_high": 3.93
+    },
+    "reference": {
+     "mean": -0.26,
+     "n": 237,
+     "ci_low": -2.87,
+     "ci_high": 2.45
+    }
+   },
+   "delta": {
+    "mean": 1.53,
+    "ci_low": -3.61,
+    "ci_high": 6.18
+   },
+   "delta_ref": {
+    "mean": 3.2,
+    "ci_low": -1.67,
+    "ci_high": 8.17,
+    "p": 0.2046,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "return_won",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 8.36,
+     "n": 90,
+     "ci_low": 6.81,
+     "ci_high": 9.99
+    },
+    "comparison": {
+     "mean": -15.73,
+     "n": 276,
+     "ci_low": -16.94,
+     "ci_high": -14.5
+    },
+    "reference": {
+     "mean": 10.93,
+     "n": 237,
+     "ci_low": 9.85,
+     "ci_high": 12.06
+    }
+   },
+   "delta": {
+    "mean": 24.09,
+    "ci_low": 22.09,
+    "ci_high": 26.16
+   },
+   "delta_ref": {
+    "mean": -2.57,
+    "ci_low": -4.57,
+    "ci_high": -0.53,
+    "p": 0.0109,
+    "p_holm": 0.1522
+   },
+   "masked": false
+  },
+  {
+   "indicator": "short_won",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 6.93,
+     "n": 90,
+     "ci_low": 5.02,
+     "ci_high": 9.14
+    },
+    "comparison": {
+     "mean": -14.26,
+     "n": 276,
+     "ci_low": -15.84,
+     "ci_high": -12.66
+    },
+    "reference": {
+     "mean": 9.2,
+     "n": 237,
+     "ci_low": 7.81,
+     "ci_high": 10.59
+    }
+   },
+   "delta": {
+    "mean": 21.19,
+    "ci_low": 18.65,
+    "ci_high": 23.79
+   },
+   "delta_ref": {
+    "mean": -2.27,
+    "ci_low": -4.52,
+    "ci_high": 0.27,
+    "p": 0.0727,
+    "p_holm": 0.6785
+   },
+   "masked": false
+  },
+  {
+   "indicator": "long_won",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 12.55,
+     "n": 89,
+     "ci_low": 6.3,
+     "ci_high": 19.15
+    },
+    "comparison": {
+     "mean": -14.7,
+     "n": 274,
+     "ci_low": -18.8,
+     "ci_high": -10.18
+    },
+    "reference": {
+     "mean": 15.32,
+     "n": 237,
+     "ci_low": 10.79,
+     "ci_high": 19.86
+    }
+   },
+   "delta": {
+    "mean": 27.25,
+    "ci_low": 19.03,
+    "ci_high": 34.86
+   },
+   "delta_ref": {
+    "mean": -2.77,
+    "ci_low": -10.99,
+    "ci_high": 5.02,
+    "p": 0.4998,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "net_rate",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 0.13,
+     "n": 90,
+     "ci_low": -1.16,
+     "ci_high": 1.6
+    },
+    "comparison": {
+     "mean": -0.3,
+     "n": 276,
+     "ci_low": -1.12,
+     "ci_high": 0.5
+    },
+    "reference": {
+     "mean": -0.31,
+     "n": 237,
+     "ci_low": -1.02,
+     "ci_high": 0.46
+    }
+   },
+   "delta": {
+    "mean": 0.43,
+    "ci_low": -1.11,
+    "ci_high": 2.04
+   },
+   "delta_ref": {
+    "mean": 0.44,
+    "ci_low": -1.15,
+    "ci_high": 2.11,
+    "p": 0.599,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "net_won",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 9.51,
+     "n": 90,
+     "ci_low": 5.2,
+     "ci_high": 13.67
+    },
+    "comparison": {
+     "mean": -12.08,
+     "n": 272,
+     "ci_low": -14.92,
+     "ci_high": -9.48
+    },
+    "reference": {
+     "mean": 8.24,
+     "n": 233,
+     "ci_low": 5.72,
+     "ci_high": 10.74
+    }
+   },
+   "delta": {
+    "mean": 21.59,
+    "ci_low": 16.72,
+    "ci_high": 27.03
+   },
+   "delta_ref": {
+    "mean": 1.27,
+    "ci_low": -3.58,
+    "ci_high": 6.14,
+    "p": 0.6252,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "winners",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 2.19,
+     "n": 90,
+     "ci_low": 0.6,
+     "ci_high": 3.82
+    },
+    "comparison": {
+     "mean": -6.08,
+     "n": 276,
+     "ci_low": -7.08,
+     "ci_high": -5.07
+    },
+    "reference": {
+     "mean": 4.03,
+     "n": 237,
+     "ci_low": 3.08,
+     "ci_high": 4.99
+    }
+   },
+   "delta": {
+    "mean": 8.27,
+    "ci_low": 6.4,
+    "ci_high": 10.1
+   },
+   "delta_ref": {
+    "mean": -1.84,
+    "ci_low": -3.8,
+    "ci_high": 0.09,
+    "p": 0.0498,
+    "p_holm": 0.5975
+   },
+   "masked": false
+  },
+  {
+   "indicator": "unforced",
+   "gender": "all",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": -3.93,
+     "n": 90,
+     "ci_low": -5.6,
+     "ci_high": -2.45
+    },
+    "comparison": {
+     "mean": 4.36,
+     "n": 276,
+     "ci_low": 3.3,
+     "ci_high": 5.42
+    },
+    "reference": {
+     "mean": -4.24,
+     "n": 237,
+     "ci_low": -5.13,
+     "ci_high": -3.36
+    }
+   },
+   "delta": {
+    "mean": -8.29,
+    "ci_low": -10.13,
+    "ci_high": -6.56
+   },
+   "delta_ref": {
+    "mean": 0.31,
+    "ci_low": -1.47,
+    "ci_high": 1.97,
+    "p": 0.742,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "first_in",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 1.42,
+     "n": 50,
+     "ci_low": -0.91,
+     "ci_high": 3.74
+    },
+    "comparison": {
+     "mean": -1.6,
+     "n": 147,
+     "ci_low": -3.14,
+     "ci_high": -0.19
+    },
+    "reference": {
+     "mean": 1.19,
+     "n": 142,
+     "ci_low": -0.18,
+     "ci_high": 2.61
+    }
+   },
+   "delta": {
+    "mean": 3.02,
+    "ci_low": 0.22,
+    "ci_high": 5.78
+   },
+   "delta_ref": {
+    "mean": 0.23,
+    "ci_low": -2.33,
+    "ci_high": 2.94,
+    "p": 0.8692,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "first_won",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 6.49,
+     "n": 50,
+     "ci_low": 4.39,
+     "ci_high": 8.64
+    },
+    "comparison": {
+     "mean": -13.98,
+     "n": 147,
+     "ci_low": -15.78,
+     "ci_high": -12.18
+    },
+    "reference": {
+     "mean": 9.01,
+     "n": 142,
+     "ci_low": 7.44,
+     "ci_high": 10.5
+    }
+   },
+   "delta": {
+    "mean": 20.47,
+    "ci_low": 17.75,
+    "ci_high": 23.36
+   },
+   "delta_ref": {
+    "mean": -2.52,
+    "ci_low": -5.3,
+    "ci_high": 0.19,
+    "p": 0.0678,
+    "p_holm": 0.7457
+   },
+   "masked": false
+  },
+  {
+   "indicator": "second_won",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 6.23,
+     "n": 50,
+     "ci_low": 3.28,
+     "ci_high": 9.18
+    },
+    "comparison": {
+     "mean": -14.5,
+     "n": 147,
+     "ci_low": -16.8,
+     "ci_high": -12.31
+    },
+    "reference": {
+     "mean": 10.99,
+     "n": 142,
+     "ci_low": 8.53,
+     "ci_high": 13.55
+    }
+   },
+   "delta": {
+    "mean": 20.73,
+    "ci_low": 16.9,
+    "ci_high": 24.35
+   },
+   "delta_ref": {
+    "mean": -4.76,
+    "ci_low": -9.15,
+    "ci_high": -0.98,
+    "p": 0.0194,
+    "p_holm": 0.2528
+   },
+   "masked": false
+  },
+  {
+   "indicator": "aces",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 1.48,
+     "n": 50,
+     "ci_low": -0.56,
+     "ci_high": 3.61
+    },
+    "comparison": {
+     "mean": -4.69,
+     "n": 147,
+     "ci_low": -5.92,
+     "ci_high": -3.52
+    },
+    "reference": {
+     "mean": 2.32,
+     "n": 142,
+     "ci_low": 1.27,
+     "ci_high": 3.37
+    }
+   },
+   "delta": {
+    "mean": 6.17,
+    "ci_low": 3.84,
+    "ci_high": 8.61
+   },
+   "delta_ref": {
+    "mean": -0.84,
+    "ci_low": -3.11,
+    "ci_high": 1.57,
+    "p": 0.5039,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "dfs",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": -0.48,
+     "n": 50,
+     "ci_low": -1.43,
+     "ci_high": 0.36
+    },
+    "comparison": {
+     "mean": 0.87,
+     "n": 147,
+     "ci_low": 0.35,
+     "ci_high": 1.39
+    },
+    "reference": {
+     "mean": -0.74,
+     "n": 142,
+     "ci_low": -1.27,
+     "ci_high": -0.18
+    }
+   },
+   "delta": {
+    "mean": -1.35,
+    "ci_low": -2.48,
+    "ci_high": -0.26
+   },
+   "delta_ref": {
+    "mean": 0.26,
+    "ci_low": -0.83,
+    "ci_high": 1.33,
+    "p": 0.6332,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "first_t",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": -0.01,
+     "n": 50,
+     "ci_low": -2.56,
+     "ci_high": 2.7
+    },
+    "comparison": {
+     "mean": -1.72,
+     "n": 147,
+     "ci_low": -3.43,
+     "ci_high": 0.01
+    },
+    "reference": {
+     "mean": 1.85,
+     "n": 142,
+     "ci_low": -0.1,
+     "ci_high": 3.91
+    }
+   },
+   "delta": {
+    "mean": 1.71,
+    "ci_low": -1.46,
+    "ci_high": 4.88
+   },
+   "delta_ref": {
+    "mean": -1.86,
+    "ci_low": -4.98,
+    "ci_high": 1.32,
+    "p": 0.2836,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "second_body",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 2.72,
+     "n": 50,
+     "ci_low": -3.43,
+     "ci_high": 9.16
+    },
+    "comparison": {
+     "mean": 1.69,
+     "n": 147,
+     "ci_low": -1.84,
+     "ci_high": 4.78
+    },
+    "reference": {
+     "mean": -0.31,
+     "n": 142,
+     "ci_low": -3.43,
+     "ci_high": 2.64
+    }
+   },
+   "delta": {
+    "mean": 1.03,
+    "ci_low": -5.88,
+    "ci_high": 8.33
+   },
+   "delta_ref": {
+    "mean": 3.03,
+    "ci_low": -3.8,
+    "ci_high": 9.99,
+    "p": 0.3979,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "return_won",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 6.6,
+     "n": 50,
+     "ci_low": 5.05,
+     "ci_high": 8.29
+    },
+    "comparison": {
+     "mean": -14.55,
+     "n": 147,
+     "ci_low": -16.18,
+     "ci_high": -13.17
+    },
+    "reference": {
+     "mean": 9.94,
+     "n": 142,
+     "ci_low": 8.44,
+     "ci_high": 11.33
+    }
+   },
+   "delta": {
+    "mean": 21.15,
+    "ci_low": 19.03,
+    "ci_high": 23.48
+   },
+   "delta_ref": {
+    "mean": -3.34,
+    "ci_low": -5.47,
+    "ci_high": -0.95,
+    "p": 0.0035,
+    "p_holm": 0.0495
+   },
+   "masked": false
+  },
+  {
+   "indicator": "short_won",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 5.17,
+     "n": 50,
+     "ci_low": 3.14,
+     "ci_high": 7.7
+    },
+    "comparison": {
+     "mean": -12.96,
+     "n": 147,
+     "ci_low": -14.73,
+     "ci_high": -11.38
+    },
+    "reference": {
+     "mean": 8.11,
+     "n": 142,
+     "ci_low": 6.41,
+     "ci_high": 9.76
+    }
+   },
+   "delta": {
+    "mean": 18.13,
+    "ci_low": 15.44,
+    "ci_high": 21.21
+   },
+   "delta_ref": {
+    "mean": -2.94,
+    "ci_low": -5.56,
+    "ci_high": -0.07,
+    "p": 0.0456,
+    "p_holm": 0.5474
+   },
+   "masked": false
+  },
+  {
+   "indicator": "long_won",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 12.15,
+     "n": 50,
+     "ci_low": 5.7,
+     "ci_high": 19.02
+    },
+    "comparison": {
+     "mean": -16.0,
+     "n": 147,
+     "ci_low": -21.08,
+     "ci_high": -11.27
+    },
+    "reference": {
+     "mean": 11.88,
+     "n": 142,
+     "ci_low": 7.2,
+     "ci_high": 16.58
+    }
+   },
+   "delta": {
+    "mean": 28.15,
+    "ci_low": 20.02,
+    "ci_high": 36.28
+   },
+   "delta_ref": {
+    "mean": 0.27,
+    "ci_low": -8.17,
+    "ci_high": 8.41,
+    "p": 0.9485,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "net_rate",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": -0.85,
+     "n": 50,
+     "ci_low": -2.12,
+     "ci_high": 0.41
+    },
+    "comparison": {
+     "mean": 0.21,
+     "n": 147,
+     "ci_low": -0.97,
+     "ci_high": 1.5
+    },
+    "reference": {
+     "mean": -0.88,
+     "n": 142,
+     "ci_low": -1.89,
+     "ci_high": 0.17
+    }
+   },
+   "delta": {
+    "mean": -1.06,
+    "ci_low": -2.87,
+    "ci_high": 0.68
+   },
+   "delta_ref": {
+    "mean": 0.03,
+    "ci_low": -1.6,
+    "ci_high": 1.51,
+    "p": 0.9778,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "net_won",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 6.7,
+     "n": 50,
+     "ci_low": 3.04,
+     "ci_high": 10.37
+    },
+    "comparison": {
+     "mean": -10.47,
+     "n": 147,
+     "ci_low": -13.32,
+     "ci_high": -7.78
+    },
+    "reference": {
+     "mean": 9.38,
+     "n": 141,
+     "ci_low": 6.84,
+     "ci_high": 11.92
+    }
+   },
+   "delta": {
+    "mean": 17.17,
+    "ci_low": 12.4,
+    "ci_high": 21.94
+   },
+   "delta_ref": {
+    "mean": -2.68,
+    "ci_low": -7.11,
+    "ci_high": 2.18,
+    "p": 0.2639,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "winners",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 1.96,
+     "n": 50,
+     "ci_low": 0.17,
+     "ci_high": 3.79
+    },
+    "comparison": {
+     "mean": -5.68,
+     "n": 147,
+     "ci_low": -7.0,
+     "ci_high": -4.33
+    },
+    "reference": {
+     "mean": 2.85,
+     "n": 142,
+     "ci_low": 1.85,
+     "ci_high": 3.83
+    }
+   },
+   "delta": {
+    "mean": 7.64,
+    "ci_low": 5.32,
+    "ci_high": 9.96
+   },
+   "delta_ref": {
+    "mean": -0.89,
+    "ci_low": -3.02,
+    "ci_high": 1.22,
+    "p": 0.4015,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "unforced",
+   "gender": "M",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": -3.66,
+     "n": 50,
+     "ci_low": -5.71,
+     "ci_high": -1.94
+    },
+    "comparison": {
+     "mean": 4.03,
+     "n": 147,
+     "ci_low": 3.02,
+     "ci_high": 5.1
+    },
+    "reference": {
+     "mean": -4.77,
+     "n": 142,
+     "ci_low": -5.79,
+     "ci_high": -3.71
+    }
+   },
+   "delta": {
+    "mean": -7.69,
+    "ci_low": -10.01,
+    "ci_high": -5.65
+   },
+   "delta_ref": {
+    "mean": 1.11,
+    "ci_low": -1.11,
+    "ci_high": 3.15,
+    "p": 0.3235,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "first_in",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 2.96,
+     "n": 40,
+     "ci_low": -0.0,
+     "ci_high": 5.92
+    },
+    "comparison": {
+     "mean": -1.97,
+     "n": 129,
+     "ci_low": -3.76,
+     "ci_high": -0.19
+    },
+    "reference": {
+     "mean": 2.27,
+     "n": 95,
+     "ci_low": 0.08,
+     "ci_high": 4.75
+    }
+   },
+   "delta": {
+    "mean": 4.93,
+    "ci_low": 1.51,
+    "ci_high": 8.23
+   },
+   "delta_ref": {
+    "mean": 0.69,
+    "ci_low": -3.14,
+    "ci_high": 4.55,
+    "p": 0.7243,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "first_won",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 9.71,
+     "n": 40,
+     "ci_low": 6.21,
+     "ci_high": 13.17
+    },
+    "comparison": {
+     "mean": -17.76,
+     "n": 129,
+     "ci_low": -20.17,
+     "ci_high": -15.42
+    },
+    "reference": {
+     "mean": 12.29,
+     "n": 95,
+     "ci_low": 9.82,
+     "ci_high": 14.87
+    }
+   },
+   "delta": {
+    "mean": 27.47,
+    "ci_low": 23.52,
+    "ci_high": 31.69
+   },
+   "delta_ref": {
+    "mean": -2.58,
+    "ci_low": -6.91,
+    "ci_high": 1.85,
+    "p": 0.2571,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "second_won",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 10.65,
+     "n": 40,
+     "ci_low": 6.07,
+     "ci_high": 14.97
+    },
+    "comparison": {
+     "mean": -15.26,
+     "n": 129,
+     "ci_low": -18.37,
+     "ci_high": -12.45
+    },
+    "reference": {
+     "mean": 11.62,
+     "n": 95,
+     "ci_low": 8.61,
+     "ci_high": 14.73
+    }
+   },
+   "delta": {
+    "mean": 25.91,
+    "ci_low": 20.91,
+    "ci_high": 31.43
+   },
+   "delta_ref": {
+    "mean": -0.97,
+    "ci_low": -6.21,
+    "ci_high": 4.3,
+    "p": 0.7253,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "aces",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": -0.19,
+     "n": 40,
+     "ci_low": -1.68,
+     "ci_high": 1.2
+    },
+    "comparison": {
+     "mean": -3.39,
+     "n": 129,
+     "ci_low": -4.47,
+     "ci_high": -2.45
+    },
+    "reference": {
+     "mean": 2.52,
+     "n": 95,
+     "ci_low": 1.42,
+     "ci_high": 3.63
+    }
+   },
+   "delta": {
+    "mean": 3.2,
+    "ci_low": 1.43,
+    "ci_high": 4.99
+   },
+   "delta_ref": {
+    "mean": -2.71,
+    "ci_low": -4.64,
+    "ci_high": -0.89,
+    "p": 0.0049,
+    "p_holm": 0.069
+   },
+   "masked": false
+  },
+  {
+   "indicator": "dfs",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": -1.15,
+     "n": 40,
+     "ci_low": -2.54,
+     "ci_high": 0.2
+    },
+    "comparison": {
+     "mean": 1.39,
+     "n": 129,
+     "ci_low": 0.64,
+     "ci_high": 2.21
+    },
+    "reference": {
+     "mean": -1.01,
+     "n": 95,
+     "ci_low": -1.96,
+     "ci_high": -0.04
+    }
+   },
+   "delta": {
+    "mean": -2.54,
+    "ci_low": -4.12,
+    "ci_high": -0.81
+   },
+   "delta_ref": {
+    "mean": -0.14,
+    "ci_low": -1.79,
+    "ci_high": 1.53,
+    "p": 0.8763,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "first_t",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 0.78,
+     "n": 40,
+     "ci_low": -3.15,
+     "ci_high": 4.66
+    },
+    "comparison": {
+     "mean": -2.56,
+     "n": 129,
+     "ci_low": -5.12,
+     "ci_high": 0.13
+    },
+    "reference": {
+     "mean": -0.06,
+     "n": 95,
+     "ci_low": -3.23,
+     "ci_high": 3.34
+    }
+   },
+   "delta": {
+    "mean": 3.34,
+    "ci_low": -1.17,
+    "ci_high": 7.79
+   },
+   "delta_ref": {
+    "mean": 0.84,
+    "ci_low": -4.29,
+    "ci_high": 6.05,
+    "p": 0.7508,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "second_body",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 3.22,
+     "n": 40,
+     "ci_low": -1.85,
+     "ci_high": 8.61
+    },
+    "comparison": {
+     "mean": 1.09,
+     "n": 129,
+     "ci_low": -3.06,
+     "ci_high": 4.87
+    },
+    "reference": {
+     "mean": -0.19,
+     "n": 95,
+     "ci_low": -5.08,
+     "ci_high": 4.45
+    }
+   },
+   "delta": {
+    "mean": 2.13,
+    "ci_low": -3.73,
+    "ci_high": 9.33
+   },
+   "delta_ref": {
+    "mean": 3.41,
+    "ci_low": -3.17,
+    "ci_high": 10.82,
+    "p": 0.3455,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "return_won",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 10.56,
+     "n": 40,
+     "ci_low": 7.8,
+     "ci_high": 13.45
+    },
+    "comparison": {
+     "mean": -17.06,
+     "n": 129,
+     "ci_low": -19.09,
+     "ci_high": -15.02
+    },
+    "reference": {
+     "mean": 12.42,
+     "n": 95,
+     "ci_low": 10.68,
+     "ci_high": 14.24
+    }
+   },
+   "delta": {
+    "mean": 27.62,
+    "ci_low": 24.21,
+    "ci_high": 30.89
+   },
+   "delta_ref": {
+    "mean": -1.86,
+    "ci_low": -5.08,
+    "ci_high": 1.54,
+    "p": 0.278,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "short_won",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 9.13,
+     "n": 40,
+     "ci_low": 5.7,
+     "ci_high": 12.46
+    },
+    "comparison": {
+     "mean": -15.74,
+     "n": 129,
+     "ci_low": -18.21,
+     "ci_high": -12.99
+    },
+    "reference": {
+     "mean": 10.82,
+     "n": 95,
+     "ci_low": 8.57,
+     "ci_high": 13.12
+    }
+   },
+   "delta": {
+    "mean": 24.87,
+    "ci_low": 20.59,
+    "ci_high": 29.03
+   },
+   "delta_ref": {
+    "mean": -1.69,
+    "ci_low": -5.92,
+    "ci_high": 2.44,
+    "p": 0.4318,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "long_won",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 13.08,
+     "n": 39,
+     "ci_low": 1.03,
+     "ci_high": 24.87
+    },
+    "comparison": {
+     "mean": -13.2,
+     "n": 127,
+     "ci_low": -20.07,
+     "ci_high": -5.88
+    },
+    "reference": {
+     "mean": 20.46,
+     "n": 95,
+     "ci_low": 11.03,
+     "ci_high": 29.45
+    }
+   },
+   "delta": {
+    "mean": 26.28,
+    "ci_low": 12.56,
+    "ci_high": 40.3
+   },
+   "delta_ref": {
+    "mean": -7.38,
+    "ci_low": -22.1,
+    "ci_high": 7.33,
+    "p": 0.3566,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "net_rate",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 1.37,
+     "n": 40,
+     "ci_low": -0.97,
+     "ci_high": 4.18
+    },
+    "comparison": {
+     "mean": -0.88,
+     "n": 129,
+     "ci_low": -1.89,
+     "ci_high": 0.26
+    },
+    "reference": {
+     "mean": 0.55,
+     "n": 95,
+     "ci_low": -0.71,
+     "ci_high": 1.7
+    }
+   },
+   "delta": {
+    "mean": 2.25,
+    "ci_low": -0.51,
+    "ci_high": 5.21
+   },
+   "delta_ref": {
+    "mean": 0.82,
+    "ci_low": -1.94,
+    "ci_high": 3.85,
+    "p": 0.5963,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "net_won",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 13.03,
+     "n": 40,
+     "ci_low": 4.69,
+     "ci_high": 21.48
+    },
+    "comparison": {
+     "mean": -13.97,
+     "n": 125,
+     "ci_low": -18.76,
+     "ci_high": -9.1
+    },
+    "reference": {
+     "mean": 6.5,
+     "n": 92,
+     "ci_low": 1.81,
+     "ci_high": 11.52
+    }
+   },
+   "delta": {
+    "mean": 27.0,
+    "ci_low": 16.9,
+    "ci_high": 37.13
+   },
+   "delta_ref": {
+    "mean": 6.53,
+    "ci_low": -3.76,
+    "ci_high": 16.62,
+    "p": 0.2044,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "winners",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": 2.49,
+     "n": 40,
+     "ci_low": -0.13,
+     "ci_high": 5.25
+    },
+    "comparison": {
+     "mean": -6.53,
+     "n": 129,
+     "ci_low": -7.87,
+     "ci_high": -5.17
+    },
+    "reference": {
+     "mean": 5.79,
+     "n": 95,
+     "ci_low": 4.14,
+     "ci_high": 7.4
+    }
+   },
+   "delta": {
+    "mean": 9.02,
+    "ci_low": 5.92,
+    "ci_high": 12.01
+   },
+   "delta_ref": {
+    "mean": -3.3,
+    "ci_low": -6.44,
+    "ci_high": -0.23,
+    "p": 0.0477,
+    "p_holm": 0.6203
+   },
+   "masked": false
+  },
+  {
+   "indicator": "unforced",
+   "gender": "W",
+   "scope": "all",
+   "groups": {
+    "upset": {
+     "mean": -4.27,
+     "n": 40,
+     "ci_low": -6.83,
+     "ci_high": -1.7
+    },
+    "comparison": {
+     "mean": 4.73,
+     "n": 129,
+     "ci_low": 2.89,
+     "ci_high": 6.63
+    },
+    "reference": {
+     "mean": -3.44,
+     "n": 95,
+     "ci_low": -4.95,
+     "ci_high": -1.89
+    }
+   },
+   "delta": {
+    "mean": -9.0,
+    "ci_low": -12.29,
+    "ci_high": -5.67
+   },
+   "delta_ref": {
+    "mean": -0.83,
+    "ci_low": -3.86,
+    "ci_high": 2.33,
+    "p": 0.5972,
+    "p_holm": 1.0
+   },
+   "masked": false
+  },
+  {
+   "indicator": "first_in",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -4.4,
+     "n": 6,
+     "ci_low": -10.12,
+     "ci_high": 1.35
+    },
+    "comparison": {
+     "mean": 1.76,
+     "n": 34,
+     "ci_low": -1.52,
+     "ci_high": 4.9
+    },
+    "reference": {
+     "mean": 1.33,
+     "n": 140,
+     "ci_low": -0.29,
+     "ci_high": 2.98
+    }
+   },
+   "delta": {
+    "mean": -6.16,
+    "ci_low": -12.29,
+    "ci_high": 0.33
+   },
+   "delta_ref": {
+    "mean": -5.73,
+    "ci_low": -11.51,
+    "ci_high": 0.09,
+    "p": 0.1431,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "first_won",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 11.31,
+     "n": 6,
+     "ci_low": 5.85,
+     "ci_high": 17.34
+    },
+    "comparison": {
+     "mean": -18.63,
+     "n": 34,
+     "ci_low": -24.79,
+     "ci_high": -13.51
+    },
+    "reference": {
+     "mean": 10.5,
+     "n": 140,
+     "ci_low": 8.7,
+     "ci_high": 12.23
+    }
+   },
+   "delta": {
+    "mean": 29.94,
+    "ci_low": 22.08,
+    "ci_high": 38.87
+   },
+   "delta_ref": {
+    "mean": 0.81,
+    "ci_low": -5.04,
+    "ci_high": 7.08,
+    "p": 0.8255,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "second_won",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 6.26,
+     "n": 6,
+     "ci_low": -1.51,
+     "ci_high": 13.54
+    },
+    "comparison": {
+     "mean": -16.04,
+     "n": 34,
+     "ci_low": -22.13,
+     "ci_high": -10.89
+    },
+    "reference": {
+     "mean": 12.68,
+     "n": 140,
+     "ci_low": 10.15,
+     "ci_high": 15.17
+    }
+   },
+   "delta": {
+    "mean": 22.3,
+    "ci_low": 12.73,
+    "ci_high": 31.72
+   },
+   "delta_ref": {
+    "mean": -6.42,
+    "ci_low": -14.32,
+    "ci_high": 1.42,
+    "p": 0.2029,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "aces",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 0.32,
+     "n": 6,
+     "ci_low": -2.34,
+     "ci_high": 2.72
+    },
+    "comparison": {
+     "mean": -3.16,
+     "n": 34,
+     "ci_low": -5.13,
+     "ci_high": -1.35
+    },
+    "reference": {
+     "mean": 2.82,
+     "n": 140,
+     "ci_low": 1.76,
+     "ci_high": 3.94
+    }
+   },
+   "delta": {
+    "mean": 3.48,
+    "ci_low": 0.28,
+    "ci_high": 6.65
+   },
+   "delta_ref": {
+    "mean": -2.5,
+    "ci_low": -5.44,
+    "ci_high": 0.17,
+    "p": 0.1599,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "dfs",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 0.31,
+     "n": 6,
+     "ci_low": -2.43,
+     "ci_high": 2.15
+    },
+    "comparison": {
+     "mean": 0.01,
+     "n": 34,
+     "ci_low": -1.39,
+     "ci_high": 1.35
+    },
+    "reference": {
+     "mean": -0.96,
+     "n": 140,
+     "ci_low": -1.58,
+     "ci_high": -0.4
+    }
+   },
+   "delta": {
+    "mean": 0.3,
+    "ci_low": -2.53,
+    "ci_high": 2.8
+   },
+   "delta_ref": {
+    "mean": 1.27,
+    "ci_low": -1.51,
+    "ci_high": 3.25,
+    "p": 0.3946,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "first_t",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 0.84,
+     "n": 6,
+     "ci_low": -8.5,
+     "ci_high": 10.16
+    },
+    "comparison": {
+     "mean": -1.77,
+     "n": 34,
+     "ci_low": -6.12,
+     "ci_high": 2.63
+    },
+    "reference": {
+     "mean": 0.18,
+     "n": 140,
+     "ci_low": -2.03,
+     "ci_high": 2.27
+    }
+   },
+   "delta": {
+    "mean": 2.61,
+    "ci_low": -8.53,
+    "ci_high": 13.4
+   },
+   "delta_ref": {
+    "mean": 0.66,
+    "ci_low": -9.63,
+    "ci_high": 10.57,
+    "p": 0.9168,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "second_body",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -5.84,
+     "n": 6,
+     "ci_low": -16.1,
+     "ci_high": 4.99
+    },
+    "comparison": {
+     "mean": 2.52,
+     "n": 34,
+     "ci_low": -4.11,
+     "ci_high": 9.04
+    },
+    "reference": {
+     "mean": -0.09,
+     "n": 140,
+     "ci_low": -3.44,
+     "ci_high": 3.27
+    }
+   },
+   "delta": {
+    "mean": -8.36,
+    "ci_low": -20.89,
+    "ci_high": 4.28
+   },
+   "delta_ref": {
+    "mean": -5.75,
+    "ci_low": -16.8,
+    "ci_high": 5.31,
+    "p": 0.3733,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "return_won",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 8.21,
+     "n": 6,
+     "ci_low": 3.77,
+     "ci_high": 14.76
+    },
+    "comparison": {
+     "mean": -17.56,
+     "n": 34,
+     "ci_low": -22.87,
+     "ci_high": -13.14
+    },
+    "reference": {
+     "mean": 11.57,
+     "n": 140,
+     "ci_low": 10.06,
+     "ci_high": 13.03
+    }
+   },
+   "delta": {
+    "mean": 25.77,
+    "ci_low": 19.23,
+    "ci_high": 33.59
+   },
+   "delta_ref": {
+    "mean": -3.36,
+    "ci_low": -8.08,
+    "ci_high": 3.14,
+    "p": 0.3345,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "short_won",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 9.4,
+     "n": 6,
+     "ci_low": 0.44,
+     "ci_high": 19.01
+    },
+    "comparison": {
+     "mean": -17.3,
+     "n": 34,
+     "ci_low": -22.67,
+     "ci_high": -12.53
+    },
+    "reference": {
+     "mean": 9.59,
+     "n": 140,
+     "ci_low": 7.88,
+     "ci_high": 11.47
+    }
+   },
+   "delta": {
+    "mean": 26.7,
+    "ci_low": 17.17,
+    "ci_high": 37.43
+   },
+   "delta_ref": {
+    "mean": -0.19,
+    "ci_low": -9.11,
+    "ci_high": 9.8,
+    "p": 0.9737,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "long_won",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -11.64,
+     "n": 6,
+     "ci_low": -34.13,
+     "ci_high": 8.47
+    },
+    "comparison": {
+     "mean": -21.1,
+     "n": 34,
+     "ci_low": -34.62,
+     "ci_high": -8.78
+    },
+    "reference": {
+     "mean": 14.09,
+     "n": 140,
+     "ci_low": 7.95,
+     "ci_high": 20.24
+    }
+   },
+   "delta": {
+    "mean": 9.46,
+    "ci_low": -15.72,
+    "ci_high": 33.38
+   },
+   "delta_ref": {
+    "mean": -25.73,
+    "ci_low": -48.77,
+    "ci_high": -5.12,
+    "p": 0.0895,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "net_rate",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -0.12,
+     "n": 6,
+     "ci_low": -2.57,
+     "ci_high": 2.57
+    },
+    "comparison": {
+     "mean": 0.15,
+     "n": 34,
+     "ci_low": -3.48,
+     "ci_high": 3.92
+    },
+    "reference": {
+     "mean": -0.02,
+     "n": 140,
+     "ci_low": -1.0,
+     "ci_high": 0.99
+    }
+   },
+   "delta": {
+    "mean": -0.27,
+    "ci_low": -4.95,
+    "ci_high": 4.4
+   },
+   "delta_ref": {
+    "mean": -0.1,
+    "ci_low": -2.76,
+    "ci_high": 2.88,
+    "p": 0.9509,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "net_won",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 20.95,
+     "n": 6,
+     "ci_low": 0.53,
+     "ci_high": 43.49
+    },
+    "comparison": {
+     "mean": -25.92,
+     "n": 34,
+     "ci_low": -34.73,
+     "ci_high": -17.58
+    },
+    "reference": {
+     "mean": 7.48,
+     "n": 137,
+     "ci_low": 4.21,
+     "ci_high": 10.7
+    }
+   },
+   "delta": {
+    "mean": 46.87,
+    "ci_low": 25.31,
+    "ci_high": 69.78
+   },
+   "delta_ref": {
+    "mean": 13.47,
+    "ci_low": -8.19,
+    "ci_high": 35.61,
+    "p": 0.3234,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "winners",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 7.02,
+     "n": 6,
+     "ci_low": 1.81,
+     "ci_high": 11.53
+    },
+    "comparison": {
+     "mean": -7.43,
+     "n": 34,
+     "ci_low": -10.67,
+     "ci_high": -4.56
+    },
+    "reference": {
+     "mean": 4.47,
+     "n": 140,
+     "ci_low": 3.28,
+     "ci_high": 5.66
+    }
+   },
+   "delta": {
+    "mean": 14.45,
+    "ci_low": 8.7,
+    "ci_high": 19.89
+   },
+   "delta_ref": {
+    "mean": 2.55,
+    "ci_low": -2.72,
+    "ci_high": 7.0,
+    "p": 0.3943,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "unforced",
+   "gender": "all",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -0.72,
+     "n": 6,
+     "ci_low": -5.38,
+     "ci_high": 3.99
+    },
+    "comparison": {
+     "mean": 3.74,
+     "n": 34,
+     "ci_low": 1.18,
+     "ci_high": 6.43
+    },
+    "reference": {
+     "mean": -4.09,
+     "n": 140,
+     "ci_low": -5.24,
+     "ci_high": -2.97
+    }
+   },
+   "delta": {
+    "mean": -4.46,
+    "ci_low": -9.93,
+    "ci_high": 1.35
+   },
+   "delta_ref": {
+    "mean": 3.37,
+    "ci_low": -1.59,
+    "ci_high": 8.16,
+    "p": 0.2763,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "first_in",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -9.18,
+     "n": 1,
+     "ci_low": -9.18,
+     "ci_high": -9.18
+    },
+    "comparison": {
+     "mean": -1.87,
+     "n": 11,
+     "ci_low": -5.79,
+     "ci_high": 2.52
+    },
+    "reference": {
+     "mean": 1.23,
+     "n": 91,
+     "ci_low": -0.45,
+     "ci_high": 3.08
+    }
+   },
+   "delta": {
+    "mean": -7.31,
+    "ci_low": -11.7,
+    "ci_high": -3.39
+   },
+   "delta_ref": {
+    "mean": -10.41,
+    "ci_low": -12.26,
+    "ci_high": -8.73,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "first_won",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 9.29,
+     "n": 1,
+     "ci_low": 9.29,
+     "ci_high": 9.29
+    },
+    "comparison": {
+     "mean": -16.23,
+     "n": 11,
+     "ci_low": -23.81,
+     "ci_high": -9.42
+    },
+    "reference": {
+     "mean": 9.62,
+     "n": 91,
+     "ci_low": 7.69,
+     "ci_high": 11.45
+    }
+   },
+   "delta": {
+    "mean": 25.52,
+    "ci_low": 18.7,
+    "ci_high": 33.09
+   },
+   "delta_ref": {
+    "mean": -0.33,
+    "ci_low": -2.17,
+    "ci_high": 1.6,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "second_won",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 1.81,
+     "n": 1,
+     "ci_low": 1.81,
+     "ci_high": 1.81
+    },
+    "comparison": {
+     "mean": -23.0,
+     "n": 11,
+     "ci_low": -36.84,
+     "ci_high": -12.82
+    },
+    "reference": {
+     "mean": 12.96,
+     "n": 91,
+     "ci_low": 10.01,
+     "ci_high": 16.09
+    }
+   },
+   "delta": {
+    "mean": 24.81,
+    "ci_low": 14.62,
+    "ci_high": 38.64
+   },
+   "delta_ref": {
+    "mean": -11.15,
+    "ci_low": -14.29,
+    "ci_high": -8.2,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "aces",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -5.12,
+     "n": 1,
+     "ci_low": -5.12,
+     "ci_high": -5.12
+    },
+    "comparison": {
+     "mean": -2.63,
+     "n": 11,
+     "ci_low": -7.19,
+     "ci_high": 1.22
+    },
+    "reference": {
+     "mean": 2.99,
+     "n": 91,
+     "ci_low": 1.49,
+     "ci_high": 4.44
+    }
+   },
+   "delta": {
+    "mean": -2.49,
+    "ci_low": -6.34,
+    "ci_high": 2.07
+   },
+   "delta_ref": {
+    "mean": -8.11,
+    "ci_low": -9.56,
+    "ci_high": -6.61,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "dfs",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 1.65,
+     "n": 1,
+     "ci_low": 1.65,
+     "ci_high": 1.65
+    },
+    "comparison": {
+     "mean": 1.85,
+     "n": 11,
+     "ci_low": -0.34,
+     "ci_high": 4.07
+    },
+    "reference": {
+     "mean": -0.72,
+     "n": 91,
+     "ci_low": -1.48,
+     "ci_high": -0.04
+    }
+   },
+   "delta": {
+    "mean": -0.2,
+    "ci_low": -2.42,
+    "ci_high": 1.99
+   },
+   "delta_ref": {
+    "mean": 2.37,
+    "ci_low": 1.7,
+    "ci_high": 3.13,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "first_t",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -14.53,
+     "n": 1,
+     "ci_low": -14.53,
+     "ci_high": -14.53
+    },
+    "comparison": {
+     "mean": -2.35,
+     "n": 11,
+     "ci_low": -5.69,
+     "ci_high": 0.79
+    },
+    "reference": {
+     "mean": 1.58,
+     "n": 91,
+     "ci_low": -0.87,
+     "ci_high": 4.1
+    }
+   },
+   "delta": {
+    "mean": -12.18,
+    "ci_low": -15.32,
+    "ci_high": -8.85
+   },
+   "delta_ref": {
+    "mean": -16.11,
+    "ci_low": -18.64,
+    "ci_high": -13.67,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "second_body",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -19.64,
+     "n": 1,
+     "ci_low": -19.64,
+     "ci_high": -19.64
+    },
+    "comparison": {
+     "mean": 5.61,
+     "n": 11,
+     "ci_low": -9.54,
+     "ci_high": 20.79
+    },
+    "reference": {
+     "mean": -0.62,
+     "n": 91,
+     "ci_low": -4.27,
+     "ci_high": 3.03
+    }
+   },
+   "delta": {
+    "mean": -25.25,
+    "ci_low": -40.43,
+    "ci_high": -10.1
+   },
+   "delta_ref": {
+    "mean": -19.02,
+    "ci_low": -22.67,
+    "ci_high": -15.37,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "return_won",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 3.63,
+     "n": 1,
+     "ci_low": 3.63,
+     "ci_high": 3.63
+    },
+    "comparison": {
+     "mean": -19.06,
+     "n": 11,
+     "ci_low": -28.45,
+     "ci_high": -12.9
+    },
+    "reference": {
+     "mean": 11.19,
+     "n": 91,
+     "ci_low": 9.51,
+     "ci_high": 12.93
+    }
+   },
+   "delta": {
+    "mean": 22.69,
+    "ci_low": 16.52,
+    "ci_high": 32.08
+   },
+   "delta_ref": {
+    "mean": -7.56,
+    "ci_low": -9.3,
+    "ci_high": -5.88,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "short_won",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 8.7,
+     "n": 1,
+     "ci_low": 8.7,
+     "ci_high": 8.7
+    },
+    "comparison": {
+     "mean": -15.26,
+     "n": 11,
+     "ci_low": -21.98,
+     "ci_high": -8.59
+    },
+    "reference": {
+     "mean": 9.24,
+     "n": 91,
+     "ci_low": 6.96,
+     "ci_high": 11.37
+    }
+   },
+   "delta": {
+    "mean": 23.96,
+    "ci_low": 17.29,
+    "ci_high": 30.68
+   },
+   "delta_ref": {
+    "mean": -0.54,
+    "ci_low": -2.67,
+    "ci_high": 1.74,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "long_won",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 0.0,
+     "n": 1,
+     "ci_low": 0.0,
+     "ci_high": 0.0
+    },
+    "comparison": {
+     "mean": -18.73,
+     "n": 11,
+     "ci_low": -39.85,
+     "ci_high": -0.11
+    },
+    "reference": {
+     "mean": 12.79,
+     "n": 91,
+     "ci_low": 7.26,
+     "ci_high": 18.28
+    }
+   },
+   "delta": {
+    "mean": 18.73,
+    "ci_low": 0.11,
+    "ci_high": 39.85
+   },
+   "delta_ref": {
+    "mean": -12.79,
+    "ci_low": -18.28,
+    "ci_high": -7.26,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "net_rate",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 5.96,
+     "n": 1,
+     "ci_low": 5.96,
+     "ci_high": 5.96
+    },
+    "comparison": {
+     "mean": 3.56,
+     "n": 11,
+     "ci_low": -3.92,
+     "ci_high": 12.66
+    },
+    "reference": {
+     "mean": -0.98,
+     "n": 91,
+     "ci_low": -2.16,
+     "ci_high": 0.25
+    }
+   },
+   "delta": {
+    "mean": 2.4,
+    "ci_low": -6.7,
+    "ci_high": 9.88
+   },
+   "delta_ref": {
+    "mean": 6.94,
+    "ci_low": 5.71,
+    "ci_high": 8.12,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "net_won",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 21.82,
+     "n": 1,
+     "ci_low": 21.82,
+     "ci_high": 21.82
+    },
+    "comparison": {
+     "mean": -25.41,
+     "n": 11,
+     "ci_low": -37.14,
+     "ci_high": -15.37
+    },
+    "reference": {
+     "mean": 9.04,
+     "n": 90,
+     "ci_low": 6.03,
+     "ci_high": 12.01
+    }
+   },
+   "delta": {
+    "mean": 47.23,
+    "ci_low": 37.19,
+    "ci_high": 58.96
+   },
+   "delta_ref": {
+    "mean": 12.78,
+    "ci_low": 9.8,
+    "ci_high": 15.79,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "winners",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 12.34,
+     "n": 1,
+     "ci_low": 12.34,
+     "ci_high": 12.34
+    },
+    "comparison": {
+     "mean": -5.55,
+     "n": 11,
+     "ci_low": -12.24,
+     "ci_high": 0.49
+    },
+    "reference": {
+     "mean": 3.41,
+     "n": 91,
+     "ci_low": 2.01,
+     "ci_high": 4.82
+    }
+   },
+   "delta": {
+    "mean": 17.89,
+    "ci_low": 11.85,
+    "ci_high": 24.58
+   },
+   "delta_ref": {
+    "mean": 8.93,
+    "ci_low": 7.52,
+    "ci_high": 10.33,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "unforced",
+   "gender": "M",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 7.66,
+     "n": 1,
+     "ci_low": 7.66,
+     "ci_high": 7.66
+    },
+    "comparison": {
+     "mean": 7.79,
+     "n": 11,
+     "ci_low": 4.08,
+     "ci_high": 12.77
+    },
+    "reference": {
+     "mean": -4.87,
+     "n": 91,
+     "ci_low": -6.13,
+     "ci_high": -3.61
+    }
+   },
+   "delta": {
+    "mean": -0.13,
+    "ci_low": -5.11,
+    "ci_high": 3.58
+   },
+   "delta_ref": {
+    "mean": 12.53,
+    "ci_low": 11.27,
+    "ci_high": 13.79,
+    "p": null,
+    "p_holm": null
+   },
+   "masked": true
+  },
+  {
+   "indicator": "first_in",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -3.45,
+     "n": 5,
+     "ci_low": -9.94,
+     "ci_high": 3.03
+    },
+    "comparison": {
+     "mean": 3.49,
+     "n": 23,
+     "ci_low": -0.82,
+     "ci_high": 7.37
+    },
+    "reference": {
+     "mean": 1.51,
+     "n": 49,
+     "ci_low": -1.86,
+     "ci_high": 4.93
+    }
+   },
+   "delta": {
+    "mean": -6.94,
+    "ci_low": -14.69,
+    "ci_high": 0.91
+   },
+   "delta_ref": {
+    "mean": -4.96,
+    "ci_low": -12.28,
+    "ci_high": 2.2,
+    "p": 0.2839,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "first_won",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 11.72,
+     "n": 5,
+     "ci_low": 4.95,
+     "ci_high": 18.72
+    },
+    "comparison": {
+     "mean": -19.78,
+     "n": 23,
+     "ci_low": -28.24,
+     "ci_high": -12.88
+    },
+    "reference": {
+     "mean": 12.13,
+     "n": 49,
+     "ci_low": 8.29,
+     "ci_high": 16.16
+    }
+   },
+   "delta": {
+    "mean": 31.5,
+    "ci_low": 20.89,
+    "ci_high": 41.71
+   },
+   "delta_ref": {
+    "mean": -0.41,
+    "ci_low": -8.76,
+    "ci_high": 7.78,
+    "p": 0.9308,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "second_won",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 7.15,
+     "n": 5,
+     "ci_low": -1.74,
+     "ci_high": 15.75
+    },
+    "comparison": {
+     "mean": -12.7,
+     "n": 23,
+     "ci_low": -19.29,
+     "ci_high": -7.14
+    },
+    "reference": {
+     "mean": 12.17,
+     "n": 49,
+     "ci_low": 8.28,
+     "ci_high": 16.27
+    }
+   },
+   "delta": {
+    "mean": 19.85,
+    "ci_low": 9.46,
+    "ci_high": 30.67
+   },
+   "delta_ref": {
+    "mean": -5.02,
+    "ci_low": -14.93,
+    "ci_high": 5.1,
+    "p": 0.4059,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "aces",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 1.4,
+     "n": 5,
+     "ci_low": -0.91,
+     "ci_high": 3.59
+    },
+    "comparison": {
+     "mean": -3.42,
+     "n": 23,
+     "ci_low": -5.41,
+     "ci_high": -1.41
+    },
+    "reference": {
+     "mean": 2.52,
+     "n": 49,
+     "ci_low": 0.82,
+     "ci_high": 4.33
+    }
+   },
+   "delta": {
+    "mean": 4.82,
+    "ci_low": 1.96,
+    "ci_high": 7.85
+   },
+   "delta_ref": {
+    "mean": -1.12,
+    "ci_low": -3.94,
+    "ci_high": 1.84,
+    "p": 0.4803,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "dfs",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 0.04,
+     "n": 5,
+     "ci_low": -3.02,
+     "ci_high": 2.27
+    },
+    "comparison": {
+     "mean": -0.87,
+     "n": 23,
+     "ci_low": -2.71,
+     "ci_high": 0.85
+    },
+    "reference": {
+     "mean": -1.41,
+     "n": 49,
+     "ci_low": -2.61,
+     "ci_high": -0.28
+    }
+   },
+   "delta": {
+    "mean": 0.91,
+    "ci_low": -2.66,
+    "ci_high": 3.79
+   },
+   "delta_ref": {
+    "mean": 1.45,
+    "ci_low": -1.71,
+    "ci_high": 4.1,
+    "p": 0.4353,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "first_t",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 3.91,
+     "n": 5,
+     "ci_low": -6.57,
+     "ci_high": 14.39
+    },
+    "comparison": {
+     "mean": -1.49,
+     "n": 23,
+     "ci_low": -7.8,
+     "ci_high": 4.67
+    },
+    "reference": {
+     "mean": -2.42,
+     "n": 49,
+     "ci_low": -6.93,
+     "ci_high": 1.75
+    }
+   },
+   "delta": {
+    "mean": 5.4,
+    "ci_low": -8.07,
+    "ci_high": 17.81
+   },
+   "delta_ref": {
+    "mean": 6.33,
+    "ci_low": -5.8,
+    "ci_high": 17.42,
+    "p": 0.3811,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "second_body",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -3.08,
+     "n": 5,
+     "ci_low": -14.16,
+     "ci_high": 6.78
+    },
+    "comparison": {
+     "mean": 1.05,
+     "n": 23,
+     "ci_low": -5.78,
+     "ci_high": 8.35
+    },
+    "reference": {
+     "mean": 0.91,
+     "n": 49,
+     "ci_low": -5.19,
+     "ci_high": 7.58
+    }
+   },
+   "delta": {
+    "mean": -4.13,
+    "ci_low": -17.41,
+    "ci_high": 8.2
+   },
+   "delta_ref": {
+    "mean": -3.99,
+    "ci_low": -16.6,
+    "ci_high": 8.22,
+    "p": 0.5892,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "return_won",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 9.13,
+     "n": 5,
+     "ci_low": 4.01,
+     "ci_high": 15.96
+    },
+    "comparison": {
+     "mean": -16.84,
+     "n": 23,
+     "ci_low": -22.68,
+     "ci_high": -11.35
+    },
+    "reference": {
+     "mean": 12.28,
+     "n": 49,
+     "ci_low": 9.58,
+     "ci_high": 15.18
+    }
+   },
+   "delta": {
+    "mean": 25.97,
+    "ci_low": 17.8,
+    "ci_high": 35.45
+   },
+   "delta_ref": {
+    "mean": -3.15,
+    "ci_low": -9.1,
+    "ci_high": 3.57,
+    "p": 0.4506,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "short_won",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 9.54,
+     "n": 5,
+     "ci_low": -2.15,
+     "ci_high": 21.08
+    },
+    "comparison": {
+     "mean": -18.28,
+     "n": 23,
+     "ci_low": -24.89,
+     "ci_high": -11.67
+    },
+    "reference": {
+     "mean": 10.23,
+     "n": 49,
+     "ci_low": 6.88,
+     "ci_high": 13.51
+    }
+   },
+   "delta": {
+    "mean": 27.82,
+    "ci_low": 14.7,
+    "ci_high": 41.98
+   },
+   "delta_ref": {
+    "mean": -0.69,
+    "ci_low": -12.67,
+    "ci_high": 12.23,
+    "p": 0.9238,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "long_won",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -13.97,
+     "n": 5,
+     "ci_low": -41.59,
+     "ci_high": 10.16
+    },
+    "comparison": {
+     "mean": -22.23,
+     "n": 23,
+     "ci_low": -38.71,
+     "ci_high": -6.95
+    },
+    "reference": {
+     "mean": 16.5,
+     "n": 49,
+     "ci_low": 1.59,
+     "ci_high": 30.32
+    }
+   },
+   "delta": {
+    "mean": 8.26,
+    "ci_low": -24.02,
+    "ci_high": 37.4
+   },
+   "delta_ref": {
+    "mean": -30.47,
+    "ci_low": -61.29,
+    "ci_high": -3.3,
+    "p": 0.1105,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "net_rate",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -1.33,
+     "n": 5,
+     "ci_low": -2.98,
+     "ci_high": 0.92
+    },
+    "comparison": {
+     "mean": -1.47,
+     "n": 23,
+     "ci_low": -4.63,
+     "ci_high": 1.89
+    },
+    "reference": {
+     "mean": 1.77,
+     "n": 49,
+     "ci_low": 0.21,
+     "ci_high": 3.47
+    }
+   },
+   "delta": {
+    "mean": 0.14,
+    "ci_low": -3.55,
+    "ci_high": 4.12
+   },
+   "delta_ref": {
+    "mean": -3.1,
+    "ci_low": -5.35,
+    "ci_high": -0.43,
+    "p": 0.0458,
+    "p_holm": 0.6413
+   },
+   "masked": true
+  },
+  {
+   "indicator": "net_won",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 20.78,
+     "n": 5,
+     "ci_low": -3.54,
+     "ci_high": 45.71
+    },
+    "comparison": {
+     "mean": -26.17,
+     "n": 23,
+     "ci_low": -38.84,
+     "ci_high": -14.43
+    },
+    "reference": {
+     "mean": 4.49,
+     "n": 47,
+     "ci_low": -2.8,
+     "ci_high": 11.69
+    }
+   },
+   "delta": {
+    "mean": 46.95,
+    "ci_low": 18.84,
+    "ci_high": 74.3
+   },
+   "delta_ref": {
+    "mean": 16.29,
+    "ci_low": -10.71,
+    "ci_high": 43.37,
+    "p": 0.3452,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "winners",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": 5.95,
+     "n": 5,
+     "ci_low": 0.73,
+     "ci_high": 11.18
+    },
+    "comparison": {
+     "mean": -8.34,
+     "n": 23,
+     "ci_low": -11.73,
+     "ci_high": -4.96
+    },
+    "reference": {
+     "mean": 6.44,
+     "n": 49,
+     "ci_low": 3.96,
+     "ci_high": 8.9
+    }
+   },
+   "delta": {
+    "mean": 14.29,
+    "ci_low": 7.85,
+    "ci_high": 20.3
+   },
+   "delta_ref": {
+    "mean": -0.49,
+    "ci_low": -6.3,
+    "ci_high": 5.73,
+    "p": 0.8867,
+    "p_holm": 1.0
+   },
+   "masked": true
+  },
+  {
+   "indicator": "unforced",
+   "gender": "W",
+   "scope": "late",
+   "groups": {
+    "upset": {
+     "mean": -2.4,
+     "n": 5,
+     "ci_low": -6.51,
+     "ci_high": 2.78
+    },
+    "comparison": {
+     "mean": 1.81,
+     "n": 23,
+     "ci_low": -1.05,
+     "ci_high": 4.66
+    },
+    "reference": {
+     "mean": -2.64,
+     "n": 49,
+     "ci_low": -4.89,
+     "ci_high": -0.48
+    }
+   },
+   "delta": {
+    "mean": -4.21,
+    "ci_low": -9.21,
+    "ci_high": 2.06
+   },
+   "delta_ref": {
+    "mean": 0.24,
+    "ci_low": -4.46,
+    "ci_high": 5.86,
+    "p": 0.9346,
+    "p_holm": 1.0
+   },
+   "masked": true
+  }
+ ]
+}
